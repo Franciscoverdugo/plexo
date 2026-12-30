@@ -1,0 +1,4 @@
+https://github.com/mjbots/moteus
+commit 5d9c6693123a68a71894b2b1acdaa12868313307
+archivo hw/r5/moteus_r5.kicad_pcb
+licencia Apache-2.0

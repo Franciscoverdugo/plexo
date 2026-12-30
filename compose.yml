@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    volumes: [datos:/datos]
+  web:
+    image: caddy:2
+    restart: unless-stopped
+    environment: { DOMINIO: "${DOMINIO:?Define DOMINIO, por ejemplo placas.midominio.com}" }
+    ports: ["80:80", "443:443"]
+    volumes: ["./Caddyfile:/etc/caddy/Caddyfile:ro", "caddy:/data"]
+    depends_on: [app]
+volumes: { datos: {}, caddy: {} }

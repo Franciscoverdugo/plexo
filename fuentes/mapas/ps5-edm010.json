@@ -1,0 +1,113 @@
+{
+ "board": "con-ps5edm010",
+ "part": "EDM-010",
+ "evidence": "La serigrafía de la foto dice EDM-010 en las dos caras",
+ "photos": [
+  {
+   "doc": "foto-ps5edm010-01",
+   "label": "Cara A",
+   "width": 3190,
+   "scale": 1,
+   "marks": [
+    [
+     "Conector HDMI",
+     "",
+     "Salida de video. Sus 19 lecturas están en Mediciones",
+     752,
+     102,
+     170,
+     165
+    ],
+    [
+     "MN86473",
+     "Panasonic",
+     "Transmisor HDMI. El último dígito no se lee en la foto",
+     743,
+     466,
+     100,
+     102
+    ],
+    [
+     "GST5009S",
+     "",
+     "Transformador de red Ethernet",
+     1145,
+     326,
+     166,
+     122
+    ],
+    [
+     "CXD90061GG",
+     "Sony",
+     "Función por confirmar",
+     2058,
+     538,
+     158,
+     156
+    ],
+    [
+     "CXD90062GG",
+     "Sony",
+     "Controlador del SSD. Identificado por el autor de la foto, no por su marca",
+     2110,
+     1665,
+     224,
+     224
+    ],
+    [
+     "Procesador",
+     "AMD",
+     "Procesador y gráficos en un solo chip",
+     1191,
+     1278,
+     480,
+     468
+    ],
+    [
+     "Memoria SSD 1",
+     "Samsung",
+     "Memoria flash",
+     2384,
+     1664,
+     158,
+     196
+    ],
+    [
+     "Memoria SSD 2",
+     "Samsung",
+     "Memoria flash",
+     1960,
+     1937,
+     198,
+     154
+    ],
+    [
+     "Memoria SSD 3",
+     "Samsung",
+     "Memoria flash",
+     2256,
+     1937,
+     196,
+     154
+    ]
+   ]
+  },
+  {
+   "doc": "foto-ps5edm010-02",
+   "label": "Cara B",
+   "width": 3190,
+   "scale": 1,
+   "marks": [
+    [
+     "Conector M.2",
+     "",
+     "Para ampliar el SSD",
+     1278,
+     2292,
+     125,
+     250
+    ]
+   ]
+  }
+ ]
+}

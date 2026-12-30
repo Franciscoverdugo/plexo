@@ -1,0 +1,4 @@
+https://github.com/speeduino/Hardware
+commit ee6a9242834891877744ff2137663b6ca8d79ed6
+archivo v0.4/SMD/Latest/v0.4.4d.kicad_pcb
+licencia CERN-OHL-S-2.0

@@ -1,0 +1,4 @@
+https://github.com/OLIMEX/ESP32-DevKit-LiPo
+commit 1ebbbb5ceaa84b1d67631d8d542d7f6128c19fc1
+archivo HARDWARE/ESP32-DevKit-LiPo-Rev.D/ESP32-DevKit-Lipo_Rev_D.kicad_pcb
+licencia Apache-2.0

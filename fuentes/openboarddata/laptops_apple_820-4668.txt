@@ -1,0 +1,53 @@
+HEADER_DATA_START
+OBDATA_V002 https://openboarddata.org
+TIMESTAMP 1798133439
+BOARDPATH laptops/apple/820-4668
+ID 820-4668
+BRAND apple
+CATEGORY laptops
+COMMENT 
+HEADER_DATA_END
+### Released under the OBbL - https://opendatacommons.org/licenses/odbl/1-0/
+DIAGNOSIS_DATA_START
+DIAGNOSIS_DATA_END
+
+COMPONENTS_DATA_START
+### Component Category Value Comment
+### v = value, p = package, c = manufacturer code, r = rating, m = misc, s = status
+###
+COMPONENTS_DATA_END
+
+NETS_DATA_START
+### Network Valuetype Value Comment
+### d = diode, v = voltage, r = resistance, a = alias, t = net comment
+###
+BKLT_GATE/Default d 0.00 ''
+CPUVR_PH1_SNUB/Default d 0.00 ''
+CPUVR_PHASE1_K/Default d 0.00 ''
+FET_EN_P12V_S5/Default v 23.050 ''
+P3V42G3H_BOOST/Default v 7.130 ''
+P3V42G3H_FB/Default v 1.200 ''
+P3V42G3H_SHDN_L/Default v 2.900 ''
+P3V42G3H_SHDN_R_L/Default v 2.900 ''
+P3V42G3H_SW/Default v 3.400 ''
+PP12V_ACDC/Default v 12.150 ''
+PP12V_G3H/Default v 12.150 ''
+PP12V_S5/Default v 12.150 ''
+PP3V3_G3/Default v 3.300 ''
+PP3V3_G3H_AVREF_SMC/Default v 3.280 ''
+PP3V42_G3H/Default v 3.400 ''
+PP3V42_G3H_REG_R/Default v 3.400 ''
+PP3V42_G3H_SMC_SPVSR/Default v 3.400 ''
+PP5VR3V3_SW_LCD_UF/Default d 0.00 ''
+PP5V_S5/Default v 4.900 ''
+PWR_BTN_R/Default v 3.400 ''
+REG_BOOT_P5VS4/Default v 4.600 ''
+REG_BOOT_P5VS4_RC/Default v 4.600 ''
+REG_VIN_U7600/Default v 12.090 ''
+SMC_MANUAL_RST_L/Default v 2.800 ''
+SMC_PM_G2_EN/Default v 3.400 ''
+SMC_RESET_L/Default v 3.300 ''
+
+NETS_DATA_END
+
+### END

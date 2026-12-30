@@ -1,0 +1,12 @@
+datos/
+.DS_Store
+*.log
+.env
+node_modules/
+respaldos/
+.env.*
+*.pem
+*.key
+*.db-wal
+*.db-shm
+.claude/

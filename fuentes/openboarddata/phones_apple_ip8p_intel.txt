@@ -1,0 +1,76 @@
+HEADER_DATA_START
+OBDATA_V002 https://openboarddata.org
+TIMESTAMP 1798133478
+BOARDPATH phones/apple/ip8p_intel
+ID ip8p_intel
+BRAND apple
+CATEGORY phones
+COMMENT 
+HEADER_DATA_END
+### Released under the OBbL - https://opendatacommons.org/licenses/odbl/1-0/
+DIAGNOSIS_DATA_START
+DIAGNOSIS_DATA_END
+
+COMPONENTS_DATA_START
+### Component Category Value Comment
+### v = value, p = package, c = manufacturer code, r = rating, m = misc, s = status
+###
+COMPONENTS_DATA_END
+
+NETS_DATA_START
+### Network Valuetype Value Comment
+### d = diode, v = voltage, r = resistance, a = alias, t = net comment
+###
+90_LPDP_WIDE_TO_AP_D0_CONN_N/Default d OL ''
+90_LPDP_WIDE_TO_AP_D0_CONN_P/Default d OL ''
+90_LPDP_WIDE_TO_AP_D1_CONN_N/Default d OL ''
+90_LPDP_WIDE_TO_AP_D1_CONN_P/Default d OL ''
+90_LPDP_WIDE_TO_AP_D2_CONN_N/Default d OL ''
+90_LPDP_WIDE_TO_AP_D2_CONN_P/Default d OL ''
+90_MIPI_FCAM_TO_AP_CLK_N/Default d 0.580 ''
+90_MIPI_FCAM_TO_AP_CLK_P/Default d 0.580 ''
+90_MIPI_FCAM_TO_AP_DATA0_N/Default d 0.530 ''
+90_MIPI_FCAM_TO_AP_DATA0_P/Default d 0.530 ''
+90_MIPI_FCAM_TO_AP_DATA1_P/Default d 0.570 ''
+990_MIPI_FCAM_TO_AP_DATA1_N/Default d 0.570 ''
+ALS_TO_AOP_INT_CONN_L/Default d 0.410 ''
+AP_TO_FCAM_CLK_CONN/Default d 0.460 ''
+AP_TO_WIDE_CLK_CONN/Default d 0.460 ''
+COIL_TO_SPKRAMP_TOP_VSENSE_CONN_N/Default d 0.880 ''
+COIL_TO_SPKRAMP_TOP_VSENSE_CONN_P/Default d 0.880 ''
+FRONTMIC3_TO_CODEC_AIN3_CONN_N/Default d 0.750 ''
+FRONTMIC3_TO_CODEC_AIN3_CONN_P/Default d 0.750 ''
+I2C0_AOP_BI_PROX_ALS_SDA_CONN/Default d 0.410 ''
+I2C0_AOP_TO_PROX_ALS_SCL_CONN/Default d 0.410 ''
+I2C0_ISP_BI_WIDE_RCAM_OIS_SDA_CONN/Default d 0.400 ''
+I2C0_ISP_TO_WIDE_RCAM_OIS_SCL_CONN/Default d 0.400 ''
+I2C2_AP_BI_CONVOY_SDA_CONN/Default d 0.400 ''
+I2C2_AP_TO_CONVOY_SCL_CONN/Default d 0.400 ''
+I2C2_ISP_BI_FCAM_SDA_CONN/Default d 0.400 ''
+I2C2_ISP_TO_FCAM_SCL_CONN/Default d 0.400 ''
+ISP_TO_FCAM_SHUTDOWN_CONN_L/Default d 0.460 ''
+ISP_TO_WIDE_SHUTDOWN_CONN_L/Default d 0.410 ''
+LPDP_WIDE_BI-AP_AUX_CONN/Default d OL ''
+PDM_CONVOY_TO_SPKRAMP_TOP_DATA_CONN/Default d 0.750 ''
+PDM_SPKRAMP_TOP_TO_CONVOY_CLK_CONN/Default d 0.880 ''
+PP1V1_CAM_WIDE_DVDD_CONN/Default d 0.720 ''
+PP1V1_FCAM_DVDD_CONN/Default d 0.710 ''
+PP1V8_CAM_WIDE_VDDIO_CONN/Default d 0.280 ''
+PP1V8_FCAM_IO_CONN/Default d 0.290 ''
+PP2V85_CAM-WIDE-AVDD/Default d 0.740 ''
+PP2V85_FCAM_AVDD_CONN/Default d 0.730 ''
+PP3V0_CONVOY_CONN/Default d 0.750 ''
+PP3V0_PROX_ALS_CONN/Default d 0.430 ''
+PP3V3_SVDD/Default d 0.730 ''
+PP_CAM_VCM_PVDD_CONN/Default d 0.610 ''
+PP_CAM_WIDE_ADC/Default d 0.630 ''
+PP_CODEC_TO_FRONTMIC3_BIAS_CONN/Default d 0.720 ''
+PROX_BI_AOP_INT_PWM_CONN_L/Default d 0.410 ''
+SPKRAMP_TOP_TO_COIL_OUT_NEG/Default d 0.600 ''
+SPKRAMP_TOP_TO_COIL_OUT_POS/Default d 0.600 ''
+WIDE_AND_TELE_TO_LED_DRIVER_STROBE_EN_CONN/Default d 0.580 ''
+WIDE_TO_TELE_SYNC_J3900_CONN/Default d 0.570 ''
+
+NETS_DATA_END
+
+### END

@@ -1,0 +1,17 @@
+/* Mediciones confirmadas de una placa pública, en el formato de texto de OpenBoardData (OBDATA_V002) y con licencia ODbL 1.0.
+   Los valores de la fuente solo se incluyen si ya venían con esa licencia. Los de otra licencia se enlazan, no se copian. */
+const db = require('./db.cjs'), A = require('./auth.cjs'), P = require('./app.cjs'), J = JSON.parse;
+const TIPO = { diodo: 'd', V: 'v', ohm: 'r' }, cod = (s, n) => encodeURIComponent(String(s || '').slice(0, n)).replace(/'/g, '%27'), linea = (net, cond, t, v, nota) => `${cod(net, 120)}/${cod(cond, 120) || 'Default'} ${t} ${v} '${cod(nota, 300)}'`, plano = s => String(s || '').replace(/[\r\n]+/g, ' ').trim();
+function placa(u, id) {
+  const b = P.util.row(id, u); if (!b.public || b.confidential) throw new A.Fail(404, 'No se encontró'); const m = J(b.body), odbl = /^ODbL/i.test(m.license || '');
+  let f = null; if (m.kind === 'datos' && b.file) try { f = J(P.util.read(b.file)); } catch { f = null; }
+  const valor = x => Number.isFinite(x.value) ? String(x.value) : /^OL$/i.test(String(x.text || '').trim()) ? 'OL' : null;
+  const fuente = odbl && f ? f.nets.map(n => { const t = TIPO[n.mode], v = valor(n); return t && v !== null ? linea(n.net, n.cond, t, v, n.note) : n.mode === 'nota' ? linea(n.net, n.cond, 't', cod(n.text, 400), n.note) : null; }).filter(Boolean) : [];
+  const nuestra = db.all("SELECT body FROM contribs WHERE board=? AND kind='lectura' AND status='publicado' ORDER BY created", b.id).map(c => { const p = J(c.body).payload, pt = p.state === 'buena' && P.util.pointOf(b, p.pointId), t = pt && TIPO[pt.mode], v = t && valor(p); return t && v !== null ? linea(pt.name, pt.condition, t, v, 'Confirmada por la comunidad de Plexo Electronics') : null; }).filter(Boolean);
+  if (!fuente.length && !nuestra.length) throw new A.Fail(404, 'Esta placa todavía no tiene mediciones confirmadas para descargar'); const clase = { Consolas: 'consoles', Computadoras: 'laptops', 'Teléfonos y tabletas': 'phones' }[m.area] || 'boards', slug = s => String(s || '').normalize('NFD').replace(/[^\w.-]+/g, '-').replace(/^-+|-+$/g, '').toLowerCase().slice(0, 60) || 'x';
+  const texto = ['HEADER_DATA_START', 'OBDATA_V002 https://openboarddata.org', 'TIMESTAMP ' + Math.floor(Date.now() / 1000), `BOARDPATH ${clase}/${slug(m.maker)}/${slug(m.part)}`, 'ID ' + slug(m.part), 'BRAND ' + slug(m.maker), 'CATEGORY ' + clase, 'COMMENT ' + plano(m.name), 'HEADER_DATA_END',
+    '### Licencia: Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/', '### Si lo usas o lo mejoras, da crédito a las fuentes y comparte con la misma licencia.', ...(fuente.length ? ['### Fuente original: ' + plano(m.credit) + ' ' + plano(m.source) + '. Convertida por Plexo Electronics.'] : m.credit ? ['### No incluye los valores de ' + plano(m.credit) + ' (' + plano(m.license) + '): ' + plano(m.source)] : []),
+    'DIAGNOSIS_DATA_START', 'DIAGNOSIS_DATA_END', '', 'COMPONENTS_DATA_START', '### Component Category Value Comment', ...(fuente.length ? (f.parts || []).map(p => `${p[0]} ${p[1]} ${plano(p[2])}`) : []), 'COMPONENTS_DATA_END', '', 'NETS_DATA_START', '### Network Valuetype Value Comment', '### d = diode, v = voltage, r = resistance, a = alias, t = net comment', ...(fuente.length ? ['### De la fuente original'] : []), ...fuente, ...(nuestra.length ? ['### Confirmadas por la comunidad de Plexo Electronics'] : []), ...nuestra, 'NETS_DATA_END', ''].join('\n');
+  return { nombre: slug(m.maker) + '_' + slug(m.part) + '.txt', texto };
+}
+module.exports = { placa };

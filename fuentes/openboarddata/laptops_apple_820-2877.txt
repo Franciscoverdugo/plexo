@@ -1,0 +1,28 @@
+HEADER_DATA_START
+OBDATA_V002 https://openboarddata.org
+TIMESTAMP 1798133384
+BOARDPATH laptops/apple/820-2877
+ID 820-2877
+BRAND apple
+CATEGORY laptops
+COMMENT 
+HEADER_DATA_END
+### Released under the OBbL - https://opendatacommons.org/licenses/odbl/1-0/
+DIAGNOSIS_DATA_START
+DIAGNOSIS_DATA_END
+
+COMPONENTS_DATA_START
+### Component Category Value Comment
+### v = value, p = package, c = manufacturer code, r = rating, m = misc, s = status
+###
+COMPONENTS_DATA_END
+
+NETS_DATA_START
+### Network Valuetype Value Comment
+### d = diode, v = voltage, r = resistance, a = alias, t = net comment
+###
+PPBUS_S5_IMVP_VTT_ISNS/Default d 0.009 ''
+
+NETS_DATA_END
+
+### END

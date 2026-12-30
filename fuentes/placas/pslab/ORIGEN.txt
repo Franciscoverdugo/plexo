@@ -1,0 +1,4 @@
+https://github.com/fossasia/pslab-hardware
+commit c9d668747cf6cb6dd6fb204b8ea2e61044dfdfcc
+archivo schematics/PSLab.kicad_pcb
+licencia Apache-2.0

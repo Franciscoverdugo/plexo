@@ -1,0 +1,4 @@
+https://github.com/linux-automation/candleLightFD
+commit 76479c447ac21fadaa089d196ed7bc3833aa87ec
+archivo candleLightfd-S01.kicad_pcb
+licencia CERN-OHL-1.2

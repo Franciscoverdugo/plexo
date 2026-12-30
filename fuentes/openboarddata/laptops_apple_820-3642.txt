@@ -1,0 +1,47 @@
+HEADER_DATA_START
+OBDATA_V002 https://openboarddata.org
+TIMESTAMP 1798133431
+BOARDPATH laptops/apple/820-3642
+ID 820-3642
+BRAND apple
+CATEGORY laptops
+COMMENT 
+HEADER_DATA_END
+### Released under the OBbL - https://opendatacommons.org/licenses/odbl/1-0/
+DIAGNOSIS_DATA_START
+DIAGNOSIS_DATA_END
+
+COMPONENTS_DATA_START
+### Component Category Value Comment
+### v = value, p = package, c = manufacturer code, r = rating, m = misc, s = status
+###
+COMPONENTS_DATA_END
+
+NETS_DATA_START
+### Network Valuetype Value Comment
+### d = diode, v = voltage, r = resistance, a = alias, t = net comment
+###
+DP_INT_AUX_N/Default d OL '+'
+DP_INT_AUX_P/Default d OL '+'
+DP_INT_ML_N<0>/Default d OL '+'
+DP_INT_ML_N<1>/Default d OL '+'
+DP_INT_ML_N<2>/Default d OL '+'
+DP_INT_ML_N<3>/Default d OL '+'
+DP_INT_ML_P<0>/Default d OL '+'
+DP_INT_ML_P<1>/Default d OL '+'
+DP_INT_ML_P<2>/Default d OL '+'
+DP_INT_ML_P<3>/Default d OL '+'
+LCD_HPD_CONN/Default d OL '+'
+LED_RETURN_1/Default d 0.6291 '+'
+LED_RETURN_2/Default d 0.6284 '+'
+LED_RETURN_3/Default d 0.6290 '+'
+LED_RETURN_4/Default d 0.6278 '+'
+LED_RETURN_5/Default d 0.6294 '+'
+LED_RETURN_6/Default d 0.6132 '+'
+PP5VR3V3_SW_LCD/Default d 0.6050 '+'
+PPVOUT_S0_LCDBKLT/Default d 1.0774 '+'
+UNCONNECTED_243/Default d OL '+'
+
+NETS_DATA_END
+
+### END

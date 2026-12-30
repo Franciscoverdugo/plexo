@@ -1,0 +1,81 @@
+HEADER_DATA_START
+OBDATA_V002 https://openboarddata.org
+TIMESTAMP 1798133300
+BOARDPATH laptops/apple/820-01124
+ID 820-01124
+BRAND apple
+CATEGORY laptops
+COMMENT 
+HEADER_DATA_END
+### Released under the OBbL - https://opendatacommons.org/licenses/odbl/1-0/
+DIAGNOSIS_DATA_START
+DIAGNOSIS_DATA_END
+
+COMPONENTS_DATA_START
+### Component Category Value Comment
+### v = value, p = package, c = manufacturer code, r = rating, m = misc, s = status
+###
+COMPONENTS_DATA_END
+
+NETS_DATA_START
+### Network Valuetype Value Comment
+### d = diode, v = voltage, r = resistance, a = alias, t = net comment
+###
+AUD_CONN_HP_LEFT/Default d 0.675 ''
+AUD_CONN_HP_RIGHT/Default d 0.660 ''
+AUD_CONN_RING2/Default d 0.002 ''
+AUD_CONN_RING_SENSE/Default d OL ''
+AUD_CONN_SLEEVE/Default d 0.002 ''
+AUD_CONN_TIP_SENSE/Default d OL ''
+AUD_PWR_EN/Default d OL ''
+AUD_RING_SENSE/Default d 0.638 ''
+CODEC_INT_L/Default d 0.727 ''
+CODEC_RESET_L/Default d 0.728 ''
+CODEC_WAKE_L/Default d 0.722 ''
+I2C_RIO_SCL/Default d 0.409 ''
+I2C_RIO_SDA/Default d 0.408 ''
+I2S_CODEC_BCLK/Default d 0.590 ''
+I2S_CODEC_D2R/Default d 0.732 ''
+I2S_CODEC_LRCLK/Default d 0.696 ''
+I2S_CODEC_R2D/Default d 0.580 ''
+I2S_SPKRAMP_L_D2R/Default d 0.429 ''
+I2S_SPKRAMP_R_BCLK/Default d 0.413 ''
+I2S_SPKRAMP_R_D2R_R/Default d OL ''
+I2S_SPKRAMP_R_LRCLK_R/Default d 0.413 ''
+I2S_SPKRAMP_R_R2D/Default d 0.413 ''
+L83_FILT/Default d 0.780 ''
+L83_HSBIAS_FILT/Default d 0.720 ''
+MESA_BOOST_EN_CONN/Default d OL ''
+MESA_INT/Default d OL ''
+MESA_INT_CONN/Default d OL ''
+MESA_MENUKEY_L/Default d OL ''
+MESA_PWR_EN/Default d 0.571 ''
+PMU_ONOFF_CONN_L/Default d OL ''
+PP16V0_MESA_CONN/Default d 0.633 ''
+PP1V8_G3S/Default d 0.392 ''
+PP1V8_MESA_CONN/Default d 0.525 ''
+PP1V8_SLPS2R/Default d OL ''
+PP3V0_MESA_CONN/Default d 0.565 ''
+PPBUS_G3H/Default d 0.663 ''
+SMC_LID_RIGHT/Default d OL ''
+SPI_MESA_CLK/Default d OL ''
+SPI_MESA_CLK_CONN/Default d OL ''
+SPI_MESA_MISO/Default d OL ''
+SPI_MESA_MISO_CONN/Default d OL ''
+SPI_MESA_MOSI/Default d OL ''
+SPI_MESA_MOSI_CONN/Default d OL ''
+SPKRAMP_INT_L/Default d 0.413 ''
+SPKRAMP_RESET_L/Default d 0.415 ''
+SPKRAMP_R_AREG/Default d 0.552 ''
+SPKRAMP_R_BSTN/Default d 0.777 ''
+SPKRAMP_R_BSTP/Default d 0.777 ''
+SPKRAMP_R_DREG/Default d 0.543 ''
+SPKRAMP_R_OUTN/Default d 0.460 ''
+SPKRAMP_R_OUTP/Default d 0.457 ''
+SPKR_CONN_R_OUTN/Default d 0.460 ''
+SPKR_CONN_R_OUTP/Default d 0.457 ''
+SPKR_ID1/Default d OL ''
+
+NETS_DATA_END
+
+### END

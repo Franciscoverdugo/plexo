@@ -1,0 +1,12 @@
+const test = require('node:test'), assert = require('node:assert'), fs = require('fs'), os = require('os'), path = require('path'), { execFileSync } = require('child_process');
+process.env.DATA_DIR = fs.mkdtempSync(path.join(os.tmpdir(), 'placalab-cal-')); const ROOT = path.join(__dirname, '..'); execFileSync('node', ['server/contenido.cjs'], { cwd: ROOT, env: process.env });
+const Q = require('../server/calidad.cjs'), db = require('../server/db.cjs'), rev = { id: 'sistema', role: 'admin', org: 'sistema' }, no = { id: 'x', role: 'usuario', org: 'x' };
+test('tope de error: 60 sin errores da menos de 5 %', () => { assert.ok(Q.tope(0, 60) < .05 && Q.tope(0, 60) > .048); assert.ok(Math.abs(Q.tope(1, 60) - .0766) < .001); assert.equal(Q.tope(5, 5), 1); });
+test('solo revisores', () => { for (const f of [() => Q.resumen(no), () => Q.crear(no, { alcance: 'catalogo' })]) assert.throws(f, e => e.code === 403); assert.throws(() => Q.crear(rev, { alcance: 'constructor' }), e => e.code === 400); });
+for (const a of ['mediciones', 'catalogo', 'fichas', 'nuevas']) test('muestra de ' + a + ': 60 datos distintos con valor y enlace', () => { const m = Q.crear(rev, { alcance: a }); assert.equal(m.items.length, 60); assert.equal(new Set(m.items.map(x => x.clave)).size, 60); for (const x of m.items) { assert.ok(x.titulo && x.dato && x.valor, JSON.stringify(x)); assert.ok(x.fuente && /^https?:/.test(x.fuente.url), JSON.stringify(x)); } assert.equal(Q.crear(rev, { alcance: a }).id, m.id); });
+test('veredictos y cierre', () => {
+  let m = Q.crear(rev, { alcance: 'mediciones' }); assert.throws(() => Q.cerrar(rev, m.id)); const antes = m.items[0].clave; m = Q.marcar(rev, m.id, { n: 1, res: 'nose' }); assert.notEqual(m.items[0].clave, antes); assert.equal(m.cambiados, 1); assert.throws(() => Q.marcar(rev, m.id, { n: 1, res: 'mal' }), e => e.code === 400);
+  for (let n = 1; n <= 60; n++) m = Q.marcar(rev, m.id, { n, res: 'bien' }); assert.equal(m.res.dice, 'pasa'); assert.ok(m.res.tope <= 5); m = Q.marcar(rev, m.id, { n: 2, res: 'mal', nota: 'otro valor' }); assert.equal(m.res.dice, 'corrige'); m = Q.marcar(rev, m.id, { n: 3, res: 'peligro', nota: 'dice 5 V' }); assert.equal(m.res.dice, 'no');
+  m = Q.cerrar(rev, m.id); assert.ok(m.closed); assert.throws(() => Q.marcar(rev, m.id, { n: 3, res: 'bien' }), e => e.code === 400); assert.notEqual(Q.crear(rev, { alcance: 'mediciones' }).id, m.id); assert.equal(Q.resumen(rev).muestras.length, 5);
+});
+test.after(() => db.raw.close());

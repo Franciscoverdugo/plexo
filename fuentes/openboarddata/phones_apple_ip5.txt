@@ -1,0 +1,46 @@
+HEADER_DATA_START
+OBDATA_V002 https://openboarddata.org
+TIMESTAMP 1798133448
+BOARDPATH phones/apple/ip5
+ID ip5
+BRAND apple
+CATEGORY phones
+COMMENT 
+HEADER_DATA_END
+### Released under the OBbL - https://opendatacommons.org/licenses/odbl/1-0/
+DIAGNOSIS_DATA_START
+DIAGNOSIS_DATA_END
+
+COMPONENTS_DATA_START
+### Component Category Value Comment
+### v = value, p = package, c = manufacturer code, r = rating, m = misc, s = status
+###
+COMPONENTS_DATA_END
+
+NETS_DATA_START
+### Network Valuetype Value Comment
+### d = diode, v = voltage, r = resistance, a = alias, t = net comment
+###
+BATTERY_NTC_CONN/Default d 0.57 ''
+BATTERY_NTC_CONN/Default t .511 ''
+BATTERY_SWI_CONN/Default d 0.46 ''
+BATTERY_SWI_CONN/Default t .404 ''
+LCD_BL_CA_CONN/Default v 3.865 ''
+MIPI1D_VREG/Default v 0.916 ''
+PP1V0_SRAM/Default v 1.101 ''
+PP1V1_CPU0_FET/Default v 1.089 ''
+PP1V1_SOC/Default v 1.103 ''
+PP1V2_SDRAM/Default v 1.204 ''
+PP1V8/Default v 1.806 ''
+PP2V5_CAM0_AF_CONN/Default v 2.559 ''
+PP2V85_CAM_AVDD/Default v 2.860 ''
+PP3V0_NAND/Default v 3.001 ''
+PP3V0_PROX_IRLED/Default v 3.010 ''
+PP3V1_VIBE/Default v 3.005 ''
+PP_BATT_VCC/Default d 0.27 ''
+PP_BATT_VCC/Default t .3 ''
+PP_VCC_MAIN/Default v 4.618 ''
+
+NETS_DATA_END
+
+### END

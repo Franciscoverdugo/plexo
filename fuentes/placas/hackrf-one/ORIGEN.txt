@@ -1,0 +1,4 @@
+https://github.com/greatscottgadgets/hackrf
+commit 6166455ade2685559d2472e8ec8e178f5279bd14
+archivo hardware/hackrf-one/hackrf-one.kicad_pcb
+licencia CERN-OHL-P-2.0

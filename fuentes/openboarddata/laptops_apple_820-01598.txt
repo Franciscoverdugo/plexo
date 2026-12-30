@@ -1,0 +1,2251 @@
+HEADER_DATA_START
+OBDATA_V002 https://openboarddata.org
+TIMESTAMP 1798133305
+BOARDPATH laptops/apple/820-01598
+ID 820-01598
+BRAND apple
+CATEGORY laptops
+COMMENT 
+HEADER_DATA_END
+### Released under the OBbL - https://opendatacommons.org/licenses/odbl/1-0/
+DIAGNOSIS_DATA_START
+SECT_START Power
+NOTE_START Boot sequence
+* Valid external PSU, bat or charger
+[n:PBUS]
+[n:PP3V3_G3H_RTC]
+[n:PP3V3_G3H]
+
+VIN_RTC > VIN_RTC_UPPER_THRESHOLD
+[n:PP1V8_SLPS2R]
+
+[n:PMU_CLK32K_SOC]
+[n:PP1V8_AWAKE]
+[n:PP1V8_SLPS2R_PMUGPIO]
+[n:PP1V1_SLPS2R]
+[n:PP0V8_SLPS2R]
+[n:PP0V82_SLPDDR]
+[n:PP3V3_AWAKE]
+[n:PPVDDCPUSRAM_AWAKE]
+[n:PP0V9_SLPDDR]
+[n:PP1V1_SLPDDR_SOCFET_EN]
+[n:PP1V1_SLPDDR]
+[n:H9M_24MHz_CLK]
+[n:PP1V2_AWAKE]
+[n:PPVDDCPU_AWAKE]
+[n:PMU_SYS_ALIVE]
+[n:PMU_ACTIVE_READY]
+[n:PMU_COLD_RESET_L]
+
+H9M LOAD SECURE ROM, SMC BATTERY TRAP
+[n:PMU_PVDDMAIN_EN]
+[n:P3V3MAIN_PGOOD]
+[n:PP3V_G3H_RTC]
+[n:PMU_CLK32K_PCH]
+[n:PCH_RTC_RESET_L]
+[n:P5VG3S_EN]
+[n:PP5V_G3S]
+[n:P3V3G3S_EN]
+[n:PP3V3_G3S]
+[n:P1V8G3S_EN]
+[n:PP1V8_G3S]
+[n:P5VG3S_PGOOD]
+[n:PMU_CLK32K_WLANBT]
+
+SSD 4LANDING: OCARINA I2C WRITE POWER_STATE_TARGET=ACTIVE TO ENABLE SSD POEWR
+[n:SSD_PMU_RESET_L]
+[n:PPVCCQ_ANI_SSD0]
+[n:PP0V9_SSD0]
+[n:SSD0_VR_2V5_EN]
+[n:PP2V5_NAND_SSD0]
+[n:SSD0_OCARINA_WP_L]
+[n:SSD0_OCARINA_PFN]
+[n:SSD0_PCARINA_RESET_L]
+
+SSD 2LANDING: CALPE, CONFIGURE RAILS AND GPIOS TO ENABLE SSD POWER
+[n:PPVCCQ_ANI_SSD0]
+[n:PP0V9_SSD0]
+[n:SSD0_PMIC_DISCHARGE_EN]
+[n:SSD0_VR_2V5_EN]
+[n:PP2V5_NAND_SSD0]
+[n:SSD0_VR_P2V5_PGOOD]
+[n:SSD0_PMIC_RESET_L]
+
+SSD BEGINS POWER BUTTON MONITORING
+[n:PMU_ONOFF_L]
+[n:PP3V3_S5]
+[n:PP1V8_S5]
+[n:PPVPCORE_S5]
+[n:PP1V_PRIM]
+[n:SMC_RSMRST_L]
+[n:PM_RSMRST_L]
+
+SMC WAITS FOR eSPI_RESET# PIN 
+[n:PCH_PWRBTN_L]
+[n:PP1V8_S3]
+[n:PVDDQ_EN]
+[n:PP1V2_S3]
+[n:PVDDQ_PGOOD]
+[n:PP1V_S3]
+
+PCH DE-ASSERTS SLP_S3#, SLP_A#, SLP_LAN#, and SLP_WLAN# over eSPI
+[n:PVCCPLLOC_EN]
+[n:PP1V2_S0SW]
+[n:PP1V_S0SW]
+[n:PVCCIO_EN]
+[n:PVCCIO]
+[n:PVCCIO_PGOOD]
+[n:ALL_SYS_PWRGD]
+[n:CPU_VR_READY]
+[n:PM_SYSRST_L]
+[n:PM_PCH_PWROK]
+[n:PM_PCH_SYS_PWROK]
+
+DONE.
+NOTE_END
+SECT_END
+DIAGNOSIS_DATA_END
+
+COMPONENTS_DATA_START
+### Component Category Value Comment
+### v = value, p = package, c = manufacturer code, r = rating, m = misc, s = status
+###
+C1027 s -
+C1110 s -
+C1111 s -
+C1112 s -
+C1113 s -
+C1150 s -
+C1151 s -
+C1152 s -
+C1153 s -
+C1154 s -
+C1155 s -
+C1156 s -
+C1157 s -
+C3111 s -
+C3211 s -
+C3608 s -
+C3609 s -
+C4805 s -
+C4870 s -
+C4871 s -
+C5104 s -
+C5272 s -
+C5273 s -
+C5411 s -
+C5420 s -
+C5429 s -
+C5441 s -
+C5450 s -
+C5459 s -
+C5460 s -
+C54A0 s -
+C54A9 s -
+C54B0 s -
+C54B9 s -
+C5520 s -
+C5529 s -
+C5530 s -
+C5560 s -
+C5580 s -
+C5619 s -
+C5620 s -
+C5630 s -
+C5639 s -
+C5640 s -
+C5649 s -
+C5650 s -
+C5659 s -
+C5679 s -
+C5680 s -
+C5690 s -
+C5699 s -
+C56A9 s -
+C5700 s -
+C5701 s -
+C5702 s -
+C5703 s -
+C5705 s -
+C5706 s -
+C5710 s -
+C5711 s -
+C5712 s -
+C5713 s -
+C5715 s -
+C5716 s -
+C5739 s -
+C5770 s -
+C5780 s -
+C5920 s -
+C5939 s -
+C5940 s -
+C5949 s -
+C5960 s -
+C5969 s -
+C7016 s -
+C7071 s -
+C7218 s -
+C7228 s -
+C7278 s -
+C7418 s -
+C7428 s -
+C7674 s -
+C7694 s -
+C7882 s -
+C7884 s -
+C78B4 s -
+C78B5 s -
+C78B8 s -
+C78B9 s -
+C78C0 s -
+C78C1 s -
+C8051 s -
+C8110 s -
+C8120 s -
+C8213 s -
+C8223 s -
+C8290 s -
+C8401 s -
+C8430 s -
+C8442 s -
+C8531 s -
+C8532 s -
+C8681 s -
+C8682 s -
+C8685 s -
+C8781 s -
+C8782 s -
+C8785 s -
+C8881 s -
+C8882 s -
+C8885 s -
+C9020 s -
+C9605 s -
+C9620 s -
+CE001 s -
+CE002 s -
+CE003 s -
+CE004 s -
+CE005 s -
+CE006 s -
+CE007 s -
+CE010 s -
+D3001 s -
+D3398 s -
+D3399 s -
+D5530 s -
+DS0601 s -
+DSE000 s -
+DSE001 s -
+DSE002 s -
+DSE003 s -
+DSE004 s -
+DSE005 s -
+DSE006 s -
+DZ6709 s -
+DZ6710 s -
+DZ6711 s -
+DZ6712 s -
+DZ6713 s -
+DZ6714 s -
+DZ6715 s -
+DZ6716 s -
+DZ6717 s -
+DZ6718 s -
+DZ6719 s -
+F6700 s -
+J1301 s -
+J1800 s -
+J3000 s -
+J3001 s -
+J3002 s -
+J3850 s -
+J3860 s -
+J6000 s -
+J9600 s -
+JC410 s -
+JE001 s -
+L4870 s -
+L7823 s -
+L7824 s -
+Q0601 s -
+Q5530 s -
+Q5531 s -
+Q9620 s -
+Q9621 s -
+QE000 s -
+QE001 s -
+QE090 s -
+QE091 s -
+R0690 s -
+R0691 s -
+R1369 s -
+R1380 s -
+R1381 s -
+R1382 s -
+R1383 s -
+R1384 s -
+R1385 s -
+R1902 s -
+R2007 s -
+R2021 s -
+R2022 s -
+R2837 s -
+R3022 s -
+R3023 s -
+R3080 s -
+R3086 s -
+R3087 s -
+R3088 s -
+R3089 s -
+R3094 s -
+R3610 s -
+R3611 s -
+R3612 s -
+R3613 s -
+R3713 s -
+R3716 s -
+R3720 s -
+R3781 s -
+R3782 s -
+R3783 s -
+R3784 s -
+R3801 s -
+R3802 s -
+R4700 s -
+R4701 s -
+R4702 s -
+R4715 s -
+R4720 s -
+R4721 s -
+R4820 s -
+R5210 s -
+R5211 s -
+R5262 s -
+R5263 s -
+R5264 s -
+R5267 s -
+R5268 s -
+R5269 s -
+R5272 s -
+R5273 s -
+R5274 s -
+R5420 s -
+R5425 s -
+R5429 s -
+R5440 s -
+R5455 s -
+R5459 s -
+R5483 s -
+R54A0 s -
+R54A5 s -
+R54A9 s -
+R54B0 s -
+R54B5 s -
+R54B9 s -
+R5520 s -
+R5525 s -
+R5529 s -
+R5530 s -
+R5531 s -
+R5532 s -
+R5533 s -
+R5534 s -
+R5535 s -
+R5536 s -
+R5545 s -
+R5546 s -
+R5547 h n
+R5547 s -
+R5548 s -
+R5581 s -
+R5582 s -
+R5583 s -
+R5584 s -
+R5585 s -
+R5586 s -
+R5588 s -
+R558C s -
+R5615 s -
+R5619 s -
+R5630 s -
+R5635 s -
+R5639 s -
+R5640 s -
+R5645 s -
+R5649 s -
+R5650 s -
+R5655 s -
+R5659 s -
+R5675 s -
+R5679 s -
+R5680 s -
+R5690 s -
+R5695 s -
+R5699 s -
+R56A5 s -
+R56A9 s -
+R5700 s -
+R5710 s -
+R5712 s -
+R5739 s -
+R5780 s -
+R5939 s -
+R5940 s -
+R5945 s -
+R5949 s -
+R5965 s -
+R5969 s -
+R6600 s -
+R6648 s -
+R6650 s -
+R6854 s -
+R6868 s -
+R6872 s -
+R6874 s -
+R6907 v 0
+R6958 s -
+R7107 s -
+R7139 s -
+R7141 s -
+R7169 s -
+R7176 s -
+R7177 s -
+R7196 s -
+R7199 s -
+R7218 s -
+R7228 s -
+R7278 s -
+R7418 s -
+R7428 s -
+R7650 s -
+R7674 s -
+R7676 s -
+R7694 s -
+R7696 s -
+R7816 s -
+R8017 s -
+R8018 s -
+R8019 s -
+R8020 s -
+R8022 s -
+R8023 s -
+R8110 s -
+R8116 s -
+R8295 s -
+R8502 s -
+R8503 s -
+R8603 s -
+R8630 s -
+R8680 s -
+R8681 s -
+R8682 s -
+R8730 s -
+R8780 s -
+R8781 s -
+R8782 s -
+R8830 s -
+R8880 s -
+R8881 s -
+R8882 s -
+R9040 s -
+R9047 s -
+R9051 s -
+R9605 s -
+R9606 s -
+R9610 s -
+R9615 s -
+R9617 s -
+R9618 s -
+R9620 s -
+R9621 s -
+R9622 s -
+R9623 s -
+R9624 s -
+R9625 s -
+R9652 s -
+R9653 s -
+R9654 s -
+R9674 s -
+RE012 s -
+RE015 s -
+RE016 s -
+RE017 s -
+RE018 s -
+RE019 s -
+RE020 s -
+RE021 s -
+RE022 s -
+RE023 s -
+RE024 s -
+RE025 s -
+RE026 s -
+RE027 s -
+RE091 s -
+RE092 s -
+RE093 s -
+RE095 s -
+SE028 s -
+SE030 s -
+SE032 s -
+U3200 M n
+U3200 h n
+U3200 s n
+U3620 s -
+U3630 s -
+U4870 s -
+U5272 s -
+U5410 s -
+U5420 s -
+U5440 s -
+U5450 s -
+U5460 s -
+U54A0 s -
+U54B0 s -
+U5500 s -
+U5520 s -
+U5530 s -
+U5560 s -
+U5580 s -
+U5620 s -
+U5630 s -
+U5640 s -
+U5650 s -
+U5680 s -
+U5690 s -
+U5700 s -
+U5710 s -
+U5770 s -
+U5780 s -
+U5920 s -
+U5940 s -
+U5960 s -
+U7800 s n
+U8213 s -
+U8291 s -
+U9600 s -
+UE010 s -
+UE020 s -
+COMPONENTS_DATA_END
+
+NETS_DATA_START
+### Network Valuetype Value Comment
+### d = diode, v = voltage, r = resistance, a = alias, t = net comment
+###
+###/Default Released under 'the+OBbL+-+https%3A%2F%2Fopendatacommons.org%2Flicenses%2Fodbl%2F1-0%2F'
+$NONE$288/Default d OL '+'
+$NONE$289/Default d OL '+'
+$NONE$290/Default d OL '+'
+$NONE$291/Default d OL '+'
+$NONE$337/Default d OL '+'
+$NONE$338/Default d OL '+'
+$NONE$339/Default d OL '+'
+$NONE$340/Default d OL '+'
+$NONE$341/Default d OL '+'
+$NONE$342/Default d OL '+'
+$NONE$343/Default d OL '+'
+$NONE$387/Default d OL '+'
+$NONE$388/Default d OL '+'
+$NONE$389/Default d OL '+'
+$NONE$390/Default d OL '+'
+$NONE$391/Default d OL '+'
+*/Default Valid external 'PSU%2C+bat+or+charger'
+1V8_SWCH_EN/Default d OL ''
+1V8_SWCH_SLEW/Default d OL ''
+50_ANT_C0/Default d OL ''
+50_ANT_C1/Default d OL ''
+ACCEL_INT1/Default d 0.487 ''
+ACT_GND/Default d 0.000 ''
+ADC2_REFCOMP/Default d OL ''
+ALL_SYS_PWRGD/Default d 0.719 ''
+ALL_SYS_PWRGD_R/Default d 0.511 ''
+AON_SLEEP1_RESET_L/Default d 0.432 ''
+AUD_CONN_HP_LEFT/Default d 0.710 ''
+AUD_CONN_HP_RIGHT/Default d 0.715 ''
+AUD_CONN_HP_SENSE_L/Default d 1.300 ''
+AUD_CONN_HP_SENSE_R/Default d 1.300 ''
+AUD_CONN_RING2/Default d 0.0013 '+'
+AUD_CONN_RING2_XW/Default d 0.6268 '+'
+AUD_CONN_RING_SENSE/Default d 0.6254 '+'
+AUD_CONN_SLEEVE/Default d 0.0013 '+'
+AUD_CONN_SLEEVE_XW/Default d 0.6270 '+'
+AUD_CONN_TIP_SENSE/Default d 1.3625 '+'
+AUD_DMIC0_DATA_CONN/Default d 0.562 ''
+AUD_DMIC1_DATA_CONN/Default d 0.566 ''
+AUD_HP_PORT_CH_GND/Default d 0.001 ''
+AUD_HP_PORT_L/Default d 0.710 ''
+AUD_HP_PORT_R/Default d 0.715 ''
+AUD_HP_PORT_US_GND/Default d 0.001 ''
+AUD_HP_SENSE_L/Default d 1.300 ''
+AUD_HP_SENSE_R/Default d 1.300 ''
+AUD_HS_MIC_N/Default d 0.633 ''
+AUD_HS_MIC_P/Default d 0.633 ''
+AUD_PWR_EN/Default d 0.783 ''
+AUD_RING_SENSE/Default d 0.640 ''
+AUD_TIP_SENSE/Default d 1.460 ''
+BKLT_EN_R/Default d 0.548 ''
+BKLT_PWM_KEYB/Default d 0.548 ''
+BKLT_SCL/Default d 0.543 ''
+BKLT_SD/Default d 0.597 ''
+BKLT_SDA/Default d 0.542 ''
+BKLT_SENSE_OUT/Default d 0.742 ''
+BOARDPATH/Default   ''
+BOARD_REV0/Default d 0.482 ''
+BOARD_REV2/Default d 0.478 ''
+BOOT_CONFIG0/Default d 0.483 ''
+BOOT_CONFIG1/Default d 0.482 ''
+BOOT_CONFIG2/Default d 0.483 ''
+BRAND/Default   ''
+BT_AUDIO_SYNC/Default d 0.555 ''
+BT_GPIO_4/Default d 0.552 ''
+BT_GPIO_5/Default d 0.550 ''
+BT_PWR_EN/Default d 0.781 ''
+BT_SFLASH_CS_L/Default d 0.700 ''
+BT_SFLASH_HOLD_L/Default d 0.672 ''
+BT_SFLASH_WP_L/Default d 0.676 ''
+BT_SPI2_CLK/Default d 0.608 ''
+BT_SPI2_CLK_R/Default d OL ''
+BT_SPI2_CSN/Default d 0.624 ''
+BT_SPI2_CSN_R/Default d OL ''
+BT_SPI2_MISO/Default d 0.603 ''
+BT_SPI2_MISO_R/Default d OL ''
+BT_SPI2_MOSI/Default d 0.611 ''
+BT_SPI2_MOSI_R/Default d OL ''
+CATEGORY/Default   ''
+CATERR_LED_A/Default d OL ''
+CATERR_LED_G/Default d OL ''
+CATERR_LED_K/Default d OL ''
+CHGR_AMON/Default d 0.628 ''
+CHGR_AUX_DET/Default d 0.634 ''
+CHGR_BGATE/Default d 0.631 ''
+CHGR_BMON/Default d 0.628 ''
+CHGR_BOOT1/Default d 0.592 ''
+CHGR_BOOT1_RC/Default d 0.591 ''
+CHGR_BOOT2/Default d 0.588 ''
+CHGR_BOOT2_RC/Default d 0.587 ''
+CHGR_COMP/Default d 0.630 ''
+CHGR_CSI_N/Default d 0.560 ''
+CHGR_CSI_P/Default d 0.560 ''
+CHGR_CSI_R_N/Default d 0.559 ''
+CHGR_CSI_R_N/Default v 20.000 ''
+CHGR_CSI_R_P/Default d 0.559 ''
+CHGR_CSI_R_P/Default v 20.000 ''
+CHGR_CSO_N/Default d 0.473 ''
+CHGR_CSO_P/Default d 0.473 ''
+CHGR_CSO_R_N/Default d 0.474 ''
+CHGR_CSO_R_P/Default d 0.474 ''
+CHGR_EN_MVR/Default d 0.610 ''
+CHGR_EN_MVR/Default v 5,000 ''
+CHGR_EN_MVR_R/Default d 0.610 ''
+CHGR_EN_MVR_R/Default v 5,000 ''
+CHGR_GATE_Q1/Default d 0.740 ''
+CHGR_GATE_Q2/Default d 0.463 ''
+CHGR_GATE_Q3/Default d 0.465 ''
+CHGR_GATE_Q4/Default d 0.711 ''
+CHGR_INT_L/Default d 0.621 ''
+CHGR_LX1/Default d 0.490 ''
+CHGR_LX1/Default r 305.800R ''
+CHGR_LX1/Default v 12.600 ''
+CHGR_LX2/Default d 0.490 ''
+CHGR_LX2/Default v 12.600 ''
+CHGR_RST_IN/Default d 0.625 ''
+CHGR_RST_IN_R/Default d 0.690 ''
+CHGR_VBAT/Default d 0.647 ''
+CHGR_VDDA/Default d 0.460 ''
+CHGR_VDDP/Default d 0.459 ''
+CODEC_INT_L/Default d 0.490 ''
+CODEC_LDO_EN/Default d 0.786 ''
+CODEC_RESET_L/Default d 0.487 ''
+CODEC_WAKE_L/Default d 0.484 ''
+COMMENT/Default   ''
+COMP_A_CPUGT/Default d 0.635 ''
+COMP_A_CPUGT_L/Default d OL ''
+COMP_B_CPUCORE/Default d 0.635 ''
+COMP_B_CPUCORE_L/Default d OL ''
+COMP_C_CPUSA/Default d 0.635 ''
+COMP_C_CPUSA_L/Default d OL ''
+CORE_ISUMN_R/Default d 1.016 ''
+CPUCORE1_DRVH/Default d OL ''
+CPUCORE2_DRVH/Default d OL ''
+CPUCORE2_GL0/Default d 0.436 ''
+CPUCORE_FCCM/Default d 0.614 ''
+CPUCORE_ISEN1/Default d 0.637 ''
+CPUCORE_ISEN2/Default d 0.637 ''
+CPUCORE_ISNS1_N/Default d 0.007 ''
+CPUCORE_ISNS1_N/Default r 6.400R ''
+CPUCORE_ISNS1_N/Default v 1.500 ''
+CPUCORE_ISNS1_P/Default d 0.007 ''
+CPUCORE_ISNS1_P/Default r 6.400R ''
+CPUCORE_ISNS1_P/Default v 1.500 ''
+CPUCORE_ISNS2_N/Default d 0.007 ''
+CPUCORE_ISNS2_N/Default r 6.400R ''
+CPUCORE_ISNS2_N/Default v 1.500 ''
+CPUCORE_ISNS2_P/Default d 0.007 ''
+CPUCORE_ISNS2_P/Default r 6.400R ''
+CPUCORE_ISNS2_P/Default v 1.500 ''
+CPUCORE_ISUMN/Default d 0.008 ''
+CPUCORE_ISUMN/Default r 8.100R ''
+CPUCORE_ISUMN_R/Default d 0.486 ''
+CPUCORE_ISUMP/Default d 0.487 ''
+CPUCORE_PSYS/Default d 0.632 ''
+CPUCORE_PWM1/Default d 0.622 ''
+CPUCORE_PWM2/Default d 0.623 ''
+CPUCORE_SW1/Default d 0.007 ''
+CPUCORE_SW1/Default r 6.400R ''
+CPUCORE_SW1/Default v 1.500 ''
+CPUCORE_SW2/Default d 0.007 ''
+CPUCORE_SW2/Default r 6.400R ''
+CPUCORE_SW2/Default v 1.500 ''
+CPUDDR_IOUT/Default d OL ''
+CPUGT1_DRVH/Default d OL ''
+CPUGT1_GL0/Default d 0.440 ''
+CPUGT2_DRVH/Default d OL ''
+CPUGTVSENSE_IN/Default d 0.009 ''
+CPUGTVSENSE_IN/Default r 8.600R ''
+CPUGT_BOOT1/Default d 0.616 ''
+CPUGT_BP1/Default d 0.610 ''
+CPUGT_BP2/Default d 0.608 ''
+CPUGT_FCCM/Default d 0.613 ''
+CPUGT_ISEN1/Default d 0.638 ''
+CPUGT_ISEN2/Default d 0.637 ''
+CPUGT_ISNS1_N/Default d 0.007 ''
+CPUGT_ISNS1_N/Default r 6.700R ''
+CPUGT_ISNS1_N/Default v 1.500 ''
+CPUGT_ISNS1_P/Default d 0.007 ''
+CPUGT_ISNS1_P/Default r 6.700R ''
+CPUGT_ISNS1_P/Default v 1.500 ''
+CPUGT_ISNS2_N/Default d 0.007 ''
+CPUGT_ISNS2_N/Default r 6.700R ''
+CPUGT_ISNS2_N/Default v 1.500 ''
+CPUGT_ISNS2_P/Default d 0.007 ''
+CPUGT_ISNS2_P/Default r 6.700R ''
+CPUGT_ISNS2_P/Default v 1.500 ''
+CPUGT_ISUMN/Default d 0.009 ''
+CPUGT_ISUMN/Default r 8.200R ''
+CPUGT_ISUMN_R/Default d 0.485 ''
+CPUGT_ISUMP/Default d 0.488 ''
+CPUGT_ISUM_IOUT/Default d OL ''
+CPUGT_PHASE1/Default d 0.008 ''
+CPUGT_PHASE1/Default r 7.900R ''
+CPUGT_PWM1/Default d 0.623 ''
+CPUGT_PWM2/Default d 0.622 ''
+CPUGT_SW1/Default d 0.007 ''
+CPUGT_SW1/Default r 6.700R ''
+CPUGT_SW1_SNUB/Default d OL ''
+CPUGT_SW2/Default d 0.007 ''
+CPUREGMISCP5V_IOUT/Default d OL ''
+CPUSAVSENSE_IN/Default d 0.030 ''
+CPUSAVSENSE_IN/Default r 29.900R ''
+CPUSA_DRVH/Default d 0.605 ''
+CPUSA_FCCM/Default d 0.623 ''
+CPUSA_GL0/Default d 0.432 ''
+CPUSA_ISNS_N/Default d 0.045 ''
+CPUSA_ISNS_N/Default r 45.000R ''
+CPUSA_ISNS_P/Default d 0.045 ''
+CPUSA_ISNS_P/Default r 44.300R ''
+CPUSA_ISNS_R_N/Default d 0.037 ''
+CPUSA_ISNS_R_N/Default r 36.000R ''
+CPUSA_ISNS_R_N/Default v 1.150 ''
+CPUSA_ISNS_R_P/Default d 0.037 ''
+CPUSA_ISNS_R_P/Default r 36.000R ''
+CPUSA_ISNS_R_P/Default v 1.150 ''
+CPUSA_ISUMN/Default d 0.037 ''
+CPUSA_ISUMN/Default r 36.000R ''
+CPUSA_ISUMN_R/Default d 0.501 ''
+CPUSA_ISUMP/Default d 0.584 ''
+CPUSA_PWM/Default d 0.623 ''
+CPUVCCIO_IOUT/Default d OL ''
+CPUVR_ISUM_IOUT/Default d OL ''
+CPUVR_SWSA/Default d 0.031 ''
+CPUVR_VIDALERT_L_R/Default d 0.320 ''
+CPUVR_VIDSCLK_R/Default d 0.320 ''
+CPUVR_VIDSOUT_R/Default d 0.269 ''
+CPU_C10_GATE_L/Default d 0.755 ''
+CPU_CATERR_L/Default d 0.258 ''
+CPU_CFG<0>/Default d 0.2931 '+'
+CPU_CFG<10>/Default d 0.2916 '+'
+CPU_CFG<11>/Default d 0.2932 '+'
+CPU_CFG<12>/Default d 0.2929 '+'
+CPU_CFG<13>/Default d 0.2915 '+'
+CPU_CFG<14>/Default d 0.2932 '+'
+CPU_CFG<15>/Default d 0.2930 '+'
+CPU_CFG<16>/Default d 0.2934 '+'
+CPU_CFG<17>/Default d 0.2946 '+'
+CPU_CFG<18>/Default d 0.2940 '+'
+CPU_CFG<19>/Default d 0.2925 '+'
+CPU_CFG<1>/Default d 0.2920 '+'
+CPU_CFG<2>/Default d 0.2924 '+'
+CPU_CFG<3>/Default d 0.2929 '+'
+CPU_CFG<4>/Default d 0.2760 '+'
+CPU_CFG<5>/Default d 0.2929 '+'
+CPU_CFG<6>/Default d 0.2927 '+'
+CPU_CFG<7>/Default d 0.2905 '+'
+CPU_CFG<8>/Default d 0.2909 '+'
+CPU_CFG<9>/Default d 0.2912 '+'
+CPU_DDDR0_ALERT_L/Default d 0.001 ''
+CPU_DDDR0_ALERT_L/Default r 0.300R ''
+CPU_DDDR1_ALERT_L/Default d 0.001 ''
+CPU_DDDR1_ALERT_L/Default r 0.300R ''
+CPU_DIMMA_VREFDQ/Default d 0.388 ''
+CPU_DIMMB_VREFDQ/Default d 0.388 ''
+CPU_DIMM_VREFCA/Default d 0.381 ''
+CPU_IST_TRIG/Default d 0.357 ''
+CPU_PECI/Default d 0.471 ''
+CPU_PECI_R/Default d 0.303 ''
+CPU_PROCHOT_L/Default d 0.466 ''
+CPU_PROCHOT_OUT_L/Default d 0.488 ''
+CPU_PROCHOT_R_L/Default d 0.307 ''
+CPU_VCCEOPIOSENSE_N/Default d 0.002 ''
+CPU_VCCEOPIOSENSE_N/Default r 1.400R ''
+CPU_VCCEOPIOSENSE_P/Default d 0.127 ''
+CPU_VCCEOPIOSENSE_XW/Default d 0.002 ''
+CPU_VCCEOPIOSENSE_XW/Default r 1.400R ''
+CPU_VCCGTSENSE_N/Default d 0.002 ''
+CPU_VCCGTSENSE_N/Default r 1.500R ''
+CPU_VCCGTSENSE_P/Default d 0.009 ''
+CPU_VCCIOSENSE_N/Default d 0.001 ''
+CPU_VCCIOSENSE_N/Default r 1.100R ''
+CPU_VCCIOSENSE_P/Default d 0.134 ''
+CPU_VCCIOSENSE_R/Default d 0.216 ''
+CPU_VCCIOSENSE_XW/Default d 0.001 ''
+CPU_VCCIOSENSE_XW/Default r 1.300R ''
+CPU_VCCSASENSE_N/Default d 0.003 ''
+CPU_VCCSASENSE_P/Default d 0.038 ''
+CPU_VCCSENSE_N/Default d 0.003 ''
+CPU_VCCSENSE_P/Default d 0.010 ''
+CPU_VCCST_PWRGD/Default d 0.526 ''
+CPU_VIDALERT_L/Default d 0.303 ''
+CPU_VIDSCLK/Default d 0.257 ''
+CPU_VIDSOUT/Default d 0.259 ''
+CPU_VR_EN_R/Default d 0.513 ''
+CPU_VR_PROCHOT_L/Default d 0.530 ''
+CPU_VR_READY/Default d 0.608 ''
+CPU_ZVM_L/Default d 0.402 ''
+CSI2_COMP/Default d 0.101 ''
+DDRREG_VTTSNS/Default d 0.155 ''
+DEBUG_JTAG_SOC_TDI/Default d 0.4598 '+'
+DEBUG_JTAG_SOC_TDO/Default d 0.4582 '+'
+DFR3V3_IOUT/Default d OL ''
+DFR_DISP_INT/Default d 0.485 ''
+DFR_DISP_RESET_L/Default d 0.485 ''
+DFR_DISP_TE/Default d 0.486 ''
+DFR_DISP_VSYNC/Default d OL '+'
+DFR_PWR_EN/Default d 0.481 ''
+DFR_PWR_EN_R/Default d 0.565 ''
+DFR_TOUCH_CLK32K_RESET_L/Default d 0.487 ''
+DFR_TOUCH_INT_L/Default d 0.482 ''
+DFR_TOUCH_LID_OPEN_L/Default d OL '+'
+DFR_TOUCH_RESET_L/Default d 0.485 ''
+DFUMUX_SEL/Default d OL '+'
+DP_INT_HPD/Default d OL ''
+DP_INT_HPD_L/Default d 0.484 ''
+DP_INT_HPD_MASK/Default d 0.470 ''
+DP_XA_HPD/Default d 0.591 ''
+DP_XB_HPD/Default d 0.588 ''
+EADC1_CH2/Default d OL ''
+EADC1_P3V3_DFR_ISENSE/Default d OL ''
+EADC1_P3V3_KBD_ISENSE/Default d OL ''
+EADC2_CH2/Default d OL ''
+EADC2_CH5/Default d OL ''
+EADC2_KBBLT_ISENSE/Default d OL ''
+EADC2_MESA_ISENSE/Default d OL ''
+EADC2_P1V8_LPDDR/Default d OL ''
+EADC2_P3V3_TPAD_ISENSE/Default d OL ''
+EADC2_P5V_LCD_ISENSE/Default d OL ''
+EADC2_SPKRAMPR_ISENSE/Default d OL ''
+EDP_AUXCH_N/Default d 0.261 ''
+EDP_AUXCH_P/Default d 0.262 ''
+EDP_BKLT_EN/Default d 0.552 ''
+EDP_BKLT_PWM/Default d 0.8150 '+'
+EDP_COMP/Default d 0.159 ''
+EDP_ML_N<0>/Default d 0.2612 '+'
+EDP_ML_N<1>/Default d 0.263 ''
+EDP_ML_N<2>/Default d 0.264 ''
+EDP_ML_N<3>/Default d 0.263 ''
+EDP_ML_P<0>/Default d 0.264 ''
+EDP_ML_P<1>/Default d 0.262 ''
+EDP_ML_P<2>/Default d 0.262 ''
+EDP_ML_P<3>/Default d 0.263 ''
+EDP_PANEL_PWR_BUF_EN/Default d 0.717 ''
+EDP_PANEL_PWR_DLY_EN/Default d 0.704 ''
+EDP_PANEL_PWR_EN/Default d 0.570 ''
+EMMC_RCOMP/Default d 0.201 ''
+ENET_CLKREQ_L/Default d 0.486 ''
+ESPI_CS_L/Default d 0.477 ''
+ESPI_IO<0>/Default d 0.492 ''
+ESPI_IO<1>/Default d 0.492 ''
+ESPI_IO<2>/Default d 0.492 ''
+ESPI_IO<3>/Default d 0.492 ''
+ESPI_RESET_L/Default d 0.477 ''
+FAN_RT_PWM/Default d 0.7551 '+'
+FAN_RT_TACH/Default d OL '+'
+FB_A_CPUGT/Default d 0.615 ''
+FB_A_GT_R/Default d 1.622 ''
+FB_A_GT_RC/Default d 1.337 ''
+FB_B_CORE_R/Default d 1.626 ''
+FB_B_CORE_RC/Default d 1.338 ''
+FB_B_CPUCORE/Default d 0.619 ''
+FB_CORE_R/Default d 0.009 ''
+FB_C_CPUSA/Default d 0.616 ''
+FB_C_SA_R/Default d 1.619 ''
+FB_C_SA_RC/Default d 1.424 ''
+FB_GT_R/Default d 0.009 ''
+FB_SA_R/Default d 0.038 ''
+GND/Default d 0.0005 '+'
+GND_FAN/Default d 0.000 ''
+GND_SMC_AVSS/Default d 0.000 ''
+I2C_ALS_SCL/Default d 0.480 ''
+I2C_ALS_SCL_R/Default d 0.476 ''
+I2C_ALS_SDA/Default d 0.477 ''
+I2C_ALS_SDA_R/Default d 0.478 ''
+I2C_BKLT_SCL/Default d 0.545 ''
+I2C_BKLT_SDA/Default d 0.545 ''
+I2C_CODEC_SCL/Default d 0.483 ''
+I2C_CODEC_SDA/Default d 0.483 ''
+I2C_DFR_SCL/Default d 0.481 ''
+I2C_DFR_SCL_R/Default d 0.497 ''
+I2C_DFR_SDA/Default d 0.480 ''
+I2C_DFR_SDA_R/Default d 0.497 ''
+I2C_DISP_3V3_SCL/Default d 0.4829 '+'
+I2C_DISP_3V3_SDA/Default d 0.4834 '+'
+I2C_DISP_LS_EN/Default d 0.487 ''
+I2C_DISP_SCL/Default d 0.458 ''
+I2C_DISP_SDA/Default d 0.457 ''
+I2C_FTCAM_DSBL_SCL/Default d 0.636 ''
+I2C_FTCAM_DSBL_SDA/Default d 0.636 ''
+I2C_FTCAM_ISOL_SCL/Default d 0.746 ''
+I2C_FTCAM_ISOL_SDA/Default d 0.7409 '+'
+I2C_FTCAM_SCL_R/Default d 0.477 ''
+I2C_FTCAM_SDA_R/Default d 0.478 ''
+I2C_KBD_SCL/Default d OL '+'
+I2C_KBD_SDA/Default d OL '+'
+I2C_PWR_SCL/Default d 0.484 ''
+I2C_PWR_SCL_R1/Default d 0.483 ''
+I2C_PWR_SCL_R2/Default d 0.482 ''
+I2C_PWR_SDA/Default d 0.483 ''
+I2C_PWR_SDA_R1/Default d 0.481 ''
+I2C_PWR_SDA_R2/Default d 0.481 ''
+I2C_SENSE_5V_SCL/Default d OL ''
+I2C_SENSE_5V_SCL_R1/Default d OL ''
+I2C_SENSE_5V_SCL_R2/Default d OL ''
+I2C_SENSE_5V_SDA/Default d OL ''
+I2C_SENSE_5V_SDA_R1/Default d OL ''
+I2C_SENSE_5V_SDA_R2/Default d OL ''
+I2C_SENSE_SCL/Default d 0.482 ''
+I2C_SENSE_SCL_R1/Default d 0.479 ''
+I2C_SENSE_SCL_R2/Default d OL ''
+I2C_SENSE_SDA/Default d 0.483 ''
+I2C_SENSE_SDA_R1/Default d 0.479 ''
+I2C_SENSE_SDA_R2/Default d OL ''
+I2C_SEP_SCL/Default d 0.478 ''
+I2C_SEP_SDA/Default d 0.477 ''
+I2C_SNS0_S0_SCL/Default d 0.475 ''
+I2C_SNS0_S0_SDA/Default d 0.475 ''
+I2C_SPKRAMP_L_SCL/Default d 0.388 ''
+I2C_SPKRAMP_L_SDA/Default d 0.388 ''
+I2C_SPKRAMP_R_SCL/Default d 0.388 ''
+I2C_SPKRAMP_R_SDA/Default d 0.387 ''
+I2C_SSD_SCL/Default d 0.484 ''
+I2C_SSD_SDA/Default d 0.484 ''
+I2C_TBT_XA_INT_L/Default d 0.5990 '+'
+I2C_TBT_XB_INT_L/Default d 0.5747 '+'
+I2C_TBT_X_SCL/Default d 0.5278 '+'
+I2C_TBT_X_SDA/Default d 0.5286 '+'
+I2C_THMSNS_SCL/Default d 0.477 ''
+I2C_THMSNS_SCL_R0/Default d 0.476 ''
+I2C_THMSNS_SCL_R1/Default d 0.476 ''
+I2C_THMSNS_SCL_R2/Default d 0.480 ''
+I2C_THMSNS_SDA/Default d 0.477 ''
+I2C_THMSNS_SDA_R0/Default d 0.475 ''
+I2C_THMSNS_SDA_R1/Default d 0.475 ''
+I2C_THMSNS_SDA_R2/Default d 0.480 ''
+I2C_TPAD_3V3_SCL/Default d 0.9443 '+'
+I2C_TPAD_3V3_SCL_R/Default d 0.986 ''
+I2C_TPAD_3V3_SDA/Default d 0.9372 '+'
+I2C_TPAD_3V3_SDA_R/Default d 0.979 ''
+I2C_UPC_SCL/Default d 0.474 ''
+I2C_UPC_SDA/Default d 0.476 ''
+I2C_UPC_XA_DBG_CTL_SCL/Default d 0.599 ''
+I2C_UPC_XA_DBG_CTL_SDA/Default d 0.598 ''
+I2C_UPC_XB_DBG_CTL_SCL/Default d 0.590 ''
+I2C_UPC_XB_DBG_CTL_SDA/Default d 0.591 ''
+I2C_UPC_X_SCL2/Default d 0.476 ''
+I2C_UPC_X_SDA2/Default d 0.479 ''
+I2S_CODEC_BCLK/Default d 0.481 ''
+I2S_CODEC_D2R/Default d 0.479 ''
+I2S_CODEC_LRCLK_R/Default d 0.490 ''
+I2S_CODEC_R2D/Default d 0.455 ''
+I2S_SPKRAMP_L_BCLK/Default d 0.389 ''
+I2S_SPKRAMP_L_D2R/Default d 0.380 ''
+I2S_SPKRAMP_L_D2R_R1/Default d 0.385 ''
+I2S_SPKRAMP_L_D2R_R2/Default d 0.387 ''
+I2S_SPKRAMP_L_LRCLK_R/Default d 0.387 ''
+I2S_SPKRAMP_L_R2D/Default d 0.388 ''
+I2S_SPKRAMP_R_BCLK/Default d 0.389 ''
+I2S_SPKRAMP_R_D2R_R2/Default d 0.389 ''
+I2S_SPKRAMP_R_LRCLK_R/Default d 0.387 ''
+I2S_SPKRAMP_R_R2D/Default d 0.388 ''
+ID/Default   ''
+IMON_A_CPUGT/Default d 0.635 ''
+IMON_B_CPUCORE/Default d 0.637 ''
+IMON_C_CPUSA/Default d 0.637 ''
+IPD_LID_OPEN/Default d 0.7034 '+'
+ISNS_CALPE_N/Default d OL ''
+ISNS_CALPE_P/Default d OL ''
+ISNS_CPUDDR_N/Default d 0.219 ''
+ISNS_CPUDDR_P/Default d 0.219 ''
+ISNS_CPUEDRAM_IOUT/Default d OL ''
+ISNS_CPUEDRAM_N/Default d 0.150 ''
+ISNS_CPUEDRAM_P/Default d 0.150 ''
+ISNS_CPUGT_N/Default d OL ''
+ISNS_CPUGT_P/Default d OL ''
+ISNS_CPUGT_R_N/Default d OL ''
+ISNS_CPUGT_R_P/Default d OL ''
+ISNS_CPUSA_IOUT/Default d OL ''
+ISNS_CPUVCCIO_N/Default d 0.151 ''
+ISNS_CPUVCCIO_P/Default d 0.151 ''
+ISNS_CPUVDDQ_N/Default d OL ''
+ISNS_CPUVDDQ_P/Default d OL ''
+ISNS_CPUVR_N/Default d OL ''
+ISNS_CPUVR_P/Default d OL ''
+ISNS_CPUVR_R_N/Default d OL ''
+ISNS_CPUVR_R_P/Default d OL ''
+ISNS_DDR_IOUT/Default d OL ''
+ISNS_DFR3V3_N/Default d OL ''
+ISNS_DFR3V3_P/Default d OL ''
+ISNS_HS_3V3RTC_N/Default d OL ''
+ISNS_HS_3V3RTC_P/Default d OL ''
+ISNS_HS_CPU_N/Default d 0.474 ''
+ISNS_HS_CPU_P/Default d 0.474 ''
+ISNS_HS_OTHER3V3_N/Default d OL ''
+ISNS_HS_OTHER3V3_P/Default d OL ''
+ISNS_HS_OTHER5V_N/Default d 0.474 ''
+ISNS_HS_OTHER5V_N/Default v 12.600 ''
+ISNS_HS_OTHER5V_P/Default d 0.474 ''
+ISNS_HS_OTHER5V_P/Default v 12.600 ''
+ISNS_KBBLT_IOUT/Default d OL ''
+ISNS_KBBLT_N/Default d OL ''
+ISNS_KBBLT_P/Default d OL ''
+ISNS_KBDP3V3_N/Default d OL ''
+ISNS_KBDP3V3_P/Default d OL ''
+ISNS_LCDBKLT_N/Default d 0.474 ''
+ISNS_LCDBKLT_N/Default v 12.600 ''
+ISNS_LCDBKLT_P/Default d 0.474 ''
+ISNS_LCDBKLT_P/Default v 12.600 ''
+ISNS_LCDPANEL_N/Default d 0.478 ''
+ISNS_LCDPANEL_P/Default d 0.478 ''
+ISNS_MESA_IOUT/Default d OL ''
+ISNS_MESA_N/Default d OL ''
+ISNS_MESA_P/Default d OL ''
+ISNS_OCARINA_N/Default d 0.415 ''
+ISNS_OCARINA_P/Default d 0.415 ''
+ISNS_P1V8G3S_N/Default d OL ''
+ISNS_P1V8G3S_P/Default d OL ''
+ISNS_P1V8LPDDR_N/Default d OL ''
+ISNS_P1V8LPDDR_P/Default d OL ''
+ISNS_P5VCPUREGMISC_N/Default d OL ''
+ISNS_P5VCPUREGMISC_P/Default d OL ''
+ISNS_PP5V_LCD_N/Default d 0.576 ''
+ISNS_PP5V_LCD_P/Default d 0.576 ''
+ISNS_SPKRAMP_LEFT_N/Default d OL ''
+ISNS_SPKRAMP_LEFT_P/Default d OL ''
+ISNS_SPKRAMP_RIGHT_N/Default d OL ''
+ISNS_SPKRAMP_RIGHT_P/Default d OL ''
+ISNS_SSDNAND_N/Default d 0.474 ''
+ISNS_SSDNAND_P/Default d 0.474 ''
+ISNS_TBTX_N/Default d OL ''
+ISNS_TBTX_P/Default d OL ''
+ISNS_TPADP3V3_N/Default d OL ''
+ISNS_TPADP3V3_P/Default d OL ''
+ISNS_TPADP5V_N/Default d OL ''
+ISNS_TPADP5V_P/Default d OL ''
+ISNS_WLANBTP1V8_N/Default d OL ''
+ISNS_WLANBTP1V8_P/Default d OL ''
+ISNS_WLANBTP3V3_N/Default d OL ''
+ISNS_WLANBTP3V3_P/Default d OL ''
+ISNS_WLANBTP3V3_R_N/Default d OL ''
+ISNS_WLANBTP3V3_R_P/Default d OL ''
+ISNS_WLAN_OP/Default d OL ''
+ITP_PMODE/Default d 0.3710 '+'
+JTAG_ISP_TCK/Default d 0.588 ''
+JTAG_ISP_TDI/Default d 0.591 ''
+JTAG_ISP_TDO/Default d 0.590 ''
+JTAG_TBT_T_TMS/Default d 0.807 ''
+JTAG_TBT_X_TMS/Default d 0.580 ''
+KBDP3V3_IOUT/Default d OL ''
+KBD_BLC_GSLAT/Default d OL '+'
+KBD_BLC_GSSCK/Default d OL '+'
+KBD_BLC_GSSIN/Default d OL '+'
+KBD_BLC_GSSOUT/Default d OL '+'
+KBD_BLC_XBLANK/Default d OL '+'
+KBD_INT_L/Default d OL '+'
+L83_FILT/Default d 0.721 ''
+L83_FLYC/Default d 0.404 ''
+L83_FLYN/Default d 0.520 ''
+L83_HSBIAS_FILT/Default d 0.712 ''
+L83_HSBIAS_FILT_REF/Default d 0.647 ''
+L83_VCP_FILTN/Default d 0.688 ''
+L83_VCP_FILTP/Default d 0.395 ''
+L83_VCP_FILT_GND/Default d 0.000 ''
+LCDBKLT_EN_L/Default d OL ''
+LCDBKLT_FB/Default d 0.742 ''
+LCDBKLT_FET_DRV/Default d OL ''
+LCDBKLT_FET_DRV_R/Default d 0.520 ''
+LCDBKLT_IOUT/Default d OL ''
+LCDBKLT_SW/Default d 0.445 ''
+LCDP5V_IOUT/Default d OL ''
+LCDPANEL_IOUT/Default d OL ''
+LCD_PWR_SLEW/Default d 0.626 ''
+LID_OPEN_LEFT/Default d 0.650 ''
+LID_OPEN_RIGHT/Default d 0.730 ''
+LPDDRP1V8_IOUT/Default d OL ''
+MEMVTT_EN/Default d 0.532 ''
+MEMVTT_EN_R/Default d 0.530 ''
+MEM_VREFCA_RC/Default d 0.026 ''
+MESA_BOOST_EN/Default d 0.489 ''
+MESA_BOOST_EN_CONN/Default d 0.5378 '+'
+MESA_INT_CONN/Default d 0.4593 '+'
+MESA_PWR_EN/Default d 0.481 ''
+MIPI_DFR_CLK_FILT_CONN_N/Default d 0.542 ''
+MIPI_DFR_CLK_FILT_CONN_P/Default d 0.544 ''
+MIPI_DFR_CLK_N/Default d 0.542 ''
+MIPI_DFR_CLK_P/Default d 0.544 ''
+MIPI_DFR_DATA_FILT_CONN_N/Default d 0.544 ''
+MIPI_DFR_DATA_FILT_CONN_P/Default d 0.542 ''
+MIPI_DFR_DATA_N/Default d 0.544 ''
+MIPI_DFR_DATA_P/Default d 0.542 ''
+MIPI_FTCAM_CLK_ISOL_FILT_CONN_N/Default d 0.757 ''
+MIPI_FTCAM_CLK_ISOL_FILT_CONN_P/Default d 0.772 ''
+MIPI_FTCAM_DATA_ISOL_FILT_CONN_N<0>/Default d 0.775 ''
+MIPI_FTCAM_DATA_ISOL_FILT_CONN_P<0>/Default d 0.775 ''
+MIPI_FTCAM_DATA_N<0>/Default d 0.533 ''
+MIPI_FTCAM_DATA_P<0>/Default d 0.534 ''
+MLB_RAMCFG0/Default d 0.719 ''
+MLB_RAMCFG1/Default d 0.772 ''
+NC/Default d - ''
+NOTE_START/Default Boot  ''
+NTC_A_CPUGT/Default d 0.637 ''
+NTC_A_CPUGT_RN/Default d 0.001 ''
+NTC_A_CPUGT_RN/Default r 0.040R ''
+NTC_A_CPUGT_RP/Default d OL ''
+NTC_B_CPUCORE/Default d 0.645 ''
+NTC_B_CPUCORE_RN/Default d 0.000 ''
+NTC_B_CPUCORE_RN/Default r 0.400R ''
+NTC_B_CPUCORE_RP/Default d OL ''
+OBDATA_V002/Default   ''
+OCARINA_FORCE_EN/Default d OL ''
+OCARINA_NAND_VCC_DET/Default d OL ''
+OCARINA_PGOOD/Default d OL ''
+OCARINA_POK2/Default d 0.001 ''
+OCARINA_TCAL/Default d OL ''
+OCARINA_TDEV1/Default d OL ''
+OCARINA_TDEV2/Default d OL ''
+OCARINA_VDD_LDO/Default d OL ''
+OCARINA_VREF/Default d OL ''
+OPCE_RCOMP/Default d 0.052 ''
+P0V9SLPDDR_FB_R/Default d 0.087 ''
+P0V9SLPDDR_FB_R/Default r 85.600R ''
+P0V9SLPDDR_SW0/Default d 0.08 ''
+P0V9SLPDDR_SW0/Default r 51.00R ''
+P0V9SLPDDR_SW1/Default d 0.08 ''
+P0V9SLPDDR_SW1/Default r 51.00R ''
+P0V9SSD_FB_R_N/Default d 0.001 ''
+P0V9SSD_FB_R_N/Default r 1.100R ''
+P0V9SSD_FB_R_P/Default d 0.452 ''
+P0V9_TBT_X_SVR_AGND/Default d 0.001 ''
+P1V1SLPS2R_SW0/Default d 0.27 ''
+P1V1SLPS2R_SW0/Default r 2.80k ''
+P1V1SLPS2R_SW1/Default d 0.27 ''
+P1V1SLPS2R_SW1/Default r 2.80k ''
+P1V1_SLPDDR_SOCFET_EN/Default d 0.571 ''
+P1V1_SLPDDR_SOCFET_EN_R/Default d OL ''
+P1V2REG_AGND/Default d 0.000 ''
+P1V2REG_VREF/Default d 0.653 ''
+P1V2REG_VREF_R/Default d OL ''
+P1V2S0SW_FET_EN/Default d 0.573 ''
+P1V2S0SW_RAMP/Default d 0.718 ''
+P1V2_BOOT_RC/Default d 0.643 ''
+P1V2_DRVH/Default d 0.712 ''
+P1V2_DRVH_R/Default d 0.713 ''
+P1V2_DRVL/Default d 0.462 ''
+P1V2_DRVL_R/Default d 0.463 ''
+P1V2_LL_SNUB/Default d OL ''
+P1V2_PHASE/Default d 0.220 ''
+P1V2_PHASE/Default r 217.000R ''
+P1V2_PHASE/Default v 1.200 ''
+P1V2_SNS/Default d 0.231 ''
+P1V2_SNS_R/Default d 0.240 ''
+P1V2_SW/Default d 0.222 ''
+P1V2_VBST/Default d 0.641 ''
+P1V8G3S_EN/Default d 0.569 ''
+P1V8G3S_EN/Default r 310.000R ''
+P1V8G3S_SS/Default d 0.726 ''
+P1V8_DFR_R/Default d 0.730 ''
+P1VPRIM_FB_R/Default d 0.194 ''
+P2V5_SSD_DISCHARGE/Default d 0.342 ''
+P3V3G3HRTC_FB/Default d 1.422 ''
+P3V3G3HRTC_FB_R/Default d 0.435 ''
+P3V3G3HRTC_PGOOD/Default d 0.697 ''
+P3V3G3HRTC_PHASE1/Default d 0.425 ''
+P3V3G3HRTC_PHASE1/Default v 3.300 ''
+P3V3G3HRTC_PHASE2/Default d 0.425 ''
+P3V3G3HRTC_PHASE2/Default v 3.300 ''
+P3V3G3HRTC_RA_R/Default d 0.435 ''
+P3V3G3HRTC_SS/Default d 0.541 ''
+P3V3G3H_COMP2/Default d 0.754 ''
+P3V3G3H_COMP2_R/Default d OL ''
+P3V3G3H_CS2_L_N/Default d 0.420 ''
+P3V3G3H_CS2_L_N/Default v 3.300 ''
+P3V3G3H_CS2_L_P/Default d 0.420 ''
+P3V3G3H_CSP2/Default d 1.292 ''
+P3V3G3H_DRVH/Default d 0.982 ''
+P3V3G3H_DRVH_R/Default d 0.981 ''
+P3V3G3H_DRVL/Default d 0.566 ''
+P3V3G3H_DRVL_R/Default d 0.566 ''
+P3V3G3H_RF/Default d 0.593 ''
+P3V3G3H_SNUBR/Default d OL ''
+P3V3G3H_SW/Default d 0.419 ''
+P3V3G3H_VBST/Default d 0.642 ''
+P3V3G3H_VBST_R/Default d 0.635 ''
+P3V3G3H_VFB2/Default d 0.596 ''
+P3V3G3H_VFB2_R/Default d 0.415 ''
+P3V3G3H_VFB2_R2/Default d 0.425 ''
+P3V3G3H_VFB2_RR/Default d OL ''
+P3V3G3H_VSW/Default d 0.420 ''
+P3V3G3H_VSW/Default v 3.300 ''
+P3V3G3S_EN/Default d 0.567 ''
+P3V3G3S_SS/Default d 0.610 ''
+P3V3MAIN_PGOOD/Default d 0.590 ''
+P3V3MAIN_PGOOD/Default v 3.300 ''
+P3V3TBT_X_RAMP/Default d 0.500 ''
+P5VG3S_COMP1/Default d 0.750 ''
+P5VG3S_COMP1_R/Default d OL ''
+P5VG3S_CS1_L_N/Default d 0.420 ''
+P5VG3S_CS1_L_N/Default v 5.000 ''
+P5VG3S_CS1_L_P/Default d 0.420 ''
+P5VG3S_CS1_L_P/Default v 5.000 ''
+P5VG3S_CSP1/Default d 1.264 ''
+P5VG3S_DRVH/Default d 0.991 ''
+P5VG3S_DRVH_R/Default d OL ''
+P5VG3S_DRVL/Default d 0.565 ''
+P5VG3S_DRVL_R/Default d 0.566 ''
+P5VG3S_EN/Default d 0.584 ''
+P5VG3S_EN/Default v 1.800 ''
+P5VG3S_EN_DLY/Default d 0.528 ''
+P5VG3S_EN_DLY/Default v 3.300 ''
+P5VG3S_EN_R/Default d 0.585 ''
+P5VG3S_PGOOD/Default d 0.584 ''
+P5VG3S_SNUBR/Default d OL ''
+P5VG3S_SW/Default d 0.425 ''
+P5VG3S_VBST/Default d 0.642 ''
+P5VG3S_VBST_R/Default d 0.636 ''
+P5VG3S_VFB1/Default d 0.586 ''
+P5VG3S_VFB1_R/Default d 0.422 ''
+P5VG3S_VFB1_R2/Default d 0.433 ''
+P5VG3S_VFB1_RR/Default d OL ''
+P5VG3S_VSW/Default d 0.420 ''
+P5VG3S_VSW/Default v 5.000 ''
+P5VP3V3_SKIPSEL/Default d 0.488 ''
+P5VP3V3_VREF2/Default d 0.491 ''
+P5VP3V3_VREG3/Default d 0.519 ''
+P5VXX_EN/Default d 0.594 ''
+P5V_S4SW_SNS_FET_RAMP/Default d OL ''
+PANEL_P3V3_EN/Default d 0.574 ''
+PANEL_P3V3_EN_D/Default d 0.744 ''
+PANEL_P5V_EN/Default d 0.577 ''
+PANEL_P5V_EN_D/Default d OL ''
+PBUSVSENS_EN_L/Default d 0.476 ''
+PBUSVSENS_EN_L_DIV/Default d OL ''
+PBUS_DIVIDER/Default d 0.789 ''
+PBUS_DIVIDER_OUT/Default d 0.712 ''
+PBUS_DIVIDER_REF/Default d 0.729 ''
+PBUS_S0_VSENSE/Default d OL ''
+PBUS_S0_VSENSE_IN/Default d 0.472 ''
+PCH_BT_AUDIO_SYNC/Default d 0.696 ''
+PCH_BT_UART_CTS_L/Default d 0.829 ''
+PCH_BT_UART_D2R/Default d 0.818 ''
+PCH_BT_UART_R2D/Default d 0.825 ''
+PCH_BT_UART_RTS_L/Default d 0.827 ''
+PCH_CLK24M_XTALIN/Default d 0.844 ''
+PCH_CLK24M_XTALOUT/Default d 0.840 ''
+PCH_CLK24M_XTALOUT_R/Default d 0.840 ''
+PCH_DDPC_CTRLDATA/Default d 0.801 ''
+PCH_DIFFCLK_BIASREF/Default d 0.061 ''
+PCH_DIFFCLK_BIASREF/Default r 60.700R ''
+PCH_GPP_A7/Default d 0.826 ''
+PCH_HSIO_PWR_EN/Default d 0.821 ''
+PCH_JTAGX/Default d 0.052 ''
+PCH_JTAGX/Default r 51.400R ''
+PCH_LAN_WAKE_L/Default d 0.824 ''
+PCH_PCIE_CLK100M_WLAN_N/Default d 0.336 ''
+PCH_PCIE_CLK100M_WLAN_P/Default d 0.336 ''
+PCH_PCIE_RCOMP_N/Default d 0.350 ''
+PCH_PWRBTN_L/Default d 0.771 ''
+PCH_RTC_RESET_L/Default d 0.777 ''
+PCH_STRP_ESPI/Default d 0.811 ''
+PCH_STRP_JTAGODTDIS/Default d 0.808 ''
+PCH_STRP_NO_REBOOT/Default d 0.809 ''
+PCH_STRP_XTAL_24MHZ/Default d 0.809 ''
+PCH_SWD_SOC_CLK/Default d 0.586 ''
+PCH_SWD_SOC_IO/Default d 0.569 ''
+PCH_UART_DEBUG_D2R/Default d 0.6864 '+'
+PCH_UART_DEBUG_R2D/Default d 0.6754 '+'
+PCH_UART_DEBUG_R_D2R/Default d 0.704 ''
+PCH_UART_DEBUG_R_R2D/Default d 0.705 ''
+PCH_WLAN_AUDIO_SYNC/Default d 0.705 ''
+PCH_WLAN_CLKREQ_L/Default d 0.827 ''
+PCH_WLAN_DEV_WAKE/Default d 0.832 ''
+PCH_WLAN_PERST_L/Default d 0.546 ''
+PCIE_CLK100M_SSD0_01_N/Default d 0.120 ''
+PCIE_CLK100M_SSD0_01_P/Default d 0.121 ''
+PCIE_CLK100M_SSD0_23_N/Default d 0.121 ''
+PCIE_CLK100M_SSD0_23_P/Default d 0.121 ''
+PCIE_CLK100M_TBT_X_N/Default d 0.335 ''
+PCIE_CLK100M_TBT_X_P/Default d 0.338 ''
+PCIE_PME_L/Default d 0.559 ''
+PCIE_SSD0_D2R_N<0>/Default d 0.410 ''
+PCIE_SSD0_D2R_P<0>/Default d 0.408 ''
+PDM_DMIC_CLK0/Default d 0.503 ''
+PDM_DMIC_CLK1/Default d 0.504 ''
+PDM_DMIC_DATA0_UNSEC/Default d 0.566 ''
+PDM_DMIC_DATA1/Default d 0.471 ''
+PDM_DMIC_DATA1_RR/Default d 0.490 ''
+PDM_DMIC_DATA1_UNSEC/Default d 0.566 ''
+PD_UPC_XA_GPIO4/Default d 0.693 ''
+PD_UPC_XB_GPIO1/Default d 0.695 ''
+PD_UPC_XB_GPIO10/Default d 0.721 ''
+PD_UPC_XB_GPIO4/Default d 0.696 ''
+PD_UPC_XB_GPIO9/Default d 0.719 ''
+PD_UPC_X_5V_EN/Default d 0.646 ''
+PLT_RST_3V3_L/Default d 0.596 ''
+PLT_RST_L/Default d 0.577 ''
+PMIC_DISCHARGE_EN_RC/Default d OL ''
+PMU_ACTIVE_READY/Default d 0.482 ''
+PMU_ACTIVE_READY_R/Default d OL ''
+PMU_CLK32K_PCH/Default d 0.814 ''
+PMU_CLK32K_PCH_R/Default d 0.782 ''
+PMU_CLK32K_SOC/Default d 0.486 ''
+PMU_CLK32K_SOC_R/Default d 0.519 ''
+PMU_CLK32K_WLANBT/Default d 0.452 ''
+PMU_CLK32K_WLANBT_R/Default d 0.486 ''
+PMU_COLD_RESET_L/Default d 0.480 ''
+PMU_CPUDDR_ISENSE/Default d 0.590 ''
+PMU_CPUEDRAM_ISENSE/Default d 0.591 ''
+PMU_CPUGT_ISENSE/Default d 0.589 ''
+PMU_CPUGT_VSENSE/Default d 0.584 ''
+PMU_CPUSA_ISENSE/Default d 0.059 ''
+PMU_CPUVCCIO_ISENSE/Default d 0.591 ''
+PMU_DDR1V2_ISENSE/Default d 0.590 ''
+PMU_FORCE_DFU/Default d 0.771 ''
+PMU_INT_L/Default d 0.486 ''
+PMU_LDO3_OUT_R/Default d 0.608 ''
+PMU_ONOFF_L/Default d 0.718 ''
+PMU_ONOFF_R_L_CONN/Default d 0.723 ''
+PMU_P5V_CPUREGMISC_ISENSE/Default d 0.589 ''
+PMU_PVDDMAIN_EN/Default d 0.772 ''
+PMU_PVDDMAIN_EN/Default v 3.300 ''
+PMU_RSLOC_RST_L/Default d 0.721 ''
+PMU_SYS_ALIVE/Default d 0.420 ''
+PM_MEMVTT_EN/Default d 0.403 ''
+PM_OPC_ZVM_L/Default d 0.591 ''
+PM_PCH_PWROK/Default d 0.512 ''
+PM_PCH_SYS_PWROK/Default d 0.574 ''
+PM_RSMRST_L/Default d 0.544 ''
+PM_SLP_S0_3V3_L/Default d 0.515 ''
+PM_SLP_S0_L/Default d 0.479 ''
+PM_SLP_S0_R_L/Default d OL ''
+PM_SLP_S3_L/Default d 0.590 ''
+PM_SLP_S4_L/Default d 0.819 ''
+PM_SLP_S5_L/Default d 0.820 ''
+PM_SLP_SUS_L/Default d 0.820 ''
+PM_SLP_TIEOFF/Default d 0.718 ''
+PM_SYSRST_L/Default d 0.820 ''
+PM_SYSRST_R_L/Default d 0.570 ''
+PM_THRMTRIP_L/Default d 0.278 ''
+PP0V6_S0_DDRVTT/Default d 0.153 ''
+PP0V6_S3_MEM_VREFCA_A/Default d 0.378 ''
+PP0V6_S3_MEM_VREFDQ_A/Default d 0.378 ''
+PP0V6_S3_MEM_VREFDQ_B/Default d 0.380 ''
+PP0V82_SLPDDR/Default d 0.053 ''
+PP0V82_SLPDDR/Default r 52.900R ''
+PP0V8_SLPS2R/Default d 0.225 ''
+PP0V95_S0_CPUVCCIO_REG_R/Default d 0.136 ''
+PP0V95_S0_CPUVCCIO_REG_R/Default r 134.800 ''
+PP0V95_S0_CPUVCCIO_REG_R/Default v 0.950 ''
+PP0V9_SE_VMID/Default d 0.600 ''
+PP0V9_SLPDDR/Default d 0.091 ''
+PP0V9_SLPDDR/Default r 125.000R ''
+PP0V9_SSD0/Default d 0.451 ''
+PP0V9_SSD0_S4E0_VDD_PLL/Default d 0.450 ''
+PP0V9_SSD0_S4E1_VDD_PLL/Default d 0.450 ''
+PP0V9_SSD0_S4E2_VDD_PLL/Default d OL ''
+PP0V9_SSD0_S4E3_VDD_PLL/Default d OL ''
+PP0V9_TBT_X_LC/Default d 0.343 ''
+PP0V9_TBT_X_LVR/Default d 0.478 ''
+PP0V9_TBT_X_PCIE/Default d 0.297 ''
+PP0V9_TBT_X_SVR/Default d 0.277 ''
+PP0V9_TBT_X_SVR/Default v 0.900 ''
+PP16V0_MESA/Default d 0.653 ''
+PP16V0_MESA_FILT_CONN/Default d 0.6416 '+'
+PP17V0_MOJAVE_LDOIN/Default d 0.595 ''
+PP1V05_PRIMSW_PCH_VCCAMPHYPLL_F/Default d 0.188 ''
+PP1V05_PRIM_PCH_VCCA19P2_XW/Default d 0.188 ''
+PP1V05_PRIM_PCH_VCCABCLK_XW/Default d 0.188 ''
+PP1V05_PRIM_PCH_VCCAPLL_AUD_F/Default d 0.189 ''
+PP1V05_PRIM_PCH_VCCASRC_XW/Default d 0.188 ''
+PP1V05_PRIM_PCH_VCCAXTAL_F/Default d 0.190 ''
+PP1V05_S5_PCH_VCCDSW/Default d 0.482 ''
+PP1V1_SLPDDR/Default d 0.426 ''
+PP1V1_SLPDDR_SOC_VDDIOPLLDDR_F/Default d 0.425 ''
+PP1V1_SLPS2R/Default d 0.410 ''
+PP1V24_S5_PCH_VCCDPHY/Default d 0.435 ''
+PP1V25_SLPS2R_SMC_AVREF/Default d 0.619 ''
+PP1V2_AWAKE/Default d 0.540 ''
+PP1V2_AWAKE_SOC_PCIEPLL_F/Default d 0.537 ''
+PP1V2_S0SW/Default d 0.291 ''
+PP1V2_S3/Default d 0.219 ''
+PP1V2_S3/Default v 1.200 ''
+PP1V2_S3_CPUDDR/Default d 0.221 ''
+PP1V2_S3_REG_R/Default d 0.220 ''
+PP1V2_S3_REG_R/Default v 1.200 ''
+PP1V5_UPC_XA_LDO_CORE/Default d 0.521 ''
+PP1V5_UPC_XB_LDO_CORE/Default d 0.521 ''
+PP1V8_ACCEL_FILT/Default d OL ''
+PP1V8_AWAKE/Default d 0.433 ''
+PP1V8_AWAKE_SOC_TSADC_RC/Default d 0.430 ''
+PP1V8_CODEC/Default d 0.339 ''
+PP1V8_CODEC_VCP/Default d 0.339 ''
+PP1V8_CODEC_VCP_SEL/Default d 0.339 ''
+PP1V8_CODEC_VL/Default d 0.335 ''
+PP1V8_CODEC_VL_SEL/Default d 0.339 ''
+PP1V8_DFR/Default d 0.552 ''
+PP1V8_DIS/Default d OL ''
+PP1V8_DMIC/Default d 0.338 ''
+PP1V8_G3S/Default d 0.338 ''
+PP1V8_G3S_REG/Default d 0.338 ''
+PP1V8_G3S_WLANBT/Default d 0.341 ''
+PP1V8_IO_SSD0/Default d 0.347 ''
+PP1V8_IO_SSD0_R/Default d 0.768 ''
+PP1V8_IO_SSD0_R2/Default d OL ''
+PP1V8_MESA/Default d 0.534 ''
+PP1V8_MESA_FILT_CONN/Default d 0.5121 '+'
+PP1V8_PRIM_PCH_VCCHDA_F/Default d 0.344 ''
+PP1V8_S0_THMSNSA_R/Default d 0.343 ''
+PP1V8_S0_THMSNSB_R/Default d 0.344 ''
+PP1V8_S3/Default d 0.479 ''
+PP1V8_S3_MEM/Default d 0.479 ''
+PP1V8_S5/Default d 0.3031 '+'
+PP1V8_SE_AVDD/Default d 0.322 ''
+PP1V8_SE_ESE/Default d 0.365 ''
+PP1V8_SLPS2R/Default d 0.422 ''
+PP1V8_SLPS2R_PMUVDDGPIO/Default d 0.749 ''
+PP1V8_SLPS2R_SOC_LPADC_RC/Default d 0.458 ''
+PP1V8_SSD0_S4E0_AVDD18_PLL/Default d 0.348 ''
+PP1V8_SSD0_S4E0_PCI_AVDD_H/Default d 0.348 ''
+PP1V8_SSD0_S4E1_AVDD18_PLL/Default d 0.348 ''
+PP1V8_SSD0_S4E1_PCI_AVDD_H/Default d 0.348 ''
+PP1V8_SSD0_S4E2_AVDD18_PLL/Default d OL ''
+PP1V8_SSD0_S4E2_PCI_AVDD_H/Default d OL ''
+PP1V8_SSD0_S4E3_AVDD18_PLL/Default d OL ''
+PP1V8_SSD0_S4E3_PCI_AVDD_H/Default d OL ''
+PP1V_PRIM/Default d 0.1521 '+'
+PP1V_S0SW/Default d 0.237 ''
+PP1V_S3/Default d 0.248 ''
+PP20V_USBC_XA_VBUS/Default d 0.156 ''
+PP20V_USBC_XA_VBUS/Default t Boot+to+desktop+Without+Battery+thereabout+20.5V+0.46A ''
+PP20V_USBC_XA_VBUS/Default v 20.000 ''
+PP20V_USBC_XB_VBUS/Default d 0.156 ''
+PP20V_USBC_XB_VBUS/Default t Boot+to+desktop+Without+Battery+thereabout+20.5V+0.46A ''
+PP20V_USBC_XB_VBUS/Default v 20.000 ''
+PP2V5_ADC1_VREF/Default d OL ''
+PP2V5_ADC2_VREF/Default d OL ''
+PP2V5_NAND_SSD0/Default d 0.346 ''
+PP2V5_NAND_SSD0/Default v 2.500 ''
+PP2V5_SSD0_AGND/Default d 0.001 ''
+PP3V0_MESA/Default d 0.563 ''
+PP3V0_MESA_FILT_CONN/Default d 0.5479 '+'
+PP3V3_AWAKE/Default d 0.658 ''
+PP3V3_CODEC_LDO_IN/Default d 0.369 ''
+PP3V3_CODEC_VP/Default d 0.370 ''
+PP3V3_G3H/Default d 0.420 ''
+PP3V3_G3H/Default v 3.300 ''
+PP3V3_G3HSW_DFR/Default d 0.579 ''
+PP3V3_G3H_BMU/Default d 0.414 ''
+PP3V3_G3H_MESA_SW/Default d 0.427 ''
+PP3V3_G3H_PMU_VDDMAIN/Default d 0.422 ''
+PP3V3_G3H_PMU_VINRTC_R/Default d 0.429 ''
+PP3V3_G3H_RTC/Default d 0.430 ''
+PP3V3_G3H_RTC_DFR/Default d 0.416 ''
+PP3V3_G3H_RTC_MESA/Default d 0.430 ''
+PP3V3_G3H_RTC_REG_R/Default d 0.425 ''
+PP3V3_G3H_RTC_REG_R/Default v 3.300 ''
+PP3V3_G3H_SSD0/Default d 0.417 ''
+PP3V3_G3S/Default d 0.365 ''
+PP3V3_G3S_KBD/Default d 0.368 ''
+PP3V3_G3S_TPAD/Default d 0.3336 '+'
+PP3V3_G3S_WLANBT/Default d 0.365 ''
+PP3V3_S0SW_LCD/Default d 0.4757 '+'
+PP3V3_S0SW_LCD_R/Default d 0.478 ''
+PP3V3_S0_TBT_X_ISNS_R/Default d 0.530 ''
+PP3V3_S4SW_SNS/Default d 0.560 ''
+PP3V3_S5/Default d 0.3620 '+'
+PP3V3_TBT_X_ANA/Default d 0.531 ''
+PP3V3_TBT_X_ANA_PCIE/Default d 0.510 ''
+PP3V3_TBT_X_ANA_USB2/Default d 0.490 ''
+PP3V3_TBT_X_LC/Default d 0.565 ''
+PP3V3_TBT_X_S0/Default d 0.530 ''
+PP3V3_TBT_X_SX/Default d 0.497 ''
+PP3V3_TBT_X_SX_R/Default d 0.500 ''
+PP3V3_UPC_XA_LDO/Default d 0.516 ''
+PP3V3_UPC_XB_LDO/Default d 0.500 ''
+PP3V_G3H_RTC/Default d 0.511 ''
+PP5V_COREVR_VCC/Default d 0.426 ''
+PP5V_EADC2_AVDD/Default d OL ''
+PP5V_EDRAM_V5IN/Default d 0.427 ''
+PP5V_G3H_LDO/Default d 0.489 ''
+PP5V_G3S/Default d 0.420 ''
+PP5V_G3S/Default v 5.000 ''
+PP5V_G3S_ALSCAM/Default d 0.426 ''
+PP5V_G3S_CPUREG_MISC/Default d 0.426 ''
+PP5V_G3S_DFR_FILT/Default d 0.4195 '+'
+PP5V_G3S_EDRAMPVCC/Default d 0.427 ''
+PP5V_G3S_EDRAMVCC/Default d 0.427 ''
+PP5V_G3S_FAN_CONN/Default d 0.4154 '+'
+PP5V_G3S_KBD/Default d 0.426 ''
+PP5V_G3S_TPAD/Default d 0.423 ''
+PP5V_G3S_TPAD_CONN/Default d 0.4147 '+'
+PP5V_G3S_VCCIOPVCC/Default d 0.431 ''
+PP5V_G3S_VCCIOVCC/Default d 0.429 ''
+PP5V_MAIN_VCCSA/Default d 0.427 ''
+PP5V_MAIN_VCORE1/Default d 0.423 ''
+PP5V_MAIN_VCORE2/Default d 0.427 ''
+PP5V_MAIN_VGT1/Default d 0.425 ''
+PP5V_S0SW_LCD/Default d 0.576 ''
+PP5V_S0SW_LCD_R/Default d 0.576 ''
+PP5V_S0_BKLT_A/Default d 0.424 ''
+PP5V_S0_BKLT_D/Default d 0.423 ''
+PP5V_S4SW/Default d OL ''
+PP5V_WLAN_ISNS_D/Default d OL ''
+PPBUS_G3H/Default d 0.474 ''
+PPBUS_G3H/Default v 12.600 ''
+PPBUS_G3H_SPKRAMP_LEFT/Default d 0.475 ''
+PPBUS_G3H_SPKRAMP_LEFT/Default v 12.600 ''
+PPBUS_G3H_SPKRAMP_RIGHT/Default d 0.471 ''
+PPBUS_G3H_SPKRAMP_RIGHT/Default v 12.600 ''
+PPBUS_G3H_SSD0/Default d 0.474 ''
+PPBUS_G3H_SSD0/Default v 12.600 ''
+PPBUS_HS_CPU/Default d 0.474 ''
+PPBUS_HS_CPU/Default v 12.600 ''
+PPDCIN_G3H/Default d 0.560 ''
+PPDCIN_G3H/Default v 20.000 ''
+PPDCIN_G3H_CHGR/Default d 0.559 ''
+PPDCIN_G3H_CHGR/Default v 20.000 ''
+PPDCIN_XA_G3H_F/Default d 0.560 ''
+PPDCIN_XA_G3H_F/Default v 20.000 ''
+PPDCIN_XB_G3H_F/Default d 0.560 ''
+PPDCIN_XB_G3H_F/Default v 20.000 ''
+PPVBAT_G3H_CHGR_R/Default d 0.474 ''
+PPVBAT_G3H_CHGR_REG/Default d 0.474 ''
+PPVBAT_G3H_CHGR_REG/Default v 12.600 ''
+PPVBAT_G3H_CONN/Default d 1.561 ''
+PPVBAT_G3H_CONN/Default t Boot+to+desktop+Without+Battery+thereabout+20.5V+0.46A ''
+PPVCCEDRAM_S0_CPU/Default d 0.113 ''
+PPVCCEDRAM_S0_CPU/Default r 111.700 ''
+PPVCCEDRAM_S0_CPU/Default v 1.000 ''
+PPVCCEDRAM_S0_REG_R/Default d 0.113 ''
+PPVCCEDRAM_S0_REG_R/Default r 111.700 ''
+PPVCCEDRAM_S0_REG_R/Default v 1.000 ''
+PPVCCGT_CPU_PH1/Default d 0.007 ''
+PPVCCGT_CPU_PH1/Default r 6.700R ''
+PPVCCGT_CPU_PH1/Default v 1.500 ''
+PPVCCGT_CPU_PH2/Default d 0.007 ''
+PPVCCGT_CPU_PH2/Default r 6.700R ''
+PPVCCGT_CPU_PH2/Default v 1.500 ''
+PPVCCGT_S0_CPU/Default d 0.007 ''
+PPVCCGT_S0_CPU/Default r 6.700R ''
+PPVCCGT_S0_CPU/Default v 1.500 ''
+PPVCCIO_S0_CPU/Default d 0.136 ''
+PPVCCIO_S0_CPU/Default r 134.800 ''
+PPVCCIO_S0_CPU/Default v 0.950 ''
+PPVCCQ_ANI_SSD0/Default d 0.347 ''
+PPVCCSA_CPU_R/Default d 0.037 ''
+PPVCCSA_CPU_R/Default r 36.000R ''
+PPVCCSA_CPU_R/Default v 1.150 ''
+PPVCCSA_S0_CPU/Default d 0.037 ''
+PPVCCSA_S0_CPU/Default r 36.000R ''
+PPVCCSA_S0_CPU/Default v 1.150 ''
+PPVCC_CPU_PH1/Default d 0.007 ''
+PPVCC_CPU_PH1/Default r 6.400R ''
+PPVCC_CPU_PH1/Default v 1.500 ''
+PPVCC_CPU_PH2/Default d 0.007 ''
+PPVCC_CPU_PH2/Default r 6.400R ''
+PPVCC_CPU_PH2/Default v 1.500 ''
+PPVCC_S0_CPU/Default d 0.007 ''
+PPVCC_S0_CPU/Default r 6.400R ''
+PPVCC_S0_CPU/Default v 1.500 ''
+PPVCC_SW1_TPS62180/Default d 0.346 ''
+PPVCC_SW1_TPS62180/Default v 2.500 ''
+PPVCC_SW2_TPS62180/Default d 0.346 ''
+PPVCC_SW2_TPS62180/Default v 2.500 ''
+PPVDDCPUSRAM_AWAKE/Default d 0.411 ''
+PPVDDCPU_AWAKE/Default d 0.029 ''
+PPVDDCPU_AWAKE/Default r 28.100R ''
+PPVIN_G3H_P3V3G3H/Default d 0.474 ''
+PPVIN_G3H_P3V3G3H/Default v 12.600 ''
+PPVIN_G3H_P3V3G3HRTC/Default d 0.474 ''
+PPVIN_G3H_P3V3G3HRTC/Default v 12.600 ''
+PPVIN_G3H_P3V3G3HRTC_R/Default d 0.473 ''
+PPVIN_G3H_P5VG3S/Default d 0.474 ''
+PPVIN_G3H_P5VG3S/Default v 12.600 ''
+PPVIN_S0SW_LCDBKLT/Default d 0.850 ''
+PPVIN_S0SW_LCDBKLT/Default v 12.600 ''
+PPVIN_S0SW_LCDBKLT_F/Default d 0.474 ''
+PPVIN_S0SW_LCDBKLT_F/Default v 12.600 ''
+PPVIN_S0SW_LCDBKLT_R/Default d 0.474 ''
+PPVIN_S0SW_LCDBKLT_R/Default v 12.600 ''
+PPVIN_S0_CPUVR_VIN/Default d 0.483 ''
+PPVIN_S4_TPAD_FUSE/Default d 0.3344 '+'
+PPVIN_SW_LCDBKLT_SW/Default d 0.850 ''
+PPVIN_SW_LCDBKLT_SW/Default v 12.600 ''
+PPVOUT_S0_LCDBKLT/Default d 1.2140 '+'
+PPVOUT_S0_LCDBKLT/Default v 46.000 ''
+PPVOUT_S0_LCDBKLT_F/Default d 1.205 ''
+PPVOUT_S0_LCDBKLT_F/Default v 46.000 ''
+PPVPCORE_S5/Default d 0.304 ''
+PPVTT_VTTREF/Default d 0.502 ''
+PP_SSD0_S4E0_VPP/Default d 0.632 ''
+PP_SSD0_S4E1_VPP/Default d 0.634 ''
+PP_SSD0_S4E2_VPP/Default d OL ''
+PP_SSD0_S4E3_VPP/Default d OL ''
+PROG1_CPUCOREVR/Default d 0.632 ''
+PROG2_CPUCOREVR/Default d 0.630 ''
+PROG3_CPUCOREVR/Default d 0.633 ''
+PROG4_CPUCOREVR/Default d 0.634 ''
+PROG5_CPUCOREVR/Default d 0.635 ''
+PVCCCGT_PH1_AGND/Default d 0.000 ''
+PVCCCGT_PH1_AGND/Default r 0.400R ''
+PVCCCGT_PH2_AGND/Default d 0.001 ''
+PVCCCSA_AGND/Default d 0.000 ''
+PVCCEDRAMS0_CS_N/Default d 0.113 ''
+PVCCEDRAMS0_CS_N/Default r 111.700 ''
+PVCCEDRAMS0_CS_N/Default v 1.000 ''
+PVCCEDRAMS0_CS_P/Default d 0.113 ''
+PVCCEDRAMS0_CS_P/Default r 111.700 ''
+PVCCEDRAMS0_CS_P/Default v 1.000 ''
+PVCCEDRAMS0_EN/Default d 0.785 ''
+PVCCEDRAMS0_EN_FILT/Default d 0.764 ''
+PVCCEDRAMS0_EN_FILT_BUF/Default d 0.551 ''
+PVCCEDRAMS0_OCSET/Default d 0.547 ''
+PVCCEDRAMS0_RTN/Default d 0.540 ''
+PVCCEDRAMS0_SREF/Default d 0.550 ''
+PVCCEDRAMS0_VO/Default d 0.548 ''
+PVCCEDRAM_BOOT_RC/Default d 0.594 ''
+PVCCEDRAM_DRVH_R/Default d 0.576 ''
+PVCCEDRAM_DRVL/Default d 0.461 ''
+PVCCEDRAM_DRVL_R/Default d 0.459 ''
+PVCCEDRAM_LL/Default d 0.120 ''
+PVCCEDRAM_LL_SNUB/Default d OL ''
+PVCCEDRAM_PHASE/Default d 0.043 ''
+PVCCEDRAM_PHASE/Default r 111.700 ''
+PVCCEDRAM_PHASE/Default v 1.000 ''
+PVCCEDRAM_REFIN/Default d 0.707 ''
+PVCCEDRAM_VBST/Default d 0.591 ''
+PVCCEOPIO_EDRAM_PGOOD/Default d 0.549 ''
+PVCCIOS0_AGND/Default d 0.000 ''
+PVCCIOS0_CS_N/Default d 0.136 ''
+PVCCIOS0_CS_N/Default r 134.800 ''
+PVCCIOS0_CS_N/Default v 0.950 ''
+PVCCIOS0_CS_P/Default d 0.136 ''
+PVCCIOS0_CS_P/Default r 134.800 ''
+PVCCIOS0_CS_P/Default v 0.950 ''
+PVCCIOS0_EN/Default d 0.787 ''
+PVCCIOS0_EN_FILT/Default d 0.758 ''
+PVCCIOS0_EN_FILT_BUF/Default d 0.546 ''
+PVCCIOS0_EN_R/Default d 0.806 ''
+PVCCIOS0_FB/Default d 0.531 ''
+PVCCIOS0_FSEL/Default d 0.550 ''
+PVCCIOS0_RTN/Default d 0.539 ''
+PVCCIOS0_SREF/Default d 0.550 ''
+PVCCIOS0_VO/Default d 0.545 ''
+PVCCIO_BOOT_RC/Default d 0.597 ''
+PVCCIO_DRVH/Default d 0.598 ''
+PVCCIO_DRVH_R/Default d 0.599 ''
+PVCCIO_DRVL_R/Default d 0.458 ''
+PVCCIO_EN/Default d 0.767 ''
+PVCCIO_LL/Default d 0.142 ''
+PVCCIO_LL_SNUB/Default d OL ''
+PVCCIO_PHASE/Default d 0.136 ''
+PVCCIO_PHASE/Default r 134.800 ''
+PVCCIO_PHASE/Default v 0.950 ''
+PVCCIO_VBST/Default d 0.595 ''
+PVCCOIOS0_OCSET/Default d 0.541 ''
+PVCCPLLOC_EN/Default d 0.768 ''
+PVCCQSSD_FB_R/Default d 0.355 ''
+PVCCQ_LX0/Default d OL ''
+PVCCQ_SSD_FB_DIS/Default d OL ''
+PVCC_FB_N/Default d 0.001 ''
+PVCC_FB_N/Default r 1.400R ''
+PVCC_FB_P/Default d 0.305 ''
+PVDDCPUAWAKE_FB_R/Default d 0.032 ''
+PVDDCPUAWAKE_FB_R/Default r 32.200R ''
+PVDDQ_EN/Default d 0.567 ''
+PVDDQ_EN_LED/Default d OL ''
+PVDDQ_EN_R/Default d 0.562 ''
+PVDDQ_PGOOD/Default d 0.577 ''
+PVDD_LX0/Default d OL ''
+PVDD_LX1/Default d OL ''
+PVDD_SSD_FB_DIS/Default d OL ''
+PVDD_SSD_FB_R/Default d 0.451 ''
+PVTT_VTTSNS/Default d 0.152 ''
+PWR_SCL_R0/Default d 0.484 ''
+PWR_SDA_R0/Default d 0.482 ''
+RTN_A_CPUGT/Default d OL '+'
+S4E2_DROOP_L/Default d OL ''
+S4E3_DROOP_L/Default d OL ''
+SAVE_BAT_G/Default d 0.782 ''
+SAVE_BAT_S/Default d 1.565 ''
+SA_ISUMN_R/Default d 1.044 ''
+SD_RCOMP/Default d 0.201 ''
+SECT_START/Default   ''
+SENSOR_PWR_EN/Default d 0.629 ''
+SEP_CAM_DISABLE_DFF_L/Default d 0.712 ''
+SEP_CAM_DISABLE_L/Default d 0.000 ''
+SEP_DISABLE_STROBE/Default d 0.478 ''
+SEP_DMIC_DISABLE_L/Default d 0.477 ''
+SEP_DMIC_DISABLE_OUT_L/Default d 0.520 ''
+SE_CTLR_FW_DWLD/Default d 0.484 ''
+SE_DEV_WAKE/Default d 0.482 ''
+SE_PWR_EN/Default d 0.747 ''
+SMBUS_3V3_BATT_SCL/Default d 1.013 ''
+SMBUS_3V3_BATT_SDA/Default d 1.004 ''
+SMBUS_5_OE/Default d OL ''
+SMCRST_TIEOFF/Default d 0.715 ''
+SMC_CPU_HS_ISENSE/Default d 0.819 ''
+SMC_DEBUGPRT_RX/Default d 0.4575 '+'
+SMC_DEBUGPRT_R_RX/Default d 0.484 ''
+SMC_DEBUGPRT_R_TX/Default d 0.484 ''
+SMC_DEBUGPRT_TX/Default d 0.4578 '+'
+SMC_FAN_0_PWM/Default d 0.488 ''
+SMC_FAN_0_TACH/Default d 0.488 ''
+SMC_LID_LEFT/Default d 0.474 ''
+SMC_LID_RIGHT/Default d 0.473 ''
+SMC_PCH_PWROK/Default d 0.470 ''
+SMC_PCH_SYS_PWROK/Default d 0.466 ''
+SMC_PECI_RX/Default d 0.490 ''
+SMC_PP1V8_WLANBT_ISENSE/Default d 0.822 ''
+SMC_PROCHOT_L/Default d 0.476 ''
+SMC_RSMRST_L/Default d 0.476 ''
+SMC_SYSRST_L/Default d 0.476 ''
+SML_PCH_0_CLK/Default d 0.802 ''
+SML_PCH_0_DATA/Default d 0.755 ''
+SML_PCH_1_CLK/Default d 0.823 ''
+SML_PCH_1_DATA/Default d 0.822 ''
+SOC_CLKREQ_L/Default d 0.825 ''
+SOC_COLD_RESET_L/Default d 0.486 ''
+SOC_DEBUGPRT_RX/Default d 0.4569 '+'
+SOC_DEBUGPRT_TX/Default d 0.4563 '+'
+SOC_DFU_STATUS/Default d 0.483 ''
+SOC_DOCK_CONNECT/Default d 0.486 ''
+SOC_FORCE_DFU/Default d 0.490 ''
+SOC_HOLD_RESET/Default d 0.482 ''
+SOC_JTAG_SEL/Default d 0.484 ''
+SOC_PERST_L/Default d 0.479 ''
+SOC_SOCHOT_L/Default d 0.4556 '+'
+SOC_SWD_MUX_SEL_PCH/Default d 0.580 ''
+SOC_TESTMODE/Default d 0.479 ''
+SOC_USB_VBUS/Default d 0.3913 '+'
+SOC_WDOG/Default d 0.485 ''
+SOC_XTAL24M_IN/Default d 0.823 ''
+SOC_XTAL24M_OUT/Default d 0.813 ''
+SOC_XTAL24M_OUT_R/Default d 0.813 ''
+SPARE_UPC_XA_DBG0_R/Default d 0.720 ''
+SPARE_UPC_XA_DBG1_R/Default d 0.714 ''
+SPARE_UPC_XA_DBG2_R/Default d 0.715 ''
+SPARE_UPC_XA_DBG3_R/Default d 0.716 ''
+SPARE_UPC_XA_USB3_RN/Default d 0.732 ''
+SPARE_UPC_XA_USB3_RP/Default d 0.734 ''
+SPARE_UPC_XB_USB2_RN/Default d 0.736 ''
+SPARE_UPC_XB_USB2_RP/Default d 0.734 ''
+SPARE_UPC_XB_USB3_RN/Default d 0.736 ''
+SPARE_UPC_XB_USB3_RP/Default d 0.736 ''
+SPIROM_USE_MLB/Default d 0.823 ''
+SPI_ACCEL_CS_L/Default d 0.483 ''
+SPI_AOP_SENSOR_MISO/Default d 0.483 ''
+SPI_DFR_CLK/Default d 0.500 ''
+SPI_DFR_CS_L/Default d 0.480 ''
+SPI_DFR_MISO_R/Default d 0.500 ''
+SPI_DFR_MOSI/Default d 0.500 ''
+SPI_IO2_STRAP_L/Default d 0.597 ''
+SPI_MESA_CLK/Default d 0.506 ''
+SPI_MESA_CLK_CONN/Default d 0.4761 '+'
+SPI_MESA_MISO/Default d 0.485 ''
+SPI_MESA_MISO_CONN/Default d 0.4605 '+'
+SPI_MESA_MOSI/Default d 0.505 ''
+SPI_MESA_MOSI_CONN/Default d 0.4754 '+'
+SPI_PCHROM_IO<2>/Default d 0.804 ''
+SPI_PCHROM_IO<3>/Default d 0.812 ''
+SPI_PCHROM_MOSI/Default d 0.824 ''
+SPI_SOCROM_CLK/Default d 0.497 ''
+SPI_SOCROM_CLK_R/Default d OL ''
+SPI_SOCROM_CS_L/Default d 0.482 ''
+SPI_SOCROM_MISO/Default d 0.437 ''
+SPI_SOCROM_MISO_R/Default d 0.433 ''
+SPI_SOCROM_MOSI/Default d 0.430 ''
+SPI_SOCROM_MOSI_R/Default d OL ''
+SPI_SOCROM_WP_L/Default d 0.632 ''
+SPI_TPAD_3V3_CLK/Default d 0.551 ''
+SPI_TPAD_3V3_CLK_R/Default d 0.570 ''
+SPI_TPAD_3V3_CS_L/Default d 0.6686 '+'
+SPI_TPAD_3V3_MISO/Default d 0.6737 '+'
+SPI_TPAD_3V3_MOSI/Default d 0.6358 '+'
+SPI_TPAD_3V3_MOSI_R/Default d 0.674 ''
+SPI_TPAD_CS_L/Default d 0.375 ''
+SPI_TPAD_MISO/Default d 0.491 ''
+SPI_TPAD_MISO_R/Default d 0.508 ''
+SPKRAMPL_IOUT/Default d OL ''
+SPKRAMPR_IOUT/Default d OL ''
+SPKRAMP_FL_AREG/Default d 0.590 ''
+SPKRAMP_FL_BSTN/Default d 0.779 ''
+SPKRAMP_FL_BSTP/Default d 0.781 ''
+SPKRAMP_FL_DREG/Default d 0.539 ''
+SPKRAMP_FL_OUTN/Default d 0.480 ''
+SPKRAMP_FL_OUTP/Default d 0.476 ''
+SPKRAMP_FL_SNSN/Default d 0.487 ''
+SPKRAMP_FL_SNSP/Default d 0.480 ''
+SPKRAMP_FR_BSTN/Default d 0.784 ''
+SPKRAMP_FR_BSTP/Default d 0.783 ''
+SPKRAMP_FR_MODE/Default d 0.469 ''
+SPKRAMP_FR_OUTN/Default d 0.500 ''
+SPKRAMP_FR_OUTP/Default d 0.480 ''
+SPKRAMP_FR_SNSN/Default d 0.500 ''
+SPKRAMP_FR_SNSP/Default d 0.500 ''
+SPKRAMP_RESET_L/Default d 0.370 ''
+SPKRAMP_RL_AREG/Default d 0.590 ''
+SPKRAMP_RL_BSTN/Default d 0.781 ''
+SPKRAMP_RL_BSTP/Default d 0.779 ''
+SPKRAMP_RL_DREG/Default d 0.530 ''
+SPKRAMP_RL_MODE/Default d 0.001 ''
+SPKRAMP_RL_OUTN/Default d 0.496 ''
+SPKRAMP_RL_OUTP/Default d 0.500 ''
+SPKRAMP_RL_SNSN/Default d 0.500 ''
+SPKRAMP_RR_AREG/Default d 0.594 ''
+SPKRAMP_RR_BSTP/Default d 0.783 ''
+SPKRAMP_RR_DREG/Default d 0.542 ''
+SPKRAMP_RR_MODE/Default d 0.466 ''
+SPKRAMP_RR_OUTN/Default d 0.500 ''
+SPKRAMP_RR_OUTP/Default d 0.500 ''
+SPKRAMP_RR_SNSN/Default d 0.490 ''
+SPKRAMP_RR_SNSP/Default d 0.490 ''
+SPKRAMP_RW_AREG/Default d 0.595 ''
+SPKRAMP_RW_DREG/Default d 0.540 ''
+SPKRCONN_FL_OUTN/Default d 0.480 ''
+SPKRCONN_FL_OUTP/Default d 0.476 ''
+SPKRCONN_FR_OUTN/Default d 0.500 ''
+SPKRCONN_FR_OUTP/Default d 0.480 ''
+SPKRCONN_RL_OUTN/Default d 0.500 ''
+SPKRCONN_RL_OUTP/Default d 0.500 ''
+SPKRCONN_RR_OUTN/Default d 0.500 ''
+SPKRCONN_RR_OUTP/Default d 0.500 ''
+SPKR_ID0/Default d 0.484 ''
+SPKR_ID1/Default d 0.4598 '+'
+SSD0_CLK24M/Default d 0.458 ''
+SSD0_CLK24M_01/Default d 0.451 ''
+SSD0_CLK24M_23/Default d OL ''
+SSD0_CLKREQ0_L/Default d 0.462 ''
+SSD0_CLKREQ1_L/Default d 0.459 ''
+SSD0_CLKREQ2_L/Default d 0.486 ''
+SSD0_CLKREQ3_L/Default d 0.487 ''
+SSD0_LPB_L/Default d 0.463 ''
+SSD0_OCARINA_LPB_L/Default d OL ''
+SSD0_OCARINA_PFN_L/Default d 0.421 ''
+SSD0_OCARINA_RESET_L/Default d OL ''
+SSD0_OCARINA_WP_L/Default d OL ''
+SSD0_PCIE_RESET_L/Default d 0.446 ''
+SSD0_PMIC_DISCHARGE_EN/Default d 0.773 ''
+SSD0_PMIC_RESET_L/Default d 0.466 ''
+SSD0_PMIC_VR_P2V5_EN/Default d 0.654 ''
+SSD0_RESET_L/Default d 0.465 ''
+SSD0_S4E0_ANI0_VREF/Default d 0.726 ''
+SSD0_S4E0_ANI1_VREF/Default d 0.730 ''
+SSD0_S4E0_DROOP_L/Default d 0.500 ''
+SSD0_S4E0_JTAG_TDI/Default d 0.498 ''
+SSD0_S4E0_JTAG_TDO/Default d 0.467 ''
+SSD0_S4E0_PCIE_RESREF/Default d 0.789 ''
+SSD0_S4E0_SWD_UID0/Default d 0.492 ''
+SSD0_S4E0_SWD_UID1/Default d 0.492 ''
+SSD0_S4E0_UART_TX/Default d 0.491 ''
+SSD0_S4E0_ZQ_C/Default d 0.101 ''
+SSD0_S4E0_ZQ_L/Default d 0.303 ''
+SSD0_S4E1_ANI0_VREF/Default d 0.727 ''
+SSD0_S4E1_ANI1_VREF/Default d 0.724 ''
+SSD0_S4E1_DROOP_L/Default d 0.490 ''
+SSD0_S4E1_JTAG_TDO/Default d 0.490 ''
+SSD0_S4E1_PCIE_RESREF/Default d 0.796 ''
+SSD0_S4E1_SWD_UID0/Default d 0.486 ''
+SSD0_S4E1_SWD_UID1/Default d 0.486 ''
+SSD0_S4E1_UART_TX/Default d 0.487 ''
+SSD0_S4E1_ZQ_C/Default d 0.101 ''
+SSD0_S4E1_ZQ_L/Default d 0.302 ''
+SSD0_S4E2_ANI0_VREF/Default d OL ''
+SSD0_S4E2_ANI1_VREF/Default d OL ''
+SSD0_S4E2_JATG_TDO/Default d OL ''
+SSD0_S4E2_PCIE_RESREF/Default d OL ''
+SSD0_S4E2_SWD_UID0/Default d OL ''
+SSD0_S4E2_SWD_UID1/Default d OL ''
+SSD0_S4E2_UART_TX/Default d OL ''
+SSD0_S4E2_ZQ_C/Default d OL ''
+SSD0_S4E2_ZQ_L/Default d OL ''
+SSD0_S4E3_ANI0_VREF/Default d OL ''
+SSD0_S4E3_ANI1_VREF/Default d OL ''
+SSD0_S4E3_JTAG_TDO/Default d 0.489 ''
+SSD0_S4E3_PCIE_RESREF/Default d OL ''
+SSD0_S4E3_SWD_UID0/Default d OL ''
+SSD0_S4E3_SWD_UID1/Default d OL ''
+SSD0_S4E3_UART_TX/Default d OL ''
+SSD0_S4E3_ZQ_C/Default d OL ''
+SSD0_S4E3_ZQ_L/Default d OL ''
+SSD0_S4E_BOOT2/Default d 0.463 ''
+SSD0_S4E_JTAG_SEL/Default d 0.463 ''
+SSD0_S4E_JTAG_TRST_L/Default d 0.466 ''
+SSD0_S4E_UART_RX/Default d 0.462 ''
+SSD0_S4E_UART_TX/Default d 0.492 ''
+SSD0_STG01_ADDR/Default d OL ''
+SSD0_SWCLK/Default d 0.448 ''
+SSD0_SWCLK_R/Default d OL ''
+SSD0_SWDIO/Default d 0.453 ''
+SSD0_VR_P2V5_EN/Default d 0.651 ''
+SSD0_VR_P2V5_PGOOD/Default d 0.692 ''
+SSD0_WP_L/Default d 0.403 ''
+SSDNAND_IOUT/Default d OL ''
+SSD_BFH/Default d 0.446 ''
+SSD_PMU_RESET_L/Default d 0.486 ''
+SWD_SOC_DEBUG_SWCLK/Default d 0.520 ''
+SWD_SOC_DEBUG_SWDIO/Default d 0.513 ''
+SWD_SOC_SWCLK/Default d 0.4586 '+'
+SWD_SOC_SWCLK_XB/Default d 0.514 ''
+SWD_SOC_SWDIO/Default d 0.4582 '+'
+SWD_SOC_SWDIO_XB/Default d 0.516 ''
+SYS_DETECT/Default d OL ''
+SYS_DETECT_L/Default d 0.503 ''
+TBTTHMSNS_D1_N/Default d 0.001 ''
+TBTTHMSNS_D1_P/Default d 0.656 ''
+TBTXP3V3_IOUT/Default d OL ''
+TBT_POC_RESET/Default d 0.642 ''
+TBT_PWR_EN/Default d 0.568 ''
+TBT_T_PLUG_EVENT_L/Default d 0.809 ''
+TBT_WAKE_3V3_L/Default d 0.573 ''
+TBT_WAKE_L/Default d 0.480 ''
+TBT_XA_USB2_MXCTL/Default d 0.593 ''
+TBT_XA_USB2_RBIAS/Default d 0.203 ''
+TBT_XB_USB2_RBIAS/Default d 0.201 ''
+TBT_X_BATLOW_L/Default d 0.594 ''
+TBT_X_CIO_PWR_EN/Default d 0.549 ''
+TBT_X_CLKREQ_L/Default d 0.810 ''
+TBT_X_CLKREQ_R_L/Default d 0.594 ''
+TBT_X_HDMI_DDC_DATA/Default d 0.590 ''
+TBT_X_PCIE_BIAS/Default d 0.790 ''
+TBT_X_PCI_RESET_L/Default d 0.579 ''
+TBT_X_PLUG_EVENT_L/Default d 0.587 ''
+TBT_X_PWR_EN_1V8/Default d 0.564 ''
+TBT_X_RBIAS/Default d 0.784 ''
+TBT_X_ROM_WP_L/Default d 0.583 ''
+TBT_X_RSENSE/Default d 0.001 ''
+TBT_X_RTD3_PWR_EN/Default d 0.594 ''
+TBT_X_SPI_ARK_CLK/Default d OL '+'
+TBT_X_SPI_CS_L/Default d 0.589 ''
+TBT_X_SPI_DBG_CLK/Default d OL ''
+TBT_X_SPI_DBG_CS_L/Default d OL ''
+TBT_X_SPI_DBG_MISO/Default d OL ''
+TBT_X_SPI_DBG_MOSI/Default d OL ''
+TBT_X_SPI_MOSI/Default d 0.595 ''
+TBT_X_TEST_EN/Default d 0.102 ''
+TBT_X_TEST_PWR_GOOD/Default d 0.103 ''
+TBT_X_USB_PWR_EN/Default d 0.560 ''
+TEST_CPU_A35/Default d 0.306 ''
+TEST_CPU_BJ34/Default d 0.321 ''
+TEST_CPU_BJ36/Default d 0.323 ''
+TEST_CPU_CN36/Default d 0.355 ''
+TEST_CPU_D34/Default d 0.311 ''
+TEST_CPU_F34/Default d 0.367 ''
+TEST_CPU_F37/Default d 0.370 ''
+TEST_NOA_N_10/Default d 0.827 ''
+TEST_NOA_N_11/Default d 0.826 ''
+THMSNSA_ADDR_SEL/Default d 0.658 ''
+THMSNSA_D2_N/Default d 0.001 ''
+THMSNSA_D2_P/Default d 0.660 ''
+THMSNSA_D3_N/Default d 0.001 ''
+THMSNSA_D3_P/Default d 0.656 ''
+THMSNSA_D4_N/Default d 0.001 ''
+THMSNSA_D4_P/Default d 0.656 ''
+THMSNSA_DN/Default d 0.001 ''
+THMSNSB_ADDR_SEL/Default d 0.658 ''
+THMSNSB_D1_N/Default d 0.002 ''
+THMSNSB_D1_N/Default r 3.200R ''
+THMSNSB_D1_P/Default d 0.659 ''
+THMSNSB_D2_N/Default d 0.001 ''
+THMSNSB_D2_N/Default r 0.800R ''
+THMSNSB_D2_P/Default d 0.658 ''
+THMSNSB_D3_N/Default d 0.001 ''
+THMSNSB_D3_P/Default d 0.656 ''
+THMSNSB_D4_N/Default d 0.000 ''
+THMSNSB_D4_P/Default d 0.658 ''
+THMSNSB_DN/Default d 0.001 ''
+TIMESTAMP/Default   ''
+TPADP3V3_IOUT/Default d OL ''
+TPADP5V_IOUT/Default d OL ''
+TPAD_3V3_ACTUATOR_DISABLE_L/Default d 0.9315 '+'
+TPAD_3V3_SPI_EN/Default d 0.5823 '+'
+TPAD_3V3_SPI_INT_L/Default d 0.9206 '+'
+TPAD_ACTUATOR_DISABLE_L/Default d 0.485 ''
+TPAD_KBD_WAKE_L/Default d 0.4609 '+'
+TPAD_SPI_EN/Default d 0.476 ''
+TPS62180_FB/Default d 1.420 ''
+TPS62180_FB_R/Default d 0.353 ''
+TPS62180_SS/Default d 0.539 ''
+TP_CPU_PWRGD/Default d 0.350 ''
+TP_DFR_TOUCH_GPIO2/Default d OL '+'
+TP_DFR_TOUCH_PANEL_DETECT/Default d OL '+'
+TP_DFR_TOUCH_ROM_WC/Default d OL '+'
+TP_JTAG_SOC_TRST_L/Default d 0.487 ''
+TP_LCD_IRQ_L/Default d OL '+'
+TP_P3V3G3H_EN2/Default d 0.595 ''
+TP_SMC_FIXTURE_MODE_L/Default d 0.487 ''
+TP_SPI_PCHROM_CLK/Default d 0.824 ''
+TP_SPI_PCHROM_CS_L/Default d 0.810 ''
+TP_USB3_EXTC_D2R_N/Default d 0.351 ''
+TP_USB3_EXTC_D2R_P/Default d 0.347 ''
+TP_USB3_EXTC_R2D_C_N/Default d 0.332 ''
+TP_USB3_EXTC_R2D_C_P/Default d 0.333 ''
+TP_USBC_PP20V_XA/Default d OL '+'
+TP_USBC_PP20V_XB/Default d OL '+'
+TP_USB_FIXT1_N/Default d 0.484 ''
+TP_USB_FIXT1_P/Default d 0.488 ''
+TP_WLAN_JTAG_SEL/Default d 0.546 ''
+TP_WLAN_JTAG_TCK/Default d 0.547 ''
+TP_WLAN_JTAG_TRST_L/Default d 0.546 ''
+U9600_CAP_CTRL/Default d OL ''
+UART_BT_BUF_CTS_L/Default d 0.550 ''
+UART_BT_BUF_D2R/Default d 0.548 ''
+UART_BT_BUF_R2D/Default d 0.546 ''
+UART_BT_BUF_RTS_L/Default d 0.549 ''
+UART_BT_LH_D2R/Default d 0.475 ''
+UART_BT_LH_R2D/Default d 0.474 ''
+UART_SE_D2R/Default d 0.640 ''
+UART_SE_D2R_CTS_L/Default d 0.480 ''
+UART_SE_R2D/Default d 0.484 ''
+UART_SE_R2D_RTS_L/Default d 0.482 ''
+UART_WLAN_D2R/Default d 0.478 ''
+UART_WLAN_D2R_CTS_L/Default d 0.482 ''
+UNUSED_EADC1CH2_ISNS/Default d OL ''
+UNUSED_EADC2CH2_ISNS/Default d OL ''
+UNUSED_EADC2CH5_ISNS/Default d OL ''
+UPC_I2C_INT_L/Default d 0.4570 '+'
+UPC_PMU_RESET/Default d 0.645 ''
+UPC_XA_FAULT_L/Default d 0.684 ''
+UPC_XA_FAULT_L_R/Default d 0.686 ''
+UPC_XA_RESET/Default d 0.001 ''
+UPC_XA_R_OSC/Default d 0.472 ''
+UPC_XA_SER_DBG/Default d 0.6458 '+'
+UPC_XA_SS/Default d 0.584 ''
+UPC_XA_SWD_CLK/Default d 0.606 ''
+UPC_XA_SWD_DATA/Default d 0.721 ''
+UPC_XA_UART_RX/Default d 0.5462 '+'
+UPC_XA_UART_TX/Default d 0.5459 '+'
+UPC_XA_VDDIO_CFG/Default d 0.587 ''
+UPC_XB_FAULT_L/Default d 0.688 ''
+UPC_XB_FAULT_L_R/Default d 0.684 ''
+UPC_XB_RESET/Default d 0.000 ''
+UPC_XB_R_OSC/Default d 0.469 ''
+UPC_XB_SER_DBG/Default d 0.6839 '+'
+UPC_XB_SPI_CLK/Default d 0.575 ''
+UPC_XB_SPI_CS_L/Default d 0.603 ''
+UPC_XB_SPI_MISO/Default d 0.605 ''
+UPC_XB_SPI_MOSI/Default d 0.608 ''
+UPC_XB_SWD_CLK/Default d 0.596 ''
+UPC_XB_SWD_DATA/Default d 0.711 ''
+UPC_XB_VDDIO_CFG/Default d 0.580 ''
+UPC_X_SPI_CS_L/Default d 0.580 ''
+USB2_UPC_PCH_XA_F_N/Default d 0.494 ''
+USB2_UPC_PCH_XA_F_P/Default d 0.493 ''
+USB2_UPC_PCH_XA_N/Default d 0.494 ''
+USB2_UPC_PCH_XA_P/Default d 0.493 ''
+USB2_UPC_PCH_XB_N/Default d 0.491 ''
+USB2_UPC_PCH_XB_P/Default d 0.493 ''
+USB3_BSSB_D2R_N/Default d 0.349 ''
+USB3_BSSB_D2R_P/Default d 0.347 ''
+USB3_BSSB_D2R_R_N/Default d 0.350 ''
+USB3_BSSB_D2R_R_P/Default d 0.347 ''
+USB3_BSSB_R2D_C_N/Default d 0.334 ''
+USB3_BSSB_R2D_C_P/Default d 0.335 ''
+USB3_BSSB_R2D_N/Default d 0.704 ''
+USB3_BSSB_R2D_P/Default d 0.705 ''
+USB3_EXTD_D2R_N/Default d 0.3328 '+'
+USB3_EXTD_D2R_P/Default d 0.3324 '+'
+USB3_EXTD_R2D_C_N/Default d 0.3105 '+'
+USB3_EXTD_R2D_C_P/Default d 0.3123 '+'
+USBC_XA_CC1/Default d 0.5878 '+'
+USBC_XA_CC2/Default d 0.595 ''
+USBC_XA_D2R_CR_N<1>/Default d OL '+'
+USBC_XA_D2R_CR_N<2>/Default d OL '+'
+USBC_XA_D2R_CR_P<1>/Default d OL '+'
+USBC_XA_D2R_CR_P<2>/Default d OL '+'
+USBC_XA_R2D_N<1>/Default d OL '+'
+USBC_XA_R2D_N<2>/Default d OL '+'
+USBC_XA_R2D_P<1>/Default d OL ''
+USBC_XA_R2D_P<2>/Default d OL '+'
+USBC_XA_SBU1/Default d 0.667 ''
+USBC_XA_SBU2/Default d 0.6481 '+'
+USBC_XA_USB_BOT_N/Default d 0.774 ''
+USBC_XA_USB_BOT_P/Default d 0.777 ''
+USBC_XA_USB_TOP_N/Default d 0.7582 '+'
+USBC_XA_USB_TOP_P/Default d 0.777 ''
+USBC_XB_CC1/Default d 0.5855 '+'
+USBC_XB_CC2/Default d 0.587 ''
+USBC_XB_D2R_CR_N<1>/Default d OL '+'
+USBC_XB_D2R_CR_N<2>/Default d OL '+'
+USBC_XB_D2R_CR_P<1>/Default d OL '+'
+USBC_XB_D2R_CR_P<2>/Default d OL '+'
+USBC_XB_R2D_N<1>/Default d OL '+'
+USBC_XB_R2D_N<2>/Default d OL '+'
+USBC_XB_R2D_P<1>/Default d OL '+'
+USBC_XB_R2D_P<2>/Default d OL '+'
+USBC_XB_SBU1/Default d 0.666 ''
+USBC_XB_SBU2/Default d 0.665 ''
+USBC_XB_USB_BOT_N/Default d 0.772 ''
+USBC_XB_USB_BOT_P/Default d 0.774 ''
+USBC_XB_USB_TOP_N/Default d 0.774 ''
+USBC_XB_USB_TOP_P/Default d 0.7779 '+'
+USBC_X_RESET_L/Default d 0.669 ''
+USB_EXTA_N/Default d 0.4546 '+'
+USB_EXTA_P/Default d 0.4549 '+'
+USB_SOC_DEBUG_N/Default d OL '+'
+USB_SOC_DEBUG_P/Default d OL '+'
+USB_SOC_N/Default d 0.727 ''
+USB_SOC_P/Default d 0.725 ''
+USB_SOC_TYPEC_N/Default d 0.720 ''
+USB_SOC_TYPEC_P/Default d 0.719 ''
+UVP_DIS_L/Default d 0.580 ''
+VIN_RTC/Default >  ''
+VR0V9_IND_TBT_X/Default d 0.277 ''
+VR0V9_IND_TBT_X/Default v 0.900 ''
+WLANBTP1V8_IOUT/Default d OL ''
+WLANBTP3V3_IOUT/Default d OL ''
+WLAN_CONTEXT_A/Default d 0.560 ''
+WLAN_CONTEXT_B/Default d 0.553 ''
+WLAN_OP_EN/Default d OL ''
+WLAN_PWR_EN/Default d 0.768 ''
+WLAN_SROM_CLK/Default d 0.553 ''
+WLAN_SROM_CS/Default d 0.578 ''
+WLAN_SROM_CS_R/Default d 0.542 ''
+WLAN_SROM_DIN/Default d 0.591 ''
+WLAN_SROM_DOUT/Default d 0.555 ''
+WLAN_SROM_ORG/Default d OL ''
+WLAN_THROTTLE/Default d 0.475 ''
+XDP_BPM_L<0>/Default d 0.307 ''
+XDP_CPU_PRDY_L/Default d 0.2578 '+'
+XDP_CPU_PREQ_L/Default d 0.2704 '+'
+XDP_CPU_PWRBTN_L/Default d 0.7629 '+'
+XDP_CPU_TCK/Default d 0.0447 '+'
+XDP_DBRESET_L/Default d 0.8010 '+'
+XDP_DP_INT_HPD/Default d 0.588 ''
+XDP_PCH_OBSDATA_A0/Default d 0.825 ''
+XDP_PCH_OBSDATA_A1/Default d 0.828 ''
+XDP_PCH_OBSDATA_A2/Default d 0.827 ''
+XDP_PCH_OBSDATA_A3/Default d 0.828 ''
+XDP_PCH_OBSDATA_B0/Default d 0.829 ''
+XDP_PCH_OBSDATA_D1/Default d 0.827 ''
+XDP_PCH_OBSDATA_D2/Default d 0.826 ''
+XDP_PCH_OBSDATA_D3/Default d 0.827 ''
+XDP_PCH_OBSFN_C1/Default d 0.825 ''
+XDP_PCH_TCK/Default d 0.3081 '+'
+XDP_PCH_TDI/Default d 0.2363 '+'
+XDP_PCH_TDO/Default d 0.2260 '+'
+XDP_PCH_TMS/Default d 0.2352 '+'
+XDP_PCH_TRST_L/Default d 0.2868 '+'
+XDP_PM_RSMRST_L/Default d 1.2811 '+'
+XDP_PRESENT_CPU/Default d 1.1362 '+'
+XDP_PRESENT_L/Default d 0.4441 '+'
+XDP_USB_EXTD_OC_L/Default d 0.811 ''
+PCIE_CLK100M_SSD0_01_N/Without%252bNand%252b d 0.124 ''
+PCIE_CLK100M_SSD0_01_P/Without%252bNand%252b d 0.124 ''
+PCIE_SSD0_D2R_C_N<0>/Without%252bNand%252b d OL ''
+PCIE_SSD0_D2R_C_P<0>/Without%252bNand%252b d OL ''
+PCIE_SSD0_R2D_N<0>/Without%252bNand%252b d OL ''
+PCIE_SSD0_R2D_P<0>/Without%252bNand%252b d OL ''
+PP0V9_SSD0/Without%252bNand%252b d 0.530 ''
+PP0V9_SSD0_S4E0_VDD_PLL/Without%252bNand%252b d 0.530 ''
+PP1V8_IO_SSD0/Without%252bNand%252b d 0.520 ''
+PP1V8_SSD0_S4E0_AVDD18_PLL/Without%252bNand%252b d 0.520 ''
+PP1V8_SSD0_S4E0_PCI_AVDD_H/Without%252bNand%252b d 0.520 ''
+PP2V5_NAND_SSD0/Without%252bNand%252b d 0.370 ''
+PPVCCQ_ANI_SSD0/Without%252bNand%252b d 0.510 ''
+PP_SSD0_S4E0_VPP/Without%252bNand%252b d OL ''
+SSD0_CLK24M_01/Without%252bNand%252b d 0.510 ''
+SSD0_CLKREQ0_L/Without%252bNand%252b d 0.470 ''
+SSD0_LPB_L/Without%252bNand%252b d OL ''
+SSD0_OCARINA_PFN_L/Without%252bNand%252b d 0.410 ''
+SSD0_PCIE_RESET_L/Without%252bNand%252b d 0.460 ''
+SSD0_RESET_L/Without%252bNand%252b d 0.760 ''
+SSD0_S4E0_ANI0_VREF/Without%252bNand%252b d OL ''
+SSD0_S4E0_ANI1_VREF/Without%252bNand%252b d OL ''
+SSD0_S4E0_DROOP_L/Without%252bNand%252b d OL ''
+SSD0_S4E0_JTAG_TDI/Without%252bNand%252b d OL ''
+SSD0_S4E0_JTAG_TDO/Without%252bNand%252b d OL ''
+SSD0_S4E0_PCIE_RESREF/Without%252bNand%252b d OL ''
+SSD0_S4E0_SWD_UID0/Without%252bNand%252b d OL ''
+SSD0_S4E0_SWD_UID1/Without%252bNand%252b d OL ''
+SSD0_S4E0_UART_TX/Without%252bNand%252b d OL ''
+SSD0_S4E0_ZQ_C/Without%252bNand%252b d 0.100 ''
+SSD0_S4E0_ZQ_L/Without%252bNand%252b d 0.300 ''
+SSD0_S4E_BOOT2/Without%252bNand%252b d OL ''
+SSD0_S4E_JTAG_SEL/Without%252bNand%252b d OL ''
+SSD0_S4E_JTAG_TRST_L/Without%252bNand%252b d OL ''
+SSD0_S4E_UART_RX/Without%252bNand%252b d OL ''
+SSD0_SWCLK/Without%252bNand%252b d 0.460 ''
+SSD0_SWDIO/Without%252bNand%252b d 0.460 ''
+SSD0_WP_L/Without%252bNand%252b d 0.610 ''
+SSD_BFH/Without%252bNand%252b d 0.470 ''
+PCIE_CLK100M_SSD0_01_N/Without%2BNand%2B d 0.124 ''
+PCIE_CLK100M_SSD0_01_P/Without%2BNand%2B d 0.124 ''
+PCIE_SSD0_D2R_C_N<1>/Without%2BNand%2B d OL ''
+PCIE_SSD0_D2R_C_P<1>/Without%2BNand%2B d OL ''
+PCIE_SSD0_R2D_N<1>/Without%2BNand%2B d OL ''
+PCIE_SSD0_R2D_P<1>/Without%2BNand%2B d OL ''
+PP0V9_SSD0/Without%2BNand%2B d 0.530 ''
+PP0V9_SSD0_S4E1_VDD_PLL/Without%2BNand%2B d 0.520 ''
+PP1V8_IO_SSD0/Without%2BNand%2B d 0.510 ''
+PP1V8_SSD0_S4E1_AVDD18_PLL/Without%2BNand%2B d 0.520 ''
+PP1V8_SSD0_S4E1_PCI_AVDD_H/Without%2BNand%2B d 0.510 ''
+PP2V5_NAND_SSD0/Without%2BNand%2B d 0.370 ''
+PPVCCQ_ANI_SSD0/Without%2BNand%2B d 0.510 ''
+PP_SSD0_S4E1_VPP/Without%2BNand%2B d OL ''
+SSD0_CLK24M_01/Without%2BNand%2B d 0.510 ''
+SSD0_CLKREQ1_L/Without%2BNand%2B d 0.520 ''
+SSD0_LPB_L/Without%2BNand%2B d OL ''
+SSD0_OCARINA_PFN_L/Without%2BNand%2B d 0.410 ''
+SSD0_PCIE_RESET_L/Without%2BNand%2B d 0.460 ''
+SSD0_RESET_L/Without%2BNand%2B d 0.760 ''
+SSD0_S4E0_JTAG_TDO/Without%2BNand%2B d OL ''
+SSD0_S4E1_ANI0_VREF/Without%2BNand%2B d OL ''
+SSD0_S4E1_ANI1_VREF/Without%2BNand%2B d OL ''
+SSD0_S4E1_DROOP_L/Without%2BNand%2B d OL ''
+SSD0_S4E1_JTAG_TDO/Without%2BNand%2B d OL ''
+SSD0_S4E1_PCIE_RESREF/Without%2BNand%2B d OL ''
+SSD0_S4E1_SWD_UID0/Without%2BNand%2B d OL ''
+SSD0_S4E1_SWD_UID1/Without%2BNand%2B d OL ''
+SSD0_S4E1_UART_TX/Without%2BNand%2B d OL ''
+SSD0_S4E1_ZQ_C/Without%2BNand%2B d 0.100 ''
+SSD0_S4E1_ZQ_L/Without%2BNand%2B d 0.310 ''
+SSD0_S4E_BOOT2/Without%2BNand%2B d OL ''
+SSD0_S4E_JTAG_SEL/Without%2BNand%2B d OL ''
+SSD0_S4E_JTAG_TRST_L/Without%2BNand%2B d OL ''
+SSD0_S4E_UART_RX/Without%2BNand%2B d OL ''
+SSD0_SWCLK/Without%2BNand%2B d 0.460 ''
+SSD0_SWDIO/Without%2BNand%2B d 0.460 ''
+SSD0_WP_L/Without%2BNand%2B d 0.610 ''
+SSD_BFH/Without%2BNand%2B d 0.470 ''
+
+NETS_DATA_END
+
+### END

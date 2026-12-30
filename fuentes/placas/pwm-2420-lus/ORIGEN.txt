@@ -1,0 +1,4 @@
+https://github.com/LibreSolar/pwm-2420-lus
+commit 06594caca0c56cba49cbdc12c59c440f6584c6d0
+archivo kicad/pwm-2420-lus.kicad_pcb
+licencia CC-BY-SA-4.0

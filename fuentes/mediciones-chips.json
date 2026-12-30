@@ -1,0 +1,142 @@
+{
+ "nota": "redes: expresiones que ligan un chip con redes ya medidas de su placa, solo por el nombre de la red (sin confirmar con esquemático). hojas: terminales con valor publicado por el fabricante, leídas en el PDF enlazado.",
+ "redes": {
+  "con-ps5edm010": { "Conector HDMI": "^HDMI pin " },
+  "obd-laptopsapple8202936": {
+   "ISL6259AHRTZ": "^(CHGR_|PP5V1_CHGR|PPDCIN_G3H|PPVBAT_G3H|PPBUS_G3H$|SMBUS_SMC_BSA)",
+   "MAX15092G": "^(CPUIMVP_|P5V_S0_CPUIMVP|PPVCORE_S0_(CPU|AXG)$)",
+   "CSD58864": "^(CPUIMVP_(PHASE|UGATE|LGATE|VSWG)|PPVCORE_S0_(CPU|AXG)$)",
+   "F2117LP": "^(SMC_|SMBUS_SMC_|PP3V42_G3H$|ALL_SYS_PWRGD|SYS_DETECT_L)",
+   "TPS51125": "^(PP5V_S3$|PP5V_S5$|PP3V3_S5$|P5VS3_LL)",
+   "i5-2415M": "^(PPVCORE_S0_(CPU|AXG)$|PPVCCSA|PP1V05_S0$|PP1V8_S0_CPU|PP1V5_S3RS0$)",
+   "BD82HM65": "^(PP1V05_S0$|PP3V3_(S5|SUS|S0)$|PP5V_S0_PCH_V5REF)",
+   "CY8C24794": "^WS_",
+   "LT3957": "^PP15V_T29$"
+  },
+  "obd-phonesappleip6s": {
+   "A9": "^AP_TO_",
+   "MDM9635M": "(^|_)MDM_|^BB_",
+   "PMD9635": "(BBPMU|PMIC_|^PP_VSW_S\\d|^PP_\\dV\\d+_(SMPS|LDO)\\d|^VREG_|^XTAL_19P2M)",
+   "WTR3925": "(WTR_|50_[PD]RX_CA\\d)",
+   "MP67B": "^(ACCEL_GYRO|GYRO_)",
+   "338S00155": "(^BUCK\\d|^PMU_)",
+   "338S00105": "(CODEC_|CALTRA_)",
+   "66V10": "STOCKHOLM",
+   "339S00043": "(WLAN|WIFI|_BT_)",
+   "338S1285": "SPEAKERAMP|SPKR",
+   "J2400": "^(PP_BATT_VCC|TIGRIS_BATTERY_SWI_CONN)$",
+   "J4600": "(TRISTAR|LOWERMIC|HPHONE|_HP_HS|SPEAKER_TO|SOLENOID).*CONN",
+   "J3100": "^(?!.*LCM).*(FCAM|ALS|PROX|FRONTI?MIC3|RCVR).*CONN",
+   "J4200": "LCM_CONN$|^(?!.*(MAMBA|FCAM|MESA)).*(LCM|TOUCH|MESON).*CONN",
+   "J4100": "MAMBA_CONN$|(MESA|MENU_KEY).*CONN",
+   "J3200": "RCAM.*CONN",
+   "J4700": "(HOLD_KEY|RINGER|VOL_|REARMIC2|LED_MODULE).*CONN"
+  },
+  "obd-phonesappleip6": {
+   "A8": "^((45_|90_)?AP_TO_(?!.*CONN)|PP_(CPU|GPU|VAR_SOC)$|PP0V95_FIXED_SOC)",
+   "MDM9625M": "^((50_|90_)?BB_(?!.*CONN)|MDM_|EBI1|BOOT_HSIC)",
+   "J2523": "^(PP_BATT_VCC|BATTERY_SWI_CONN)$",
+   "J1817": "(E75|HPHONE|LOWERMIC|MIC1_BIAS|HEADSET|SPEAKER|SPKAMP).*CONN",
+   "J1111": "(FCAM|ALS|PROX|FRONTMIC3|FEONTMIC3|RCVR).*CONN",
+   "J2019": "(LCM|LCD).*CONN",
+   "J2401": "((TOUCH|MESON).*CONN|SAGE_TO_TOUCH_VSTM|TOUCH_TO_SAGE_SENSE)",
+   "J2321": "RCAM(?!_TO_STROBE).*CONN",
+   "J2118": "(MESA|MENU_KEY).*CONN",
+   "J0801": "(HOLD_KEY|REARMIC2).*CONN|STRB_DRIVER_TO_LED|STROBE_NTC_CONN",
+   "J0802": "(VOL_|RINGER).*CONN",
+   "J3101": "^4FF_SIM"
+  },
+  "obd-phonesappleip7": {
+   "A10": "^(AP_TO_(?!.*CONN)|I2C\\d_AP_|XTAL_AP_|90_AP_PCIE|PP_(CPU|GPU|SOC)_)",
+   "J2201": "^(PP_BATT_VCC|TIGRIS_BATTERY_SWI_CONN)$",
+   "J4101": "(TRISTAR|LOWERMIC).*CONN",
+   "J4502": "^(?!.*(MAMBA|MESA|PROX)).*(LCM|TOUCH|MESON|CUMULUS).*CONN",
+   "J3801": "(MAMBA|MESA|MENU_KEY).*CONN",
+   "J4503": "(^|_)(NH|ALS|CONVOY|PROX|FRONTMIC3)_.*CONN",
+   "J4501": "(^|_)UT_(?!AND).*CONN",
+   "J4504": "(BUTTON|REARMIC2|STROBE_MODULE).*CONN|STROBE_DRIVER\\d_\\w+_LED"
+  }
+ },
+ "hojas": {
+  "TPS51125": {
+   "url": "https://www.ti.com/lit/ds/symlink/tps51125.pdf",
+   "de": "Texas Instruments",
+   "pines": [
+    {
+     "pin": "16",
+     "name": "VIN",
+     "min": 5.5,
+     "max": 28,
+     "nota": "Entrada"
+    },
+    {
+     "pin": "17",
+     "name": "VREG5",
+     "min": 4.75,
+     "max": 5.25,
+     "nota": "Con VIN presente"
+    },
+    {
+     "pin": "8",
+     "name": "VREG3",
+     "min": 3.13,
+     "max": 3.5,
+     "nota": "Con VIN presente"
+    },
+    {
+     "pin": "3",
+     "name": "VREF",
+     "min": 1.97,
+     "max": 2.03,
+     "nota": "Referencia interna"
+    }
+   ]
+  },
+  "USB2513B": {
+   "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00001692C.pdf",
+   "de": "Microchip",
+   "pines": [
+    {
+     "pin": "15",
+     "name": "VDD33",
+     "min": 3,
+     "max": 3.6,
+     "nota": "Igual en la terminal 23"
+    },
+    {
+     "pin": "5",
+     "name": "VDDA33",
+     "min": 3,
+     "max": 3.6,
+     "nota": "Igual en 10, 29 y 36"
+    }
+   ]
+  },
+  "MX25L6406E": {
+   "url": "https://static.chipdip.ru/lib/552/DOC001552849.pdf",
+   "de": "Macronix",
+   "pines": [
+    {
+     "pin": "8",
+     "name": "VCC",
+     "min": 2.7,
+     "max": 3.6,
+     "nota": "Encapsulado de 8 terminales"
+    }
+   ]
+  },
+  "AT45DB021D": {
+   "url": "https://datasheet.chipsmall.com/AT45DB021D-SH-B/112328.pdf",
+   "de": "Atmel",
+   "pines": [
+    {
+     "pin": "6",
+     "name": "VCC",
+     "min": 2.7,
+     "max": 3.6,
+     "nota": "Encapsulado de 8 terminales"
+    }
+   ]
+  }
+ }
+}

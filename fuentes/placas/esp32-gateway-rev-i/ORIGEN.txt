@@ -1,0 +1,4 @@
+https://github.com/OLIMEX/ESP32-GATEWAY
+commit d45c9bc8120534b130a4f8bb8fa6cd3dc78e4ea0
+archivo HARDWARE/Hardware revision I/ESP32-GATEWAY_Rev_I.kicad_pcb
+licencia Apache-2.0

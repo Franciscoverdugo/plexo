@@ -1,0 +1,33 @@
+/* Wiki en prueba: solo administración, sin datos del cliente, y los ejemplos no se guardan */
+const test = require('node:test'), assert = require('node:assert'), fs = require('fs'), os = require('os'), path = require('path'), { spawn, execFileSync } = require('child_process'), W = require('../js/wiki.js');
+const ROOT = path.join(__dirname, '..'), DIR = fs.mkdtempSync(path.join(os.tmpdir(), 'plexo-wiki-')), PORT = 9700 + process.pid % 280, URL_ = `http://127.0.0.1:${PORT}`, env = { ...process.env, DATA_DIR: DIR, PORT: String(PORT), NODE_ENV: 'test' }, PNG = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==', B = 'obd-phonesappleip6', R = '/api/admin/wiki';
+let srv; const ck = {};
+async function call(who, method, p, body) { const r = await fetch(URL_ + p, { method, headers: { 'X-App': '1', 'Content-Type': 'application/json', ...(ck[who] ? { Cookie: ck[who] } : {}) }, body: body && JSON.stringify(body) }), c = r.headers.get('set-cookie'); if (c && who) ck[who] = c.split(';')[0]; const t = await r.text(); let b; try { b = JSON.parse(t); } catch { b = t; } return { s: r.status, b }; }
+const debe = async (s, ...a) => { const r = await call(...a); assert.equal(r.s, s, a.slice(0, 3).join(' ') + ' → ' + r.s + ' ' + JSON.stringify(r.b).slice(0, 200)); return r.b; }, ok = (...a) => debe(200, ...a);
+test.before(async () => {
+  execFileSync('node', ['server/contenido.cjs'], { cwd: ROOT, env, stdio: 'ignore' }); const p = {};
+  for (const [n, role] of [['jefa', 'admin'], ['otra', 'admin'], ['rev', 'revisor'], ['ana', 'usuario']]) p[n] = /Contraseña: (.+)/.exec(execFileSync('node', ['server/cuentas.cjs', 'crear', n + '@test.mx', n, 'Taller ' + n, role], { cwd: ROOT, env }).toString())[1];
+  srv = spawn('node', ['server/index.cjs'], { cwd: ROOT, env, stdio: ['ignore', 'pipe', 'inherit'] }); await new Promise(r => srv.stdout.once('data', r)); await new Promise(r => setTimeout(r, 400)); for (const n in p) await ok(n, 'POST', '/api/login', { email: n + '@test.mx', password: p[n] });
+});
+test.after(() => srv.kill());
+test('nadie más la ve: ni visitas, ni técnicos, ni revisores', async () => {
+  for (const [m, p] of [['GET', R], ['GET', R + '/de/x'], ['POST', R], ['DELETE', R + '/x'], ['GET', R + '/x/foto/y']]) { await debe(401, '', m, p, m === 'POST' ? {} : undefined); for (const w of ['ana', 'rev']) await debe(404, w, m, p, m === 'POST' ? {} : undefined); }
+  for (const w of ['', 'ana', 'rev', 'jefa']) assert.ok(!/ejemplo-1|Técnico de ejemplo/.test(JSON.stringify(await ok(w, 'GET', '/api/state'))));
+});
+test('los ejemplos dicen que lo son, apuntan a placas reales y se suman bien', async () => {
+  const { casos } = await ok('jefa', 'GET', R), st = await ok('jefa', 'GET', '/api/state'); assert.ok(casos.length >= 9 && casos.every(c => c.ejemplo)); casos.forEach(c => assert.ok(st.boards.some(b => b.id === c.board), c.board));
+  const p = W.paginas(casos).find(x => x.board === B && x.falla === 'Sin imagen'); assert.equal(p.casos.length, 5); assert.equal(p.ok, 4); assert.equal(p.causas[0].pieza, 'J2019'); assert.equal(p.causas[0].n, 3); assert.equal(p.causas[0].de, 4); assert.equal(p.puntos[0].punto, 'PP5V7_LCM_AVDDH_CONN'); assert.equal(p.puntos[0].mal.length, 3); assert.ok(!p.puntos.some(x => x.punto === 'PP_LCM_BL_ANODE_CONN'), 'un caso sin probar no cuenta');
+});
+test('un proyecto se vuelve caso sin decir de quién es', async () => {
+  const u = await ok('jefa', 'POST', '/api/units', { boardId: B, label: 'La de doña Eulalia', symptom: 'pantalla negra', cliente: 'Eulalia', tel: '614 555 0199', serie: 'SN-77881' }), url = '/api/units/' + u.id;
+  await debe(400, 'jefa', 'POST', R, { unit: u.id, falla: 'Sin imagen', notas: [] });
+  await ok('jefa', 'POST', url + '/readings', { items: [{ name: 'PP1V8_LCM_CONN', mode: 'diodo', raw: 'OL', ref: 'J2019', pza: 'R:J2019' }] }); await ok('jefa', 'POST', url + '/readings', { stage: 'despues', items: [{ name: 'PP1V8_LCM_CONN', mode: 'diodo', raw: '0.341', ref: 'J2019', pza: 'R:J2019' }] });
+  await ok('jefa', 'PUT', url + '/pieza', { clave: 'R:J2019', estado: 'mala', defecto: 'soldadura' }); await ok('jefa', 'PUT', url, { cierre: { falla: 'Conector despegado', cambio: 'Resoldé J2019', probada: true, cliente: 'Garantía de 30 días' } });
+  const n1 = await ok('jefa', 'POST', '/api/notas', { unit: u.id, text: 'Se ve una pata levantada' }), n2 = await ok('jefa', 'POST', '/api/notas', { unit: u.id, text: 'Llamar a Eulalia' }), n3 = await ok('jefa', 'POST', '/api/notas', { unit: u.id, text: 'Marcar al 6145550199' }), f = await ok('jefa', 'POST', '/api/notas', { unit: u.id, text: '', file: { name: 'z.png', dataUrl: PNG } }), f2 = await ok('jefa', 'POST', '/api/notas', { unit: u.id, text: '', file: { name: 'y.png', dataUrl: PNG } });
+  const d = await ok('jefa', 'GET', R + '/de/' + u.id); assert.equal(d.falla, 'Sin imagen'); assert.deepEqual(d.notas.filter(n => n.ojo).map(n => n.id).sort(), [n2.id, n3.id].sort()); assert.equal(d.caso.mediciones[0].bueno.value, .34); assert.equal(d.caso.mediciones[0].antes.text, 'OL'); assert.equal(d.caso.mediciones[0].despues.value, .341);
+  await debe(400, 'jefa', 'POST', R, { unit: u.id, falla: 'Sin imagen', notas: [n2.id] }); await debe(400, 'jefa', 'POST', R, { unit: u.id, falla: 'cualquier cosa', notas: [] }); await debe(404, 'otra', 'GET', R + '/de/' + u.id);
+  const c = await ok('jefa', 'POST', R, { unit: u.id, falla: 'Sin imagen', notas: [n1.id, f.id] }), t = JSON.stringify((await ok('otra', 'GET', R)).casos.find(x => x.id === c.id), (k, v) => /^(id|unit|nota|created)$/.test(k) ? undefined : v); assert.ok(!/eulalia|0199|77881|Garant/i.test(t), t); assert.ok(/pata levantada/.test(t)); assert.ok(W.comprobado(c)); { const q = W.paginas((await ok('jefa', 'GET', R)).casos).find(y => y.board === B && y.falla === 'Sin imagen'); assert.deepEqual(q.casos.map(y => y.id), [c.id], 'lo inventado no se suma con lo real'); assert.equal(q.ejemplo, false); }
+  await ok('otra', 'GET', `${R}/${c.id}/foto/${f.id}`); await debe(404, 'otra', 'GET', `${R}/${c.id}/foto/${f2.id}`); await debe(404, 'ana', 'GET', `${R}/${c.id}/foto/${f.id}`);
+  const c2 = await ok('jefa', 'POST', R, { unit: u.id, falla: 'Sin luz de pantalla', notas: [] }); assert.equal(c2.id, c.id, 'el mismo proyecto no se repite'); assert.equal((await ok('jefa', 'GET', R)).casos.filter(x => !x.ejemplo).length, 1);
+  await ok('jefa', 'DELETE', url); assert.ok((await ok('jefa', 'GET', R)).casos.some(x => x.id === c.id), 'el caso se queda'); await ok('jefa', 'DELETE', R + '/' + c.id); await debe(404, 'jefa', 'DELETE', R + '/ejemplo-1');
+});

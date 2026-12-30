@@ -1,0 +1,4 @@
+https://github.com/speeduino/Hardware
+commit ee6a9242834891877744ff2137663b6ca8d79ed6
+archivo PNPs/Miata NA6/Latest/NA6 v1.3.kicad_pcb
+licencia CERN-OHL-S-2.0

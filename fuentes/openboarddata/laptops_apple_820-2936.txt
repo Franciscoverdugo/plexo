@@ -1,0 +1,363 @@
+HEADER_DATA_START
+OBDATA_V002 https://openboarddata.org
+TIMESTAMP 1798133393
+BOARDPATH laptops/apple/820-2936
+ID 820-2936
+BRAND apple
+CATEGORY laptops
+COMMENT 
+HEADER_DATA_END
+### Released under the OBbL - https://opendatacommons.org/licenses/odbl/1-0/
+DIAGNOSIS_DATA_START
+DIAGNOSIS_DATA_END
+
+COMPONENTS_DATA_START
+### Component Category Value Comment
+### v = value, p = package, c = manufacturer code, r = rating, m = misc, s = status
+###
+C1601 s -
+C1602 s -
+C1603 s -
+C1605 s -
+C1611 s -
+C1614 s -
+C1616 s -
+C1618 s -
+C1619 s -
+C1620 s -
+C1622 s -
+C1626 s -
+C1629 s -
+C1633 s -
+C1634 s -
+C1649 s -
+C1656 s -
+C1657 s -
+C1658 s -
+C1659 s -
+C1668 s -
+C1669 s -
+C1672 s -
+C1673 s -
+C1675 s -
+C3300 s -
+C3301 s -
+C3302 s -
+C3303 s -
+C3304 s -
+C3305 s -
+C5340 s -
+C5344 s -
+C5345 s -
+C5354 s -
+C5355 s -
+C5420 s -
+C5421 s -
+C7334 s -
+C7407 s -
+C7408 s -
+C7414 s -
+C7415 s -
+C7416 s -
+C7418 s -
+C7419 s -
+C7512 s -
+C7552 s -
+C7571 s -
+C7572 s -
+C7631 s -
+C7740 s -
+C7741 s -
+C7800 s -
+C7802 s -
+C7809 s -
+C7960 s -
+C9740 s -
+C9741 s -
+D4001 s -
+J2500 s -
+J2550 s -
+J5100 s -
+Q5702 s -
+Q7800 s -
+R0950 s -
+R1040 s -
+R1041 s -
+R1042 s -
+R1043 s -
+R1044 s -
+R1046 s -
+R1047 s -
+R1049 s -
+R1064 s -
+R1065 s -
+R1070 s -
+R1071 s -
+R1100 s -
+R1102 s -
+R1104 s -
+R1360 s -
+R1361 s -
+R1370 s -
+R1371 s -
+R2560 s -
+R2561 s -
+R2562 s -
+R2563 s -
+R2564 s -
+R2565 s -
+R2566 s -
+R2567 s -
+R2602 s -
+R3301 s -
+R3302 s -
+R3307 s -
+R3308 s -
+R3312 s -
+R3313 s -
+R3315 s -
+R3318 s -
+R3319 s -
+R4903 s -
+R5001 s -
+R5015 s -
+R5094 s -
+R5342 s -
+R5343 s -
+R5344 s -
+R5345 s -
+R5346 s -
+R5347 s -
+R5348 s -
+R5349 s -
+R5352 s -
+R5353 s -
+R5353 v 4.42K
+R5354 s -
+R5355 s -
+R5423 s -
+R5523 s -
+R7039 s -
+R7401 v 10
+R7409 s -
+R7462 v 154K
+R7464 s -
+R7466 v 5.76K
+R7510 v 0.00075
+R7512 s -
+R7514 v 10
+R7515 v 4.7
+R7520 v 0.00075
+R7524 v 10
+R7551 v 0
+R7552 s -
+R7554 v 10
+R7555 v 4.7
+R7631 s -
+R7800 s -
+R7802 s -
+R7916 s -
+R7960 s -
+R7961 s -
+R7962 s -
+R7963 s n
+R7963 v 100
+R7968 s -
+R7970 s -
+R7971 s -
+R7972 s -
+R7973 s -
+R7974 v 0
+R7976 s -
+R9740 s -
+R9754 s -
+U0950 s -
+U3300 s -
+U3301 s -
+U3302 s -
+U3303 s -
+U3304 s -
+U5340 s -
+U5360 s -
+U5420 s -
+U5421 s -
+U7740 s -
+U7960 s -
+COMPONENTS_DATA_END
+
+NETS_DATA_START
+### Network Valuetype Value Comment
+### d = diode, v = voltage, r = resistance, a = alias, t = net comment
+###
+PPVBAT_G3H_CONN/Con+Bateria+ d OL ''
+PPVBAT_G3H_CONN/Con+Bateria+ v 11.100 ''
+SMBUS_SMC_BSA_SCL/Con+Bateria+ v 3.400 ''
+SMBUS_SMC_BSA_SDA/Con+Bateria+ v 3.400 ''
+SYS_DETECT_L/Con+Bateria+ d 0.679 ''
+SYS_DETECT_L/Con+Bateria+ v 0.032 ''
+ALL_SYS_PWRGD/Default v 3.300 ''
+BKL_EN/Default d 0.535 ''
+CHGR_ACIN/Default d 0.542 ''
+CHGR_ACIN/Default v 3.900 ''
+CHGR_AGATE/Default d 0.645 ''
+CHGR_AGATE_DIV/Default d OL ''
+CHGR_AMON/Default d 0.719 ''
+CHGR_BGATE/Default d 0.671 ''
+CHGR_BGATE/Default v 12.470 ''
+CHGR_BMON/Default d 0.725 ''
+CHGR_BOOT/Default d 0.594 ''
+CHGR_CELL/Default d 0.717 ''
+CHGR_CELL/Default v 3.400 ''
+CHGR_CSI_N/Default d 0.654 ''
+CHGR_CSI_P/Default d 0.633 ''
+CHGR_CSO_N/Default d 0.498 ''
+CHGR_CSO_N/Default v 12.460 ''
+CHGR_CSO_P/Default d 0.455 ''
+CHGR_CSO_P/Default v 12.490 ''
+CHGR_CSO_R_N/Default d 0.431 ''
+CHGR_CSO_R_P/Default d 0.431 ''
+CHGR_DCIN/Default d 0.620 ''
+CHGR_DCIN/Default v 16.430 ''
+CHGR_DCIN_D_R/Default d 0.607 ''
+CHGR_ICOMP/Default d 0.723 ''
+CHGR_ICOMP/Default v 2.100 ''
+CHGR_LGATE/Default d 0.466 ''
+CHGR_LGATE/Default v 2.500 ''
+CHGR_PHASE/Default d 0.461 ''
+CHGR_RST_L/Default d 0.517 ''
+CHGR_RST_L/Default v 3.400 ''
+CHGR_SGATE/Default d 0.658 ''
+CHGR_UGATE/Default d 0.916 ''
+CHGR_VCOMP/Default d 0.724 ''
+CHGR_VCOMP/Default v 1.800 ''
+CHGR_VFRQ/Default d 0.539 ''
+CHGR_VNEG/Default d 0.541 ''
+CPUIMVP_ISNS1G_N/Default d 0.007 ''
+CPUIMVP_ISNS1G_N/Default v 1.050 ''
+CPUIMVP_ISNS1G_P/Default d 0.007 ''
+CPUIMVP_ISNS1G_P/Default v 1.050 ''
+CPUIMVP_ISNS1_N/Default d 0.006 ''
+CPUIMVP_ISNS1_N/Default v 1.250 ''
+CPUIMVP_ISNS1_P/Default d 0.006 ''
+CPUIMVP_ISNS1_P/Default v 1.250 ''
+CPUIMVP_ISNS2_N/Default d 0.006 ''
+CPUIMVP_ISNS2_N/Default v 1.250 ''
+CPUIMVP_ISNS2_P/Default d 0.006 ''
+CPUIMVP_ISNS2_P/Default v 1.250 ''
+CPUIMVP_LGATE1G/Default d 0.466 ''
+CPUIMVP_PHASE1/Default d 0.006 ''
+CPUIMVP_PHASE1G/Default d 0.007 ''
+CPUIMVP_UGATE1/Default d 0.674 ''
+CPUIMVP_UGATE1G_R/Default d 0.676 ''
+CPUIMVP_UGATE2_R/Default d 0.676 ''
+CPUIMVP_VR_ON/Default d 0.451 ''
+CPUIMVP_VR_ON/Default v 3.300 ''
+CPUIMVP_VSWG/Default d 0.007 ''
+CPUIMVP_VSWG/Default v 1.050 ''
+FAN_RT_PWM/Default d 0.960 ''
+FAN_RT_TACH/Default d OL ''
+ISNS_HS_COMPUTING_N/Default d 0.434 ''
+ISNS_HS_COMPUTING_P/Default d 0.434 ''
+ISNS_HS_OTHER_N/Default d 0.431 ''
+ISNS_HS_OTHER_P/Default d 0.431 ''
+P3V3SUS_SS/Default d 1.796 ''
+P3V42G3H_SW/Default d 0.338 ''
+P5VS3_LL/Default d 0.410 ''
+P5V_S0_CPUIMVP_VDD/Default d 0.391 ''
+P5V_S0_CPUIMVP_VDD/Default v 5.000 ''
+PP15V_T29/Default d 0.530 ''
+PP18V5_DCIN_FUSE/Default d 0.645 ''
+PP18V5_S5_R/Default d 0.536 ''
+PP1V05_S0/Default d 0.011 ''
+PP1V5_S3/Default d 0.062 ''
+PP1V5_S3RS0/Default d 0.060 ''
+PP1V8_S0_CPU_VCCPLL_R/Default d 0.126 ''
+PP3V3_S0/Default d 0.321 ''
+PP3V3_S3/Default d 0.319 ''
+PP3V3_S4/Default d 0.126 ''
+PP3V3_S5/Default d 0.125 ''
+PP3V3_SUS/Default d 0.400 ''
+PP3V42_G3H/Default d 0.338 ''
+PP3V42_G3H/Default v 3.400 ''
+PP5V1_CHGR_VDD/Default d 0.462 ''
+PP5V1_CHGR_VDD/Default v 5.000 ''
+PP5V1_CHGR_VDDP/Default d 0.464 ''
+PP5V1_CHGR_VDDP/Default v 5.000 ''
+PP5V_S0/Default d 0.388 ''
+PP5V_S0/Default v 5.000 ''
+PP5V_S0_PCH_V5REF/Default d 0.365 ''
+PP5V_S3/Default d 0.410 ''
+PP5V_S5/Default d 0.496 ''
+PPBUS_G3H/Default d 0.434 ''
+PPBUS_S0_LCDBKLT_FUSED/Default d 0.431 ''
+PPBUS_S5_HS_COMPUTING_ISNS/Default d 0.434 ''
+PPBUS_S5_HS_COMPUTING_ISNS/Default v 12.800 ''
+PPBUS_S5_HS_OTHER_ISNS/Default d 0.431 ''
+PPBUS_SW_BKL/Default d 0.406 ''
+PPBUS_SW_LCDBKLT_PWR/Default d 0.406 ''
+PPBUS_SW_LCDBKLT_PWR_SW/Default d 0.406 ''
+PPDCIN_G3H/Default d 0.645 ''
+PPDCIN_G3H/Default v 16.730 ''
+PPDCIN_G3H_CHGR/Default d 0.604 ''
+PPDCIN_G3H_INRUSH_FET/Default d OL ''
+PPVBAT_G3H_CHGR_R/Default d 0.431 ''
+PPVBAT_G3H_CHGR_REG/Default d 0.431 ''
+PPVBAT_G3H_CONN/Default d OL ''
+PPVBAT_G3H_CONN/Default v 11.100 ''
+PPVCCSA_S0_CPU/Default d 0.026 ''
+PPVCORE_S0_AXG/Default d 0.007 ''
+PPVCORE_S0_AXG/Default v 1.050 ''
+PPVCORE_S0_AXG_R/Default d 0.007 ''
+PPVCORE_S0_AXG_R/Default v 1.050 ''
+PPVCORE_S0_CPU/Default d 0.006 ''
+PPVCORE_S0_CPU/Default v 1.250 ''
+PPVCORE_S0_CPU_PH1/Default d 0.006 ''
+PPVCORE_S0_CPU_PH1/Default v 1.250 ''
+PPVCORE_S0_CPU_PH1_L/Default d 0.006 ''
+PPVCORE_S0_CPU_PH1_L/Default v 1.250 ''
+PPVCORE_S0_CPU_PH2/Default d 0.006 ''
+PPVCORE_S0_CPU_PH2/Default v 1.250 ''
+PPVCORE_S0_CPU_PH2_L/Default d 0.006 ''
+PPVCORE_S0_CPU_PH2_L/Default v 1.250 ''
+PPVOUT_SW_LCDBKLT/Default d 0.558 ''
+PPVOUT_SW_LCDBKLT_FB/Default d 0.558 ''
+SMBUS_SMC_BSA_SCL/Default d 0.476 ''
+SMBUS_SMC_BSA_SCL/Default v 3.400 ''
+SMBUS_SMC_BSA_SDA/Default d 0.476 ''
+SMBUS_SMC_BSA_SDA/Default v 3.400 ''
+SMC_BC_ACOK/Default d 0.508 ''
+SMC_BC_ACOK/Default v 3.400 ''
+SMC_RESET_L/Default v 3.400 ''
+SYS_DETECT_L/Default d 1.628 ''
+SYS_DETECT_L/Default v 0.032 ''
+WS_CONTROL_KBD/Default d 0,465 ''
+WS_KBD1/Default d 0,686 ''
+WS_KBD10/Default d 0,685 ''
+WS_KBD11/Default d 0,687 ''
+WS_KBD12/Default d 0,683 ''
+WS_KBD13/Default d 0,688 ''
+WS_KBD14/Default d 0,684 ''
+WS_KBD15_CAP/Default d 0,991 ''
+WS_KBD16_NUM/Default d OL ''
+WS_KBD17/Default d 0,688 ''
+WS_KBD18/Default d 0,686 ''
+WS_KBD19/Default d 0,689 ''
+WS_KBD2/Default d 0,687 ''
+WS_KBD20/Default d 0,678 ''
+WS_KBD21/Default d 0,685 ''
+WS_KBD22/Default d 0,682 ''
+WS_KBD23/Default d 0,690 ''
+WS_KBD3/Default d 0,686 ''
+WS_KBD4/Default d 0,687 ''
+WS_KBD5/Default d 0,685 ''
+WS_KBD6/Default d 0,687 ''
+WS_KBD7/Default d 0,687 ''
+WS_KBD8/Default d 0,684 ''
+WS_KBD9/Default d 0,688 ''
+WS_KBD_ONOFF_L/Default d 1,178 ''
+WS_LEFT_OPTION_KBD/Default d 0,429 ''
+WS_LEFT_SHIFT_KBD/Default d 0,411 ''
+
+NETS_DATA_END
+
+### END

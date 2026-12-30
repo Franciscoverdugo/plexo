@@ -1,0 +1,4 @@
+https://github.com/solderparty/rp2040_stamp_hw
+commit 6e66f7d09e7ca63cd3de8618840c5d307c2fb4cb
+archivo rp2040_stamp.kicad_pcb
+licencia CERN-OHL-1.2

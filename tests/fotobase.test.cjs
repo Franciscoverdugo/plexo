@@ -1,0 +1,8 @@
+const test = require('node:test'), assert = require('node:assert'), B = require('../js/fotobase.js');
+const a = [[100, 100], [900, 100], [900, 600], [100, 600]], par = f => a.map(p => [p, f(p)]), cerca = (p, q) => p.forEach((v, i) => assert.ok(Math.abs(v - q[i]) <= 1, p + ' ≠ ' + q));
+test('foto base: escala y desplazamiento llevan cada marca a su lugar', () => { const m = B.alinear(par(([x, y]) => [x * 2 + 50, y * 2 + 30])), r = B.mover(m, { t: 'U1', at: [500, 300], w: 80, h: 40, rot: 0 }); cerca(r.at, [1050, 630]); assert.deepEqual([r.w, r.h, r.rot, r.t], [160, 80, 0, 'U1']); });
+test('foto base: girada un cuarto de vuelta también gira el recuadro y sus terminales', () => {
+  const f = ([x, y]) => [1000 - y, x], m = B.alinear(par(f)), old = { at: [500, 300], w: 80, h: 40, rot: 0 }, r = B.mover(m, old), E = require('../js/encapsulado.js'), pin = ['1', -.4, .3]; assert.deepEqual([r.w, r.h, r.rot], [40, 80, 1]); cerca(E.poner(r, pin), f(E.poner(old, pin)));
+});
+test('foto base: regresar deja la marca donde estaba', () => { const m = B.alinear([[a[0], [120, 80]], [a[1], [870, 140]], [a[2], [930, 640]], [a[3], [90, 580]]]), o = { at: [400, 350], w: 60, h: 60, rot: 2 }, r = B.mover(B.inversa(m), B.mover(m, o)); cerca(r.at, o.at); cerca([r.w, r.h], [60, 60]); assert.equal(r.rot, 2); });
+test('foto base: puntos en línea, juntos o en espejo no sirven', () => { assert.equal(B.alinear([[[0, 0], [0, 0]], [[100, 0], [100, 0]], [[200, 0], [200, 0]], [[300, 0], [300, 0]]]), null); assert.equal(B.alinear(par(([x, y]) => [1000 - x, y])), null); assert.equal(B.alinear(par(([x, y]) => [x / 50, y / 50])), null); assert.equal(B.alinear('x'), null); });

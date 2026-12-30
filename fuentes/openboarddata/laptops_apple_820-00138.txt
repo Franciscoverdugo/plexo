@@ -1,0 +1,64 @@
+HEADER_DATA_START
+OBDATA_V002 https://openboarddata.org
+TIMESTAMP 1798133267
+BOARDPATH laptops/apple/820-00138
+ID 820-00138
+BRAND apple
+CATEGORY laptops
+COMMENT 
+HEADER_DATA_END
+### Released under the OBbL - https://opendatacommons.org/licenses/odbl/1-0/
+DIAGNOSIS_DATA_START
+DIAGNOSIS_DATA_END
+
+COMPONENTS_DATA_START
+### Component Category Value Comment
+### v = value, p = package, c = manufacturer code, r = rating, m = misc, s = status
+###
+C5501 m Shows as cap on schem
+C5501 p 0201
+C5501 v 100K
+COMPONENTS_DATA_END
+
+NETS_DATA_START
+### Network Valuetype Value Comment
+### d = diode, v = voltage, r = resistance, a = alias, t = net comment
+###
+AUD_CONN_HP_LEFT/Default d 1.300 ''
+AUD_CONN_HP_RIGHT/Default d 1.300 ''
+AUD_CONN_RING2_XW/Default d 0.000 ''
+AUD_CONN_SLEEVE_XW/Default d 0.000 ''
+AUD_CONN_TIPDET_1/Default d 1.790 ''
+AUD_CONN_TIPDET_2/Default d 1.300 ''
+AUD_CONN_TYPEDET/Default d 0.760 ''
+CPUVR_PHASE1/Default r 11.00R ''
+CPUVR_PHASE2/Default r 11.00R ''
+CPUVR_PHASE3/Default r 11.00R ''
+GFXIMVP6_OCSET/Default d 0.708 ''
+P3V3S5_LL/Default v 3.300 ''
+P5VS4_VSW/Default v 5.000 ''
+PP20V_DCIN_FUSE/Default v 20.000 ''
+PP3V3_S0/Default d 0.320 ''
+PP3V3_S5/Default v 3.300 ''
+PP5V_S4/Default v 5.000 ''
+PPBUS_S0_LCDBKLT_PWR_SW/Default d 0.864 ''
+PPDCIN_G3H/Default v 20.000 ''
+PPDCIN_G3H_CHGR/Default v 20.000 ''
+PPVCC_S0_CPU/Default d 0.005 ''
+PPVCC_S0_CPU/Default r 5.000R ''
+PPVCC_S0_CPU/Default t Starts+at+1.8V+drops+to+0V+for+about+1+second+then+comes+back+to+1.6V+if+CPU+is+working+fine%2C+this+bahaivior+is+equivalent+to+fan+spin. ''
+PPVCC_S0_CPU/Default v 1.700 ''
+PPVCC_S0_CPU_PH1/Default r 11.00R ''
+PPVCC_S0_CPU_PH2/Default r 11.00R ''
+PPVCC_S0_CPU_PH3/Default r 11.00R ''
+PPVIN_S5_HS_COMPUTING_ISNS/Default d 0.431 ''
+PPVIN_S5_HS_COMPUTING_ISNS/Default v 12.600 ''
+PPVOUT_S0_LCDBKLT/Default d 1.196 ''
+SPDIF_OUT_JACK/Default d 0.660 ''
+UNCONNECTED_16/Default d - ''
+UNCONNECTED_17/Default d - ''
+UNCONNECTED_18/Default d 1.790 ''
+
+NETS_DATA_END
+
+### END

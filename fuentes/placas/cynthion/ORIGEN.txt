@@ -1,0 +1,4 @@
+https://github.com/greatscottgadgets/cynthion-hardware
+commit 40cbd9df5fc5237e8046e6e7c6f387bdbd8d226e
+archivo cynthion.kicad_pcb
+licencia CERN-OHL-P-2.0

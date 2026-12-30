@@ -1,0 +1,136 @@
+HEADER_DATA_START
+OBDATA_V002 https://openboarddata.org
+TIMESTAMP 1798133390
+BOARDPATH laptops/apple/820-2915
+ID 820-2915
+BRAND apple
+CATEGORY laptops
+COMMENT 
+HEADER_DATA_END
+### Released under the OBbL - https://opendatacommons.org/licenses/odbl/1-0/
+DIAGNOSIS_DATA_START
+DIAGNOSIS_DATA_END
+
+COMPONENTS_DATA_START
+### Component Category Value Comment
+### v = value, p = package, c = manufacturer code, r = rating, m = misc, s = status
+###
+COMPONENTS_DATA_END
+
+NETS_DATA_START
+### Network Valuetype Value Comment
+### d = diode, v = voltage, r = resistance, a = alias, t = net comment
+###
+(NC)/Default d 0.734 ''
+AUD_CONNJ1_RING/Default d 0.700 ''
+AUD_CONNJ1_SLEEVE/Default d 0.000 ''
+AUD_CONNJ1_SLEEVE2/Default d 0.107 ''
+AUD_CONNJ1_SLEEVEDET/Default d OL ''
+AUD_CONNJ1_TIP/Default d 0.695 ''
+AUD_CONNJ1_TIPDET/Default d 0.699 ''
+AUD_SPDIF_OUT/Default d 0.666 ''
+CPUTHMSNS_ALERT_L/Default d 0.746 ''
+CPUTHMSNS_D2_N/Default d 0.755 ''
+CPUTHMSNS_D2_P/Default d 0.754 ''
+CPUTHMSNS_THM_L/Default d 0.752 ''
+CPUVCCIOS0_LL/Default d 0.00 ''
+CPU_THERMD_N/Default d 0.734 ''
+CPU_THERMD_P/Default d 0.739 ''
+GND/Default d 0.00 ''
+GPUTHMSNS_D_N/Default d 0.756 ''
+P1V5FB_LL/Default d 0.04 ''
+P3V42G3H_SW/Default v 3.400 ''
+PEG_D2R_C_N<0>/Default d 0.42 ''
+PEG_D2R_C_N<1>/Default d 0.42 ''
+PEG_D2R_C_N<2>/Default d 0.43 ''
+PEG_D2R_C_N<3>/Default d 0.42 ''
+PEG_D2R_C_N<4>/Default d 0.42 ''
+PEG_D2R_C_N<5>/Default d 0.43 ''
+PEG_D2R_C_N<6>/Default d 0.42 ''
+PEG_D2R_C_N<7>/Default d 0.43 ''
+PEG_D2R_C_P<0>/Default d 0.42 ''
+PEG_D2R_C_P<1>/Default d 0.42 ''
+PEG_D2R_C_P<2>/Default d 0.43 ''
+PEG_D2R_C_P<3>/Default d 0.42 ''
+PEG_D2R_C_P<4>/Default d 0.42 ''
+PEG_D2R_C_P<5>/Default d 0.42 ''
+PEG_D2R_C_P<6>/Default d 0.42 ''
+PEG_D2R_C_P<7>/Default d 0.43 ''
+PEG_D2R_N<0>/Default d 0.36 ''
+PEG_D2R_N<1>/Default d 0.36 ''
+PEG_D2R_N<2>/Default d 0.37 ''
+PEG_D2R_N<3>/Default d 0.36 ''
+PEG_D2R_N<4>/Default d 0.36 ''
+PEG_D2R_N<5>/Default d 0.36 ''
+PEG_D2R_N<6>/Default d 0.35 ''
+PEG_D2R_N<7>/Default d 0.38 ''
+PEG_D2R_P<0>/Default d 0.35 ''
+PEG_D2R_P<1>/Default d 0.36 ''
+PEG_D2R_P<2>/Default d 0.36 ''
+PEG_D2R_P<3>/Default d 0.36 ''
+PEG_D2R_P<4>/Default d 0.35 ''
+PEG_D2R_P<5>/Default d 0.36 ''
+PEG_D2R_P<6>/Default d 0.35 ''
+PEG_D2R_P<7>/Default d 0.37 ''
+PEG_R2D_C_N<0>/Default d 0.37 ''
+PEG_R2D_C_N<1>/Default d 0.34 ''
+PEG_R2D_C_N<2>/Default d 0.34 ''
+PEG_R2D_C_N<3>/Default d 0.34 ''
+PEG_R2D_C_N<4>/Default d 0.34 ''
+PEG_R2D_C_N<5>/Default d 0.34 ''
+PEG_R2D_C_N<6>/Default d 0.36 ''
+PEG_R2D_C_N<7>/Default d 0.36 ''
+PEG_R2D_C_P<0>/Default d 0.34 ''
+PEG_R2D_C_P<1>/Default d 0.34 ''
+PEG_R2D_C_P<2>/Default d 0.35 ''
+PEG_R2D_C_P<3>/Default d 0.78 ''
+PEG_R2D_C_P<4>/Default d 0.35 ''
+PEG_R2D_C_P<5>/Default d 0.34 ''
+PEG_R2D_C_P<6>/Default d 0.38 ''
+PEG_R2D_C_P<7>/Default d 0.36 ''
+PEG_R2D_N<0>/Default d 0.78 ''
+PEG_R2D_N<1>/Default d 0.77 ''
+PEG_R2D_N<2>/Default d 0.78 ''
+PEG_R2D_N<4>/Default d 0.78 ''
+PEG_R2D_N<5>/Default d 0.78 ''
+PEG_R2D_N<6>/Default d 0.78 ''
+PEG_R2D_N<7>/Default d 0.78 ''
+PEG_R2D_P<0>/Default d 0.78 ''
+PEG_R2D_P<1>/Default d 0.77 ''
+PEG_R2D_P<2>/Default d 0.78 ''
+PEG_R2D_P<4>/Default d 0.78 ''
+PEG_R2D_P<5>/Default d 0.78 ''
+PEG_R2D_P<6>/Default d 0.78 ''
+PEG_R2D_P<7>/Default d 0.78 ''
+PP1V05_S0_CPU_VCCPQE/Default r 19.00R ''
+PP1V0_S0GPU/Default r 293.00R ''
+PP1V0_S0GPU_ISNS/Default r 293.00R ''
+PP1V5_GPU_REG/Default d 0.03 ''
+PP1V5_GPU_REG/Default r 30.00R ''
+PP1V5_S0GPU_ISNS/Default r 30.00R ''
+PP1V5_S3_CPU_VCCDQ/Default r 144.00R ''
+PP1V8_GPUIFPX/Default r 568.00R ''
+PP1V8_S0GPU_ISNS/Default r 572.00R ''
+PP3V3_S0/Default d 0.305 ''
+PP3V3_S0GPU/Default r 173.00k ''
+PP3V3_S0_CPUTHMSNS_R/Default d 0.347 ''
+PP3V42_G3H/Default v 3.400 ''
+PPBUS_G3H/Default v 12.500 ''
+PPDCIN_G3H_CHGR/Default v 18.250 ''
+PPVBAT_G3H_CHGR_REG/Default v 12.500 ''
+PPVCCSA_S0_REG/Default r 24.00R ''
+PPVCORE_GPU/Default r 7.70R ''
+PPVCORE_S0_AXG/Default d 0.04 ''
+PPVCORE_S0_AXG/Default r 7.40R ''
+PPVCORE_S0_CPU/Default r 4.40R ''
+PPVIN_S5_HS_COMPUTING_ISNS/Default d 0.43 ''
+PPVIN_S5_HS_COMPUTING_ISNS/Default v 12.500 ''
+PPVIN_S5_HS_GPU_ISNS/Default d 0.44 ''
+PPVIN_S5_HS_GPU_ISNS/Default v 12.500 ''
+PPVIN_S5_HS_OTHER_ISNS/Default v 12.500 ''
+SMBUS_SMC_B_S0_SCL/Default d 0.514 ''
+SMBUS_SMC_B_S0_SDA/Default d 0.514 ''
+
+NETS_DATA_END
+
+### END

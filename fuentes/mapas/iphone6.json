@@ -1,0 +1,132 @@
+{
+ "board": "obd-phonesappleip6",
+ "part": "iPhone 6",
+ "evidence": "Números leídos en la foto. Para qué es cada conector: bga.center, contrastado con la forma y el lugar en la foto (https://bga.center/razemy-iphone-6)",
+ "photos": [
+  {
+   "doc": "foto-iphone6-01",
+   "label": "Cara 1",
+   "width": 1920,
+   "scale": 1,
+   "marks": [
+    [
+     "A8",
+     "Apple",
+     "Procesador",
+     1140,
+     898,
+     290,
+     265
+    ],
+    [
+     "MDM9625M",
+     "Qualcomm",
+     "Módem celular",
+     556,
+     953,
+     168,
+     160
+    ],
+    [
+     "A8020",
+     "Avago",
+     "Módulo de radiofrecuencia",
+     261,
+     970,
+     80,
+     124
+    ],
+    [
+     "J2523",
+     "",
+     "Conector de la batería",
+     161,
+     860,
+     76,
+     146
+    ],
+    [
+     "J1817",
+     "",
+     "Conector de carga, audífonos y micrófono",
+     88,
+     1010,
+     48,
+     172
+    ],
+    [
+     "J1111",
+     "",
+     "Conector de la cámara frontal y sensores",
+     1436,
+     865,
+     46,
+     180
+    ],
+    [
+     "J2019",
+     "",
+     "Conector de la pantalla",
+     1518,
+     855,
+     40,
+     166
+    ],
+    [
+     "J2401",
+     "",
+     "Conector del táctil",
+     1597,
+     874,
+     44,
+     200
+    ],
+    [
+     "J2321",
+     "",
+     "Conector de la cámara trasera",
+     1664,
+     975,
+     42,
+     158
+    ],
+    [
+     "J2118",
+     "",
+     "Conector del botón Home",
+     1495,
+     1049,
+     116,
+     44
+    ],
+    [
+     "J0801",
+     "",
+     "Conector del botón de encendido y flash",
+     1666,
+     308,
+     46,
+     90
+    ],
+    [
+     "J0802",
+     "",
+     "Conector de los botones de volumen",
+     1685,
+     163,
+     72,
+     48
+    ],
+    [
+     "J3101",
+     "",
+     "Lector de la tarjeta SIM",
+     820,
+     940,
+     304,
+     290
+    ]
+   ]
+  }
+ ]
+}

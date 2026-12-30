@@ -1,0 +1,221 @@
+{
+ "board": "obd-phonesappleip6s",
+ "part": "iPhone 6s",
+ "evidence": "Título de la foto y marcado de los chips. Conectores: bga.center (https://bga.center/razemy-iphone-6s)",
+ "photos": [
+  {
+   "doc": "foto-iphone6s-01",
+   "label": "Cara 1",
+   "width": 1920,
+   "scale": 1,
+   "marks": [
+    [
+     "A9",
+     "Apple",
+     "Procesador",
+     1140,
+     898,
+     290,
+     280
+    ],
+    [
+     "MDM9635M",
+     "Qualcomm",
+     "Módem celular",
+     481,
+     862,
+     158,
+     176
+    ],
+    [
+     "AFEM-8030",
+     "Avago",
+     "Módulo de radiofrecuencia",
+     292,
+     805,
+     134,
+     96
+    ],
+    [
+     "TQF6405",
+     "TriQuint",
+     "Módulo de radiofrecuencia",
+     290,
+     913,
+     134,
+     98
+    ],
+    [
+     "SKY77812",
+     "Skyworks",
+     "Módulo de radiofrecuencia",
+     295,
+     1027,
+     158,
+     108
+    ],
+    [
+     "MP67B",
+     "InvenSense",
+     "Sensor de movimiento",
+     596,
+     806,
+     62,
+     60
+    ],
+    [
+     "J2400",
+     "",
+     "Conector de la batería",
+     152,
+     842,
+     76,
+     140
+    ],
+    [
+     "J4600",
+     "",
+     "Conector de carga, audífonos y altavoz",
+     79,
+     987,
+     44,
+     180
+    ],
+    [
+     "J3100",
+     "",
+     "Conector de la cámara frontal y sensores",
+     1486,
+     853,
+     46,
+     180
+    ],
+    [
+     "J4200",
+     "",
+     "Conector de la pantalla y el táctil",
+     1573,
+     853,
+     42,
+     198
+    ],
+    [
+     "J4100",
+     "",
+     "Conector del botón Home",
+     1528,
+     1006,
+     132,
+     40
+    ],
+    [
+     "J3200",
+     "",
+     "Conector de la cámara trasera",
+     1643,
+     960,
+     42,
+     162
+    ],
+    [
+     "J4700",
+     "",
+     "Conector de los botones y el flash",
+     1677,
+     163,
+     84,
+     46
+    ],
+    [
+     "J3001",
+     "",
+     "Lector de la tarjeta SIM",
+     810,
+     915,
+     300,
+     320
+    ]
+   ]
+  },
+  {
+   "doc": "foto-iphone6s-02",
+   "label": "Cara 2",
+   "width": 1920,
+   "scale": 1,
+   "marks": [
+    [
+     "338S00155",
+     "Apple",
+     "Administrador de energía",
+     805,
+     960,
+     122,
+     136
+    ],
+    [
+     "338S00105",
+     "Apple",
+     "Códec de audio",
+     656,
+     852,
+     92,
+     102
+    ],
+    [
+     "66V10",
+     "NXP",
+     "Controlador NFC",
+     582,
+     955,
+     82,
+     80
+    ],
+    [
+     "339S00043",
+     "USI",
+     "Módulo Wi-Fi y Bluetooth",
+     396,
+     940,
+     222,
+     168
+    ],
+    [
+     "PMD9635",
+     "Qualcomm",
+     "Energía del módem",
+     1392,
+     938,
+     78,
+     80
+    ],
+    [
+     "240",
+     "Murata",
+     "Módulo de radiofrecuencia",
+     1636,
+     937,
+     124,
+     106
+    ],
+    [
+     "WTR3925",
+     "Qualcomm",
+     "Transceptor de radio",
+     1534,
+     917,
+     66,
+     76
+    ],
+    [
+     "338S1285",
+     "Apple",
+     "Amplificador de audio",
+     1791,
+     955,
+     60,
+     52
+    ]
+   ]
+  }
+ ]
+}

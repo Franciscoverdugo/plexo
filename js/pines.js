@@ -1,0 +1,17 @@
+/* Qué suele hacer un pin según su nombre. Es una explicación general para entenderlo: no viene de la hoja de datos ni cuenta como dato confirmado. */
+(function (root) {
+  'use strict';
+  const HDMI = [[/^D([012])[+]$/, 'Datos de imagen, par $1, lado positivo'], [/^D([012])[-−]$/, 'Datos de imagen, par $1, lado negativo'], [/^(CK|CLK)[+]$/, 'Reloj de la imagen, lado positivo'], [/^(CK|CLK)[-−]$/, 'Reloj de la imagen, lado negativo'], [/^SCL$/, 'Reloj con el que se leen los datos de la pantalla'], [/^SDA$/, 'Datos de la pantalla: qué modelo es y qué acepta'], [/^[+]?5V$/, 'Alimentación de 5 V que da el equipo que manda la imagen'], [/^(HPD|HOT ?PLUG.*)$/, 'Avisa que hay una pantalla conectada'], [/^CEC$/, 'Control entre aparatos, como prender la tele'], [/^(UTILITY|HEAC|ARC)/, 'Audio de regreso (ARC), si el equipo lo usa']];
+  const COMUN = [[/^(GND|[ADP]GND|VSS.*)$/, 'Tierra: la referencia de todas las mediciones'], [/^(VIN|PVIN|AVIN)\d*$/, 'Entrada de alimentación'], [/^(VOUT|OUT)\d*$/, 'Salida'], [/^([+]?\d+V\d*|[AD]?VCC.*|[ADP]?VDD.*|VBUS|VBAT)$/, 'Alimentación'], [/^(EN|CE|SHDN)\d*$/, 'Enciende o apaga el chip'], [/^(FB|VFB)\d*$/, 'Retroalimentación: con ella el chip ajusta su salida'], [/^(SW|LX|PHASE|PH)\d*$/, 'Nodo que conmuta, va a la bobina'], [/^(BST|BOOT|VBST)\d*$/, 'Refuerzo para el transistor de arriba, lleva un capacitor a SW'], [/^(PG|PGOOD|POK)\d*$/, 'Avisa que el voltaje de salida está bien'], [/^SCL\d*$/, 'Reloj del bus I2C'], [/^SDA\d*$/, 'Datos del bus I2C'], [/^(MOSI|MISO)$/, 'Datos del bus SPI'], [/^(TX|TXD|UART_TX)\d*$/, 'Datos que salen'], [/^(RX|RXD|UART_RX)\d*$/, 'Datos que entran'], [/^(RST|RESET|NRST)$/, 'Reinicio'], [/^CEC$/, 'Control entre aparatos por HDMI'], [/^HPD$/, 'Detecta que se conectó algo'], [/^NC$/, 'Sin conexión interna']];
+  const que = (name, pieza) => { const s = String(name || '').split(' · ').pop().trim().toUpperCase(); if (!s) return ''; for (const [re, t] of [...(/HDMI/i.test(pieza || '') ? HDMI : []), ...COMUN]) { const m = re.exec(s); if (m) return t.replace('$1', m[1] || ''); } return ''; };
+  /* Lo mínimo para entender y probar una pieza estándar */
+  const TIPO = {
+    capacitor: ['Guarda carga y limpia el voltaje.', 'El cerámico no tiene polaridad. En el de lata la franja marca el negativo; en el de tantalio, el positivo.', 'Con la placa apagada no debe pitar en continuidad de lado a lado. Medido en la placa, el valor puede salir alterado por lo que tiene alrededor.'],
+    resistencia: ['Limita la corriente o divide un voltaje.', 'No tiene polaridad: da igual de qué lado la midas.', 'Se mide con la placa apagada. En la placa puede marcar menos que su valor, por lo que tiene en paralelo.'],
+    diodo: ['Deja pasar la corriente en un solo sentido.', 'La franja marca el cátodo.', 'En prueba de diodo debe marcar en un sentido y dar OL en el otro. En la placa el resto del circuito puede cambiar la lectura.'],
+    bobina: ['Guarda energía y suaviza la corriente, casi siempre en una fuente.', 'No suele tener polaridad.', 'Con la placa apagada debe pitar de lado a lado: su resistencia es muy baja.'],
+    fusible: ['Se abre si pasa demasiada corriente.', 'No tiene polaridad.', 'Con la placa apagada debe pitar de lado a lado. Si no pita, está abierto.']
+  };
+  root.Pines = { que, tipo: k => TIPO[k] || null };
+  if (typeof module !== 'undefined') module.exports = root.Pines;
+})(typeof window !== 'undefined' ? window : globalThis);

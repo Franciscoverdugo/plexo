@@ -1,0 +1,164 @@
+HEADER_DATA_START
+OBDATA_V002 https://openboarddata.org
+TIMESTAMP 1798133252
+BOARDPATH consoles/microsoft/edmonton
+ID edmonton
+BRAND microsoft
+CATEGORY consoles
+COMMENT Xbox One S
+HEADER_DATA_END
+### Released under the OBbL - https://opendatacommons.org/licenses/odbl/1-0/
+DIAGNOSIS_DATA_START
+DIAGNOSIS_DATA_END
+
+COMPONENTS_DATA_START
+### Component Category Value Comment
+### v = value, p = package, c = manufacturer code, r = rating, m = misc, s = status
+###
+C5C20 v 0.01 UF
+C5F7 v 0.1 UF 10%
+C9D2 v 1500 PF
+R4E10 v 10 KOHM
+R4E11 v 0 OHM
+R4E12 v 10 KOHM
+R4E13 v 0 OHM
+R4E14 v 10 KOHM
+R4E15 v 0 OHM
+R4E16 v 10 KOHM
+R4E17 v 0 OHM
+R4E18 v 10 KOHM
+R4E19 v 0 OHM
+R4E20 v 10 KOHM
+R4E21 v 0 OHM
+R4E22 v 10 KOHM
+R4E23 v 0 OHM
+R4E24 v 1.27 KOHM
+R4E26 v 1.27 KOHM
+R4E3 v 33 OHM
+R4E5 v 0 OHM
+R4E6 v 10 KOHM
+R4E7 v 0 OHM
+R4E8 v 10 KOHM
+R4E9 v 0 OHM
+R5F10 v 0 OHM
+R5F13 v 130 KOHM
+R5F14 v 10 KOHM CH
+R5F18 v 13.3 KOHM
+R5F9 v 47.5 KOHM
+R6E13 v 36.5 OHM
+R6E27 v 1
+R6E30 v 1khom
+R6E31 v 0
+R6R1 v 1 KOHM
+R9C28 v 1 KOHM
+R9D2 v 150 OHMS
+R9D21 v 10 OHM
+R9D34 v 1
+R9D4 v 402
+R9D7 v 5.9 KOHM
+R9F2 v 0 OHM
+R9F25 v 0 OHM
+R9F26 v 0 OHM
+R9F28 v 0 OHM
+R9F3 v 249 KOHM
+R9F4 v 10 KOHM
+R9F6 v 1 KOHM
+R9F7 v 52.3 KOHM
+RT9D1 v 1
+COMPONENTS_DATA_END
+
+NETS_DATA_START
+### Network Valuetype Value Comment
+### d = diode, v = voltage, r = resistance, a = alias, t = net comment
+###
+MD_VREFDQD/Default d 0.300 ''
+SMBUS_CLK_CPUCORE/Default d 0.473 ''
+SMBUS_CLK_CPUCORE/Default v 1.274 ''
+SMBUS_DATA_CPUCORE/Default d 0.489 ''
+SMBUS_DATA_CPUCORE/Default v 3.258 ''
+SOC_PWR_OK/Default d 0.000 ''
+SVC_R/Default d 0.462 ''
+SVC_R/Default v 0.112 ''
+SVD_R_CPUCORE/Default d 0.482 ''
+SVD_R_CPUCORE/Default v 1.828 ''
+SVT_R/Default d 0.456 ''
+SVT_R/Default v 1.703 ''
+VREG_CPUCORE_COMP/Default d 2.479 ''
+VREG_CPUCORE_COMP/Default v 1.300 ''
+VREG_CPUCORE_COMP_R/Default d 2.395 ''
+VREG_CPUCORE_CSCOMP/Default d 2.596 ''
+VREG_CPUCORE_CSCOMP/Default v 0.750 ''
+VREG_CPUCORE_CSN_R/Default d 0.022 ''
+VREG_CPUCORE_CSN_R/Default v 1.046 ''
+VREG_CPUCORE_CSP/Default d 0.594 ''
+VREG_CPUCORE_CSP/Default v 0.755 ''
+VREG_CPUCORE_CSSUM/Default d 0.582 ''
+VREG_CPUCORE_CSSUM/Default v 0.767 ''
+VREG_CPUCORE_DIFFOUT/Default d 0.574 ''
+VREG_CPUCORE_DIFFOUT/Default v 1.299 ''
+VREG_CPUCORE_DROOP/Default d 0.572 ''
+VREG_CPUCORE_DROOP/Default v 1.373 ''
+VREG_CPUCORE_FB/Default d 0.575 ''
+VREG_CPUCORE_FB/Default v 1.305 ''
+VREG_CPUCORE_FB_C/Default d 0.712 ''
+VREG_CPUCORE_FB_C/Default v 1.304 ''
+VREG_CPUCORE_ILIM/Default d 0.578 ''
+VREG_CPUCORE_ILIM/Default v 1.319 ''
+VREG_CPUCORE_IOUT/Default d 0.582 ''
+VREG_CPUCORE_IOUT/Default v 0.095 ''
+VREG_CPUCORE_PWM/Default d 0.574 ''
+VREG_CPUCORE_PWM/Default v 0.547 ''
+VREG_CPUCORE_S/Default d 0.012 ''
+VREG_CPUCORE_S/Default v 0.745 ''
+VREG_CPUGFX_ADD/Default d 0.575 ''
+VREG_CPUGFX_ADD/Default v 1.984 ''
+VREG_CPUGFX_EN/Default d 2.425 ''
+VREG_CPUGFX_EN/Default v 0.014 ''
+VREG_CPUGFX_PWRGD/Default d 0.520 ''
+VREG_CPUGFX_PWRGD/Default v 5.011 ''
+VREG_GFXCORE_COMP/Default d 0.580 ''
+VREG_GFXCORE_CSCOMP/Default d 0.668 ''
+VREG_GFXCORE_CSCOMP/Default v 0.908 ''
+VREG_GFXCORE_CSN1/Default d 0.000 ''
+VREG_GFXCORE_CSN1/Default v 0.926 ''
+VREG_GFXCORE_CSN2/Default d 0.047 ''
+VREG_GFXCORE_CSN2/Default v 1.004 ''
+VREG_GFXCORE_CSP1/Default d 2.296 ''
+VREG_GFXCORE_CSP1/Default v 0.929 ''
+VREG_GFXCORE_CSP2/Default d 0.580 ''
+VREG_GFXCORE_CSP2/Default v 0.928 ''
+VREG_GFXCORE_CSREF/Default d 0.011 ''
+VREG_GFXCORE_CSREF/Default v 0.927 ''
+VREG_GFXCORE_CSSUM/Default d 0.583 ''
+VREG_GFXCORE_CSSUM/Default v 0.940 ''
+VREG_GFXCORE_DIFFOUT/Default d 0.588 ''
+VREG_GFXCORE_DROOP/Default d 0.000 ''
+VREG_GFXCORE_DROOP/Default v 0.911 ''
+VREG_GFXCORE_FB/Default d 1.518 ''
+VREG_GFXCORE_ILIM/Default d 0.614 ''
+VREG_GFXCORE_IOUT/Default d 0.583 ''
+VREG_GFXCORE_IOUT/Default v 0.241 ''
+VREG_GFXCORE_PWM1/Default d 0.803 ''
+VREG_GFXCORE_PWM1/Default v 0.466 ''
+VREG_GFXCORE_PWM2/Default d 1.416 ''
+VREG_GFXCORE_PWM2/Default v 0.463 ''
+VREG_GFXCORE_S/Default d 0.000 ''
+VREG_GFXCPU_DRV_EN/Default d 0.771 ''
+VREG_GFXCPU_DRV_EN/Default v 4.858 ''
+VREG_GFXCPU_RAMP/Default d 2.911 ''
+VREG_GFXCPU_RAMP/Default v 11.640 ''
+VREG_GFXCPU_S_RTN/Default d 0.004 ''
+VREG_GFXCPU_S_RTN/Default v 0.001 ''
+VREG_NBCORE_SW/Default d 0.005 ''
+VREG_OCP_L/Default d 0.522 ''
+VREG_OCP_L/Default v 5.021 ''
+V_5P0_GATED/Default d 2.092 ''
+V_5P0_GATED/Default v 5.024 ''
+V_CPUCORE/Default d 0.010 ''
+V_NBCORE/Default d 0.005 ''
+V_SOC1P8/Default d 0.563 ''
+V_SOC1P8/Default v 1.758 ''
+
+NETS_DATA_END
+
+### END

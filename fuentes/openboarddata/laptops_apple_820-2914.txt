@@ -1,0 +1,30 @@
+HEADER_DATA_START
+OBDATA_V002 https://openboarddata.org
+TIMESTAMP 1798133388
+BOARDPATH laptops/apple/820-2914
+ID 820-2914
+BRAND apple
+CATEGORY laptops
+COMMENT 
+HEADER_DATA_END
+### Released under the OBbL - https://opendatacommons.org/licenses/odbl/1-0/
+DIAGNOSIS_DATA_START
+DIAGNOSIS_DATA_END
+
+COMPONENTS_DATA_START
+### Component Category Value Comment
+### v = value, p = package, c = manufacturer code, r = rating, m = misc, s = status
+###
+COMPONENTS_DATA_END
+
+NETS_DATA_START
+### Network Valuetype Value Comment
+### d = diode, v = voltage, r = resistance, a = alias, t = net comment
+###
+50_XCVR0_B1_B4_MBHB_DRX_ASM_OUT/Default d - ''
+SIM1_IO/Default d - ''
+WS_KBD10/Default d - ''
+
+NETS_DATA_END
+
+### END

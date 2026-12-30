@@ -1,0 +1,31 @@
+HEADER_DATA_START
+OBDATA_V002 https://openboarddata.org
+TIMESTAMP 1798133397
+BOARDPATH laptops/apple/820-3024
+ID 820-3024
+BRAND apple
+CATEGORY laptops
+COMMENT 
+HEADER_DATA_END
+### Released under the OBbL - https://opendatacommons.org/licenses/odbl/1-0/
+DIAGNOSIS_DATA_START
+DIAGNOSIS_DATA_END
+
+COMPONENTS_DATA_START
+### Component Category Value Comment
+### v = value, p = package, c = manufacturer code, r = rating, m = misc, s = status
+###
+COMPONENTS_DATA_END
+
+NETS_DATA_START
+### Network Valuetype Value Comment
+### d = diode, v = voltage, r = resistance, a = alias, t = net comment
+###
+P1V5S0_LDO_PGOOD/Default d OL ''
+PP1V5_S0/Default d 0.254 ''
+PP1V5_S0_P1V05_LDO/Default d OL ''
+PP3V3_S0_P1V05_LDO_BIAS/Default d OL ''
+
+NETS_DATA_END
+
+### END

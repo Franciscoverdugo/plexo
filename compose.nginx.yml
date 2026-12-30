@@ -1,0 +1,20 @@
+# Para un servidor que ya tiene nginx: la aplicación solo escucha en 127.0.0.1 y nginx le pasa el dominio.
+#   docker compose -f compose.nginx.yml up -d --build
+name: plexo-electronics
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    # Google y correo van en este archivo, que solo vive en el servidor
+    env_file: [{ path: .env, required: false }]
+    environment:
+      TZ: "${TZ:-America/Los_Angeles}"
+      URL_PUBLICA: "${URL_PUBLICA:?Define URL_PUBLICA, por ejemplo https://placas.ejemplo.com}"
+      REGISTRO: "${REGISTRO:-invitacion}"
+    ports: ["127.0.0.1:${PUERTO:-4173}:4173"]
+    volumes: [datos:/datos]
+    mem_limit: 1g
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    logging: { driver: json-file, options: { max-size: 10m, max-file: "3" } }
+volumes: { datos: {} }

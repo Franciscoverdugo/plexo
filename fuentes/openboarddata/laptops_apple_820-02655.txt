@@ -1,0 +1,86 @@
+HEADER_DATA_START
+OBDATA_V002 https://openboarddata.org
+TIMESTAMP 1798133338
+BOARDPATH laptops/apple/820-02655
+ID 820-02655
+BRAND apple
+CATEGORY laptops
+COMMENT Macbook Pro 14" M2 A2779
+HEADER_DATA_END
+### Released under the OBbL - https://opendatacommons.org/licenses/odbl/1-0/
+DIAGNOSIS_DATA_START
+DIAGNOSIS_DATA_END
+
+COMPONENTS_DATA_START
+### Component Category Value Comment
+### v = value, p = package, c = manufacturer code, r = rating, m = misc, s = status
+###
+COMPONENTS_DATA_END
+
+NETS_DATA_START
+### Network Valuetype Value Comment
+### d = diode, v = voltage, r = resistance, a = alias, t = net comment
+###
+CLVR_RESET_L/Default d 0.444 ''
+DCIN_ISENSE/Default d 0.732 ''
+DCIN_VSENSE/Default d 0.726 ''
+MPMU_BUCK0_LX0/Default d 0.214 ''
+MPMU_BUCK0_LX1/Default d 0.214 ''
+MPMU_BUCK0_LX2/Default d 0.214 ''
+MPMU_BUCK0_LX3/Default d 0.214 ''
+MPMU_BUCK10_LX0/Default d 0.127 ''
+MPMU_BUCK10_LX1/Default d 0.127 ''
+MPMU_BUCK1_LX0/Default d 0.270 ''
+MPMU_BUCK1_LX1/Default d 0.270 ''
+MPMU_BUCK3_LX0/Default d 0.472 ''
+MPMU_BUCK4_LX0/Default d 0.040 ''
+MPMU_BUCK4_LX1/Default d 0.040 ''
+MPMU_BUCK4_LX2/Default d 0.040 ''
+MPMU_BUCK4_LX3/Default d 0.040 ''
+MPMU_BUCK5_LX0/Default d 0.177 ''
+MPMU_BUCK5_LX1/Default d 0.177 ''
+MPMU_BUCK5_LX2/Default d 0.177 ''
+MPMU_BUCK5_LX3/Default d 0.177 ''
+MPMU_BUCK6_LX0/Default d 0.443 ''
+MPMU_BUCK7_LX0/Default d 0.266 ''
+MPMU_BUCK7_LX1/Default d 0.266 ''
+MPMU_BUCK7_LX2/Default d 0.266 ''
+MPMU_BUCK8_LX0/Default d 0.246 ''
+MPMU_BUCK9_LX0/Default d 0.217 ''
+MPMU_XTAL1/Default d 0.001 ''
+MPMU_XTAL2/Default d 0.560 ''
+MPMU_XTAL_R/Default d 0.560 ''
+P3V8AON_ISEN_IN_N_FET/Default d 0.666 ''
+P3V8AON_ISEN_IN_N_R/Default d 0.648 ''
+P3V8AON_ISEN_IN_P_FET/Default d 0.667 ''
+P3V8AON_ISEN_IN_P_R/Default d 0.675 ''
+PBUS_VSENSE/Default d 0.726 ''
+PMUOSC_PIN1/Default d 0.551 ''
+PP1V2_S2/Default d 0.246 ''
+PP1V5_UPC2_LDO_CORE/Default d 0.520 ''
+PP1V8_AON/Default d 0.445 ''
+PP1V8_S2SW/Default d 0.472 ''
+PP3V3_S2/Default d 0.390 ''
+PP3V3_UPC2_LDO/Default d 0.492 ''
+PP3V8_AON_MPMU/Default d 0.189 ''
+PP5V_S2SW_USBC23/Default d 0.460 ''
+PPBUS_AON_SPKRAMP_DEF/Default d 0.490 ''
+PPDCIN_AON/Default d 0.568 ''
+PPHV_INT2_AONSW/Default d 0.568 ''
+PPVBUS_USBC2/Default d 0.154 ''
+PPVDD2H1_S2SW/Default d 0.040 ''
+PPVDDQ1_S1/Default d 0.127 ''
+PPVDD_AMPH1_S2SW/Default d 0.443 ''
+PPVDD_AVEMSR_AWAKESW/Default d 0.266 ''
+PPVDD_DISP_AWAKESW/Default d 0.177 ''
+PPVDD_FIXED_S1/Default d 0.217 ''
+PPVDD_GPU_BMPR_S1/Default d 0.270 ''
+PPVDD_SRAM_S1/Default d 0.214 ''
+THMSNS_MPMU2_N/Default d 0.001 ''
+THMSNS_MPMU2_P/Default d 0.774 ''
+UPC2_SS/Default d 0.580 ''
+WLBT_PWR_EN/Default d 0.466 ''
+
+NETS_DATA_END
+
+### END

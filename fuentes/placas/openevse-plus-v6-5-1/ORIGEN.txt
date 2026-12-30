@@ -1,0 +1,4 @@
+https://github.com/OpenEVSE/OpenEVSE_PLUS
+commit 36abfe2cfb95c7b80b22b3f91f8e871537d80b83
+archivo OpenEVSE_PLUS_v6.5.1_6Layer/v6_6layer.kicad_pcb
+licencia CC-BY-SA-3.0

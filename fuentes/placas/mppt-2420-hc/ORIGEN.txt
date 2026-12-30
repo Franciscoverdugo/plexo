@@ -1,0 +1,4 @@
+https://github.com/LibreSolar/mppt-2420-hc
+commit b1c11fee826d40b0465eae3dd58a15a336be2d7c
+archivo kicad/mppt-2420-hc.kicad_pcb
+licencia CERN-OHL-W-2.0

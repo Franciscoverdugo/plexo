@@ -1,0 +1,123 @@
+HEADER_DATA_START
+OBDATA_V002 https://openboarddata.org
+TIMESTAMP 1798133503
+BOARDPATH phones/apple/ipse_820_00282
+ID ipse_820_00282
+BRAND apple
+CATEGORY phones
+COMMENT 
+HEADER_DATA_END
+### Released under the OBbL - https://opendatacommons.org/licenses/odbl/1-0/
+DIAGNOSIS_DATA_START
+DIAGNOSIS_DATA_END
+
+COMPONENTS_DATA_START
+### Component Category Value Comment
+### v = value, p = package, c = manufacturer code, r = rating, m = misc, s = status
+###
+COMPONENTS_DATA_END
+
+NETS_DATA_START
+### Network Valuetype Value Comment
+### d = diode, v = voltage, r = resistance, a = alias, t = net comment
+###
+PP1V1_SDRAM/Booted v 1.097 ''
+PP1V8_SDRAM/Booted v 1.799 ''
+PP_CPU_1.0V/Booted v 0.600 ''
+PP_CPU_SRAM/Booted v 0.806 ''
+PP_FIXED_0.85V/Booted v 0.856 ''
+PP_SOC_0.825V/Booted v 0.715 ''
+45_I2S_AP_TO_SPEAKERAMP_MCLK/Default d 0.382 ''
+45_I2S_AP_TO_SPEAKERAMP_MCLK_R/Default d 0.357 ''
+45_PMU_IREF/Default d 0.521 ''
+45_PMU_TCAL/Default d 0.517 ''
+45_PMU_VPUMP/Default d 0.531 ''
+45_PMU_XTAL1/Default d 0.532 ''
+45_PMU_XTAL2/Default d 0.532 ''
+45_PROX_TO_CUMULUS_RX_CONN/Default d OL ''
+90_MIPI_FCAM_TO_AP_CLK_CONN_N/Default d 0.79 ''
+90_MIPI_FCAM_TO_AP_CLK_CONN_P/Default d 0.79 ''
+90_MIPI_FCAM_TO_AP_DATA0_CONN_N/Default d 0.79 ''
+90_MIPI_FCAM_TO_AP_DATA0_CONN_P/Default d 0.79 ''
+ALS_TO_AP_INT_CONN_L/Default d 0.50 ''
+AP_TO_FCAM_CLK_CONN/Default d 0.56 ''
+AP_TO_FCAM_SHUTDOWN_CONN_L/Default d 0.51 ''
+BUCK1_LX0/Default d 0.010 ''
+BUCK1_LX2/Default d 0.010 ''
+BUCK4_LX1/Default d 0.255 ''
+BUCK6_LX0/Default d 0.511 ''
+BUCK7_LX0/Default d 0.310 ''
+BUTTON_RINGER_A/Default d 0.358 ''
+CALTRA_HS_BIAS_FILT/Default d 0.671 ''
+CALTRA_HS_BIAS_FILT_IN/Default d 0.633 ''
+CALTRA_VCP_FILTN/Default d 0.565 ''
+CALTRA_VCP_FILTP/Default d 0.377 ''
+CODEC_TO_HAC_CONN_N/Default d 0.45 ''
+CODEC_TO_HAC_CONN_P/Default d 0.45 ''
+CODEC_TO_RCVR_CONN_N/Default d 0.45 ''
+CUMULUS_TO_PROX_RX_EN_1V8_CONN/Default d 0.76 ''
+FRONTMIC3_TO_CODEC_AIN4_CONN_N/Default d 0.75 ''
+FRONTMIC3_TO_CODEC_AIN4_CONN_P/Default d 0.75 ''
+I2C2_AP_BI_ALS_SDA_C/Default d 0.50 ''
+I2C2_AP_TO_ALS_SCL_C/Default d 0.50 ''
+I2C_ISP_BI_FCAM_SDA_CONN/Default d 0.50 ''
+I2C_ISP_TO_FCAM_SCL_CONN/Default d 0.50 ''
+LOWERMIC1_BIAS_FILT_IN/Default d 0.671 ''
+LOWERMIC1_BIAS_FILT_RET/Default d OL ''
+PCIE_AP_TO_NAND_RESET_L/Default d 0.352 ''
+PGND_IRLED_K/Default d 0.49 ''
+PMU_TO_AP_SOCHOT0_L/Default d 0.363 ''
+PMU_TO_SYSTEM_COLD_RESET_L/Default d 0.338 ''
+PMU_VDD_RTC/Default d 0.317 ''
+PMU_VDROOP_DET_IN/Default d 0.135 ''
+PMU_VDROOP_OUT/Default d 0.363 ''
+PMU_VREF/Default d 0.522 ''
+PN5V7_SAGE_AVDDN/Default d OL ''
+PN_CHESTNUT_CN/Default d OL ''
+PP0V8_OWL/Default d 0.316 ''
+PP0V9_NAND/Default d 0.251 ''
+PP1V1/Default d 0.187 ''
+PP1V1_SDRAM/Default d 0.255 ''
+PP1V2/Default d 0.304 ''
+PP1V2_CAMERA/Default d 0.511 ''
+PP1V2_PLL/Default d 0.303 ''
+PP1V8/Default d 0.292 ''
+PP1V8_FCAM_CONN/Default d 0.37 ''
+PP1V8_IMU_OWL/Default d 0.460 ''
+PP1V8_SDRAM/Default d 0.280 ''
+PP1V8_VA/Default d 0.414 ''
+PP1V8_XTAL/Default d 0.292 ''
+PP2V85_FCAM_AVDD_CON/Default d 0.56 ''
+PP3V0_ALS_CONN/Default d 0.53 ''
+PP3V0_NAND/Default d 0.417 ''
+PP3V0_PROX_CONN/Default d 0.53 ''
+PP3V0_PROX_IRLED/Default d 0.53 ''
+PP3V0_TRISTAR/Default d 0.402 ''
+PP3V1_VIBE/Default d 0.503 ''
+PP3V3_ACC/Default d 0.473 ''
+PP3V3_USB/Default d 0.492 ''
+PP5V7_LCM_AVDDH/Default d 0.531 ''
+PP5V7_SAGE_AVDDH/Default d 0.417 ''
+PP6V0_LCM_BOOST/Default d 0.505 ''
+PP_BL_SW1/Default d 0.341 ''
+PP_BL_SW2/Default d 0.341 ''
+PP_CHESTNUT_CP/Default d 0.696 ''
+PP_CHESTNUT_SW/Default d 0.342 ''
+PP_CODEC_TO_FRONTMIC3_BIAS_CONN/Default d 0.72 ''
+PP_CPU_1.0V/Default d 0.035 ''
+PP_CPU_SRAM/Default d 0.309 ''
+PP_FIXED_0.85V/Default d 0.254 ''
+PP_GPU/Default d 0.010 ''
+PP_GPU_SRAM/Default d 0.350 ''
+PP_LCM_BL_ANODE/Default d 0.511 ''
+PP_LED_BOOST_OUT/Default d 0.518 ''
+PP_LED_DRIVER_SW/Default d 0.341 ''
+PP_SOC_0.825V/Default d 0.039 ''
+PP_SPKR_VBOOST/Default d 0.494 ''
+PP_VCC_MAIN/Default d 0.341 ''
+REARMIC2_BIAS_FILT_IN/Default d 0.679 ''
+STOCKHOLM_5V/Default d 0.414 ''
+
+NETS_DATA_END
+
+### END

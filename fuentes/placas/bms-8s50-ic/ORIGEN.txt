@@ -1,0 +1,4 @@
+https://github.com/LibreSolar/bms-8s50-ic
+commit 3904858673206ee54baeda014a3e92408ab6a3ef
+archivo kicad/bms-8s50-ic.kicad_pcb
+licencia CC-BY-SA-4.0

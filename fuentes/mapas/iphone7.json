@@ -1,0 +1,114 @@
+{
+ "board": "obd-phonesappleip7",
+ "part": "iPhone 7",
+ "evidence": "Números leídos en la foto. Para qué es cada conector: bga.center, contrastado con la forma y el lugar en la foto (https://bga.center/razemy-iphone-7)",
+ "photos": [
+  {
+   "doc": "foto-iphone7-01",
+   "label": "Cara 1",
+   "width": 1920,
+   "scale": 1,
+   "marks": [
+    [
+     "A10",
+     "Apple",
+     "Procesador",
+     1333,
+     880,
+     298,
+     276
+    ],
+    [
+     "AFEM-8055",
+     "Avago",
+     "Módulo de radiofrecuencia",
+     378,
+     983,
+     107,
+     158
+    ],
+    [
+     "AFEM-8065",
+     "Avago",
+     "Módulo de radiofrecuencia",
+     487,
+     1022,
+     108,
+     84
+    ],
+    [
+     "78100-20",
+     "Skyworks",
+     "Módulo de radiofrecuencia",
+     598,
+     985,
+     112,
+     158
+    ],
+    [
+     "J2201",
+     "",
+     "Conector de la batería",
+     384,
+     810,
+     72,
+     132
+    ],
+    [
+     "J4101",
+     "",
+     "Conector de carga y micrófonos",
+     550,
+     767,
+     212,
+     44
+    ],
+    [
+     "J4502",
+     "",
+     "Conector de la pantalla y el táctil",
+     165,
+     841,
+     184,
+     44
+    ],
+    [
+     "J3801",
+     "",
+     "Conector del botón Home",
+     138,
+     931,
+     136,
+     44
+    ],
+    [
+     "J4503",
+     "",
+     "Conector de la cámara frontal y sensores",
+     1636,
+     929,
+     48,
+     176
+    ],
+    [
+     "J4501",
+     "",
+     "Conector de la cámara trasera",
+     1643,
+     718,
+     42,
+     118
+    ],
+    [
+     "J4504",
+     "",
+     "Conector de los botones y el flash",
+     1655,
+     273,
+     42,
+     120
+    ]
+   ]
+  }
+ ]
+}

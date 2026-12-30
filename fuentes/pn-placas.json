@@ -1,0 +1,11 @@
+{
+  "_": "Números de placa con fuente. Lo que no se pudo confirmar no se escribe: la ficha dice «PN sin registrar» y la comunidad lo agrega.",
+  "con-xboxonexboneorig": [{ "pn": "X887998-011", "nota": "Etiqueta X903296-001 Rev. A-1", "fuente": "https://commons.wikimedia.org/wiki/File:Microsoft-Xbox-One-Motherboard-01.jpg" }],
+  "obd-phonesappleip6": [{ "pn": "820-3486", "nota": "", "fuente": "https://www.reddit.com/r/mobilerepair/wiki/iphone_board_model_numbers" }],
+  "obd-phonesappleip6p": [{ "pn": "820-3675", "nota": "", "fuente": "https://www.reddit.com/r/mobilerepair/wiki/iphone_board_model_numbers" }],
+  "obd-phonesappleip6s": [{ "pn": "820-5507", "nota": "", "fuente": "https://www.reddit.com/r/mobilerepair/wiki/iphone_board_model_numbers" }],
+  "obd-phonesappleip6sp": [{ "pn": "820-00040", "nota": "A1634, A1687, A1690, A1699", "fuente": "https://laptop-schematics.com/buy/15556/" }],
+  "obd-phonesappleip7": [{ "pn": "820-00188", "nota": "Qualcomm: A1660, A1779, A1780", "fuente": "https://laptop-schematics.com/buy/15552/" }],
+  "obd-phonesappleipxqualcomm": [{ "pn": "820-00863", "nota": "Va junto con 820-00864: A1865, A1902", "fuente": "https://laptop-schematics.com/buy/15536/" }, { "pn": "820-00864", "nota": "Va junto con 820-00863: A1865, A1902", "fuente": "https://laptop-schematics.com/buy/15536/" }],
+  "obd-phonesappleipse82000282": [{ "pn": "820-00282", "nota": "", "fuente": "https://openboarddata.org/" }]
+}

@@ -1,0 +1,44 @@
+HEADER_DATA_START
+OBDATA_V002 https://openboarddata.org
+TIMESTAMP 1798133404
+BOARDPATH laptops/apple/820-3126
+ID 820-3126
+BRAND apple
+CATEGORY laptops
+COMMENT 
+HEADER_DATA_END
+### Released under the OBbL - https://opendatacommons.org/licenses/odbl/1-0/
+DIAGNOSIS_DATA_START
+DIAGNOSIS_DATA_END
+
+COMPONENTS_DATA_START
+### Component Category Value Comment
+### v = value, p = package, c = manufacturer code, r = rating, m = misc, s = status
+###
+COMPONENTS_DATA_END
+
+NETS_DATA_START
+### Network Valuetype Value Comment
+### d = diode, v = voltage, r = resistance, a = alias, t = net comment
+###
+PP5V_USB_PORT0_F/Default d 0.516 ''
+PP5V_USB_PORT1_F/Default d -0.516 ''
+PP5V_USB_PORT2_F/Default d 0.516 ''
+PP5V_USB_PORT3_F/Default d -0.516 ''
+USB_HUB1_VDDA3V3/Default d 0.316 ''
+USB_IR_N/Default d 0.615 ''
+USB_IR_P/Default d 0.630 ''
+USB_PORT0_N/Default d -0.633 ''
+USB_PORT0_P/Default d -0.610 ''
+USB_PORT1_N/Default d -0.650 ''
+USB_PORT1_P/Default d -0.632 ''
+USB_PORT2_N/Default d 0.610 ''
+USB_PORT2_P/Default d 0.632 ''
+USB_PORT3_N/Default d 0.627 ''
+USB_PORT3_P/Default d 0.643 ''
+USB_SDCARD_N/Default d 0.627 ''
+USB_SDCARD_P/Default d 0.610 ''
+
+NETS_DATA_END
+
+### END

@@ -1,0 +1,4 @@
+https://github.com/OLIMEX/RP2040-PICO-PC
+commit ed0402adcdf9395f33c8d50def897c33ce96b5c3
+archivo HARDWARE/RP2040-PICO-PC hardware revision D/RP2040-PICO-PC_rev_D.kicad_pcb
+licencia CERN-OHL-S-2.0

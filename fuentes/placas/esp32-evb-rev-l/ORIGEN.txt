@@ -1,0 +1,4 @@
+https://github.com/OLIMEX/ESP32-EVB
+commit a3ec2f448109cb8f35ce7cb21a027bb7c837ab61
+archivo HARDWARE/REV-L/ESP32-EVB_Rev_L.kicad_pcb
+licencia Apache-2.0

@@ -1,0 +1,18 @@
+/* Administración: lo que Plexo va aprendiendo. Fotos que se buscaron, para decir qué pieza es, y números de parte que faltan. */
+(function () {
+  'use strict';
+  const { h, clear, icon, btn, fmt, input, toast, empty } = UI, enc = encodeURIComponent;
+  UI.views.aprende = function (root) {
+    root.className = 'page'; if (UI.role !== 'admin') { root.append(empty('lock', 'Solo para administradores', 'Tu cuenta no tiene permiso para ver esta sección.', h('a', { class: 'btn btn-primary', href: '#/inicio' }, 'Volver al inicio'))); return { title: 'Aprendizaje', nav: 'taller' }; }
+    const out = h('div'); root.append(UI.adminTabs('aprende'), h('header', { class: 'page-head' }, h('h1', null, 'Aprendizaje')), out);
+    const cifra = (n, t) => h('div', null, h('b', null, fmt.num(n)), h('span', null, t));
+    const carga = async () => { let d, f; try { [d, f] = await Promise.all([Api.get('/api/admin/muestras'), Api.get('/api/admin/fallos')]); } catch (e) { clear(out).append(h('p', { class: 'note warn' }, icon('alert', 18), e.message)); return; }
+      clear(out).append(h('div', { class: 'apr-n' }, cifra(d.piezas, 'piezas con su marca aprendida'), cifra(d.marcas, 'marcas distintas'), cifra(d.conPieza, 'fotos ya nombradas'), cifra(d.fotos - d.conPieza, 'fotos por nombrar')),
+        h('h2', { class: 'sec' }, 'Cuando el buscador falló'), f.items.length ? h('ul', { class: 'apr-x' }, f.items.map(x => { const di = async (estado, msg) => { try { await Api.post('/api/admin/fallos/' + enc(x.id), { estado }); toast(msg); carga(); } catch (e) { toast(e.message, 'bad'); } };
+          return h('li', null, h('div', null, h('b', { translate: 'no' }, x.marca + (x.pieza ? ' → ' + x.pieza : '')), h('small', null, [x.tipo, x.maker, (Paquete.lista.find(p => p.k === x.pack) || {}).n, x.patas ? x.patas + ' terminales' : '', x.propuso.length ? 'Propusimos ' + x.propuso.join(', ') : 'No propusimos nada'].filter(Boolean).join(' · ')), x.hoja ? h('a', { href: x.hoja, target: '_blank', rel: 'noopener noreferrer' }, new URL(x.hoja).hostname) : null), h('div', { class: 'row' }, x.pieza ? btn('Aprobar', { small: true, kind: 'primary', on: () => di('aprobado', 'Aprobada: ya les sale a todos') }) : null, btn('Descartar', { small: true, on: () => di('descartado', 'Descartada') }))); })) : h('p', { class: 'none' }, 'Sin fallos por revisar.'),
+        h('h2', { class: 'sec' }, 'Fotos por nombrar'), d.sinPieza.length ? h('ul', { class: 'apr-f' }, d.sinPieza.map(m => { const i = input({ maxlength: 60, placeholder: '¿Qué pieza es?', 'aria-label': 'Qué pieza es', autocomplete: 'off', spellcheck: 'false', value: '' }), va = async (fn, msg) => { try { await fn(); toast(msg); carga(); } catch (e) { toast(e.message, 'bad'); } };
+          return h('li', null, h('img', { src: '/api/admin/muestras/' + enc(m.id) + '/foto', alt: 'Pieza por nombrar', loading: 'lazy' }), h('small', { translate: 'no' }, m.dice.join(' · ') || '—'), h('form', { onsubmit: e => { e.preventDefault(); if (i.value.trim()) va(() => Api.post('/api/admin/muestras/' + enc(m.id), { pieza: i.value.trim() }), 'Guardado'); } }, i, btn('Guardar', { type: 'submit', small: true })), h('button', { type: 'button', class: 'linkb', onclick: () => va(() => Api.del('/api/admin/muestras/' + enc(m.id)), 'Foto borrada') }, 'No sirve, borrar')); })) : h('p', { class: 'none' }, 'No hay fotos pendientes.'),
+        h('h2', { class: 'sec' }, 'Números de parte que nos faltan'), d.pedidos.length ? h('ol', { class: 'apr-p' }, d.pedidos.map(p => h('li', null, h('b', { translate: 'no' }, p.nombre), h('span', null, p.n === 1 ? '1 vez' : fmt.num(p.n) + ' veces')))) : h('p', { class: 'none' }, 'Todo lo que se ha buscado ya está.')); };
+    carga(); return { title: 'Aprendizaje', nav: 'taller' };
+  };
+})();
